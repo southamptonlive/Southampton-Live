@@ -6,30 +6,12 @@ X-WR-CALNAME:Platform Tavern — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-da13721f-209@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261201T180000
-SUMMARY:Open Mic Night @ The Platform Tavern (1st December)
+UID:sg-43586236@southampton.live
+DTSTAMP:20261219T212206Z
+DTSTART;TZID=Europe/London:20270610T190000
+SUMMARY:Michelle Laverick
 LOCATION:Platform Tavern\, Town Quay\, Southampton\, SO14 2NY
-URL:https://southampton.live/e/open-mic-night-the-platform-tavern-1st-december-fat-da13721f-209.html
-DESCRIPTION:Gig\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/dxrsbrig/open-mic-night-the-platform-tavern-1st-december\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sg-43476730@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261210T200000
-SUMMARY:Lost Post
-LOCATION:Platform Tavern\, Town Quay\, Southampton\, SO14 2NY
-URL:https://southampton.live/e/lost-post-sg-43476730.html
-DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43476730-lost-post-at-platform-tavern\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-10269a4b-b6b@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261215T180000
-SUMMARY:Open Mic Night @ The Platform Tavern (15th December)
-LOCATION:Platform Tavern\, Town Quay\, Southampton\, SO14 2NY
-URL:https://southampton.live/e/open-mic-night-the-platform-tavern-15th-december-fat-10269a4b-b6b.html
-DESCRIPTION:Gig\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ibtk0dy8/open-mic-night-the-platform-tavern-15th-december\nDetails can change — check with the venue.
+URL:https://southampton.live/e/michelle-laverick-sg-43586236.html
+DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43586236-michelle-laverick-at-platform-tavern\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

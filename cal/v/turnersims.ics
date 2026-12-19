@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sg-43140480@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20261219T140000
 SUMMARY:Down for the Count Swing Orchestra
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
@@ -16,7 +16,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43140484@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20261219T190000
 SUMMARY:Down for the Count Swing Orchestra
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
@@ -25,7 +25,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43556465@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Catrin Finch & Aoife Ní Bhriain
@@ -35,7 +35,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43562461@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20270316T190000
 SUMMARY:The Saami Brothers ft. Ustad Naseeruddin Saami
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
@@ -44,7 +44,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43521370@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20270424T140000
 SUMMARY:Down for the Count Swing Orchestra
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
@@ -53,7 +53,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43521374@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20270424T190000
 SUMMARY:Down for the Count Swing Orchestra
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
@@ -62,7 +62,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43541069@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20270515T190000
 SUMMARY:Neil Cowley
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ

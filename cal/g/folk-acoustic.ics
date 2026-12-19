@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sg-43290585@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20270123T190000
 SUMMARY:Chuck Ragan
 LOCATION:Papillon\, Commercial Road\, SO15 1GG
@@ -16,7 +16,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnVK0Z5coLp55tCO@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20270131T190000
 SUMMARY:Martyn Joseph
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
@@ -25,7 +25,7 @@ DESCRIPTION:Gig\n£26.40\nListed via Ticketmaster\nTickets: https://www.universe
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42428546@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20270418T180000
 SUMMARY:Simon Fowler  The Ocean Colour Scene Songbook... and beyond
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -34,7 +34,7 @@ DESCRIPTION:Gig\n£31.50–£75\nListed via Skiddle\nTickets: https://www.skiddl
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G62w6yoz9@southampton.live
-DTSTAMP:20261219T170914Z
+DTSTAMP:20261219T212206Z
 DTSTART;TZID=Europe/London:20270428T190000
 SUMMARY:Richard Thompson - Hippies\, Thugs and Heroes - Band Tour 2027
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP

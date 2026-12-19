@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-19T17:09:14.719Z",
+ "generated": "2026-12-19T21:22:06.867Z",
  "region": "Greater Southampton",
  "note": "Listings aggregated from public venue pages and ticket outlets. Always confirm with the venue.",
  "sources": [
@@ -86,7 +86,7 @@
    "label": "Songkick · Southampton metro",
    "url": "https://www.songkick.com/metro-areas/24584-uk-southampton",
    "ok": true,
-   "events": 395
+   "events": 396
   },
   {
    "id": "mitc",
@@ -100,7 +100,7 @@
    "label": "Mayflower Theatre + MAST (mayflower.org.uk)",
    "url": "https://www.mayflower.org.uk/whats-on/",
    "ok": true,
-   "events": 535
+   "events": 534
   },
   {
    "id": "skiddle:api",
@@ -114,7 +114,7 @@
    "label": "Fatsoma (api.fatsoma.com)",
    "url": "https://www.fatsoma.com/search?query=southampton",
    "ok": true,
-   "events": 447
+   "events": 448
   },
   {
    "id": "ticketmaster",
@@ -256,6 +256,12 @@
    "name": "Thornden Hall",
    "postcode": "SO53 2DW",
    "address": "Winchester Road, Chandler's Ford"
+  },
+  {
+   "id": "platform-tavern",
+   "name": "Platform Tavern",
+   "postcode": "SO14 2NY",
+   "address": "Town Quay, Southampton"
   },
   {
    "id": "trilogy",
@@ -450,8 +456,8 @@
    "postcode": "SO17 3QF",
    "date": "2026-12-19",
    "time": "19:00",
-   "price": 19.8,
-   "priceMax": 19.8,
+   "price": 16.5,
+   "priceMax": 16.5,
    "priceText": null,
    "genre": "indie",
    "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
@@ -549,33 +555,6 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
-  },
-  {
-   "type": "theatre",
-   "tags": [],
-   "hot": false,
-   "id": "mayf-robin-hood-2026-12-19-1900",
-   "artist": "Robin Hood",
-   "venueId": "mayflower",
-   "venueName": "Mayflower Theatre",
-   "postcode": "SO15 1GE",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "price": 20,
-   "priceMax": 59.5,
-   "priceText": "£20–£59.50",
-   "genre": "theatre",
-   "img": "https://images.mayflower.org.uk/uploads/2025/12/MTSX171-Event-Card-960x600-FINAL.jpg?resize=640%2C400",
-   "ticketUrl": "https://ticketing.mayflower.org.uk/53220/53241",
-   "infoUrl": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "mayflower",
-   "sourceRun": "mayflower",
-   "genres": [
-    "theatre"
    ]
   },
   {
@@ -2859,38 +2838,6 @@
   {
    "type": "club",
    "tags": [
-    "xmas"
-   ],
-   "hot": false,
-   "id": "fat-d571952f-139",
-   "artist": "Loose x Ritmo New Years party",
-   "venueId": "papillon",
-   "venueName": "Papillon",
-   "postcode": "SO15 1GG",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "price": 7,
-   "priceMax": 22,
-   "priceText": "£7–£22",
-   "genre": "electronic",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/n0723m8h/loose-x-ritmo-new-years-party",
-   "infoUrl": "https://www.fatsoma.com/e/n0723m8h/loose-x-ritmo-new-years-party",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genreGuess": true,
-   "genres": [
-    "electronic"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
     "drag",
     "xmas"
    ],
@@ -2909,6 +2856,38 @@
    "img": null,
    "ticketUrl": "https://www.fatsoma.com/e/dd0rderb/the-2027-new-years-eve-party-drag-show",
    "infoUrl": "https://www.fatsoma.com/e/dd0rderb/the-2027-new-years-eve-party-drag-show",
+   "going": null,
+   "minage": "18+",
+   "status": null,
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genreGuess": true,
+   "genres": [
+    "electronic"
+   ]
+  },
+  {
+   "type": "club",
+   "tags": [
+    "xmas"
+   ],
+   "hot": false,
+   "id": "fat-6343f8d5-68a",
+   "artist": "2026 NYE MULTI-VENUE - FUNKY FLAMINGO X TOKYO X CRIB",
+   "venueId": "funky-flamingo",
+   "venueName": "Funky Flamingo",
+   "postcode": "SO15 2EL",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "price": 11,
+   "priceMax": 11,
+   "priceText": null,
+   "genre": "electronic",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/p7dijqoe/2026-nye-multi-venue-funky-flamingo-x-tokyo-x-crib",
+   "infoUrl": "https://www.fatsoma.com/e/p7dijqoe/2026-nye-multi-venue-funky-flamingo-x-tokyo-x-crib",
    "going": null,
    "minage": "18+",
    "status": null,
@@ -9089,8 +9068,8 @@
    "date": "2027-02-06",
    "time": "19:30",
    "price": 29,
-   "priceMax": 70,
-   "priceText": "£29–£70",
+   "priceMax": 59,
+   "priceText": "£29–£59",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2025/04/Doubtfire-Event-Card.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/51887/51919",
@@ -11616,7 +11595,7 @@
    "tags": [
     "tribute"
    ],
-   "hot": true,
+   "hot": false,
    "id": "sk-42673629",
    "artist": "CATSEYE | EngineRooms, Southampton",
    "venueId": "engine",
@@ -25307,6 +25286,34 @@
    "img": null,
    "ticketUrl": "https://www.songkick.com/concerts/43546607-scott-lavene-at-joiners",
    "infoUrl": "https://www.songkick.com/concerts/43546607-scott-lavene-at-joiners",
+   "going": 0,
+   "minage": null,
+   "desc": null,
+   "source": "songkick",
+   "sourceRun": "songkick:metro",
+   "genreGuess": true,
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "type": "gig",
+   "tags": [],
+   "hot": false,
+   "id": "sg-43586236",
+   "artist": "Michelle Laverick",
+   "venueId": "platform-tavern",
+   "venueName": "Platform Tavern",
+   "postcode": "SO14 2NY",
+   "date": "2027-06-10",
+   "time": "19:00",
+   "price": null,
+   "priceMax": null,
+   "priceText": null,
+   "genre": "indie",
+   "img": null,
+   "ticketUrl": "https://www.songkick.com/concerts/43586236-michelle-laverick-at-platform-tavern",
+   "infoUrl": "https://www.songkick.com/concerts/43586236-michelle-laverick-at-platform-tavern",
    "going": 0,
    "minage": null,
    "desc": null,

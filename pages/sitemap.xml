@@ -30,6 +30,7 @@
   <url><loc>https://southampton.live/v/mast.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/centralhall.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/thornden-hall.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://southampton.live/v/platform-tavern.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/trilogy.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/popworld.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/sobar.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -389,7 +390,6 @@
   <url><loc>https://southampton.live/e/professor-elemental-sg-43403739.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/down-for-the-count-swing-orchestra-sg-43140484.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/loonee-tunes-sg-43425112.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://southampton.live/e/robin-hood-mayf-robin-hood-2026-12-19-1900.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/not-a-band-prof-elemental-tm-LvZ18QtlUCbX32fV-o3Y1.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/black-kat-boppers-sg-43501985.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/the-big-one-cocktails-2-4-1-fat-7d4ce7c2-836.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -468,8 +468,8 @@
   <url><loc>https://southampton.live/e/future-focus-nye-2026-27-sk-42589316.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/new-years-eve-party-fat-2611718e-055.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/new-years-eve-reverence-sound-meets-cgc-sound-system-fat-138370ee-2c3.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://southampton.live/e/loose-x-ritmo-new-years-party-fat-d571952f-139.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/the-2027-new-years-eve-party-drag-show-fat-6493c220-685.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://southampton.live/e/2026-nye-multi-venue-funky-flamingo-x-tokyo-x-crib-fat-6343f8d5-68a.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/poptopia-new-years-eve-fat-c4dd8b88-d52.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/new-years-eve-2026-fat-ff5cf467-47b.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/dale-howard-sg-43540819.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -1235,6 +1235,7 @@
   <url><loc>https://southampton.live/e/karaoke-dj-from-8pm-fat-aaceec1d-783.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/back-to-the-future-the-musical-mayf-back-to-the-future-the-musical-2027-06-10-1400.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/scott-lavene-sg-43546607.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://southampton.live/e/michelle-laverick-sg-43586236.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/back-to-the-future-the-musical-mayf-back-to-the-future-the-musical-2027-06-10-1930.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/dakka-skanks-sg-43354565.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/back-to-the-future-the-musical-mayf-back-to-the-future-the-musical-2027-06-11-1930.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
