@@ -6,30 +6,471 @@ X-WR-CALNAME:Other in Southampton — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-d9c8a151-6b3@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261125T200000
+UID:fat-61cd8a19-3c4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270106T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
-URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-d9c8a151-6b3.html
-DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/oo5bg5f8/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-61cd8a19-3c4.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8dgv9v97/karaoke-dj-from-8pm\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:mayf-christmas-at-the-movies-2026-11-29-1900@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261129T190000
-SUMMARY:Christmas at the Movies
-LOCATION:Mayflower Theatre\, Commercial Road\, Southampton\, SO15 1GE
-URL:https://southampton.live/e/christmas-at-the-movies-mayf-christmas-at-the-movies-2026-11-29-1900.html
-DESCRIPTION:Gig\n£41.50–£51.50\nListed via Mayflower Theatre\nTickets: https://ticketing.mayflower.org.uk/52493/52494\nDetails can change — check with the venue.
+UID:fat-964f0c05-609@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270113T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-964f0c05-609.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/99uo3poe/karaoke-dj-from-8pm\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:sk-42698829@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261218T190000
-SUMMARY:Massaoke
-LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
-URL:https://southampton.live/e/massaoke-sk-42698829.html
-DESCRIPTION:Gig\n£20\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/EngineRooms/Massaoke/42698829/\nDetails can change — check with the venue.
+UID:fat-6d1594f7-49a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270120T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-6d1594f7-49a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/s5zgx365/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3cf10c8c-669@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270127T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-3cf10c8c-669.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/izwtpnym/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-489151bb-704@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270203T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-489151bb-704.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/45oy0vm8/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7bc0af66-2c2@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270210T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-7bc0af66-2c2.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/87auz8i4/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-777e8095-854@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270217T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-777e8095-854.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/1o2mmdre/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-44d16bc9-f11@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270224T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-44d16bc9-f11.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/dso34e59/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-56630458-63d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270303T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-56630458-63d.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/b9u8ay6c/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6739da87-181@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270310T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-6739da87-181.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/r8w2sdu9/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-09039041-c78@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270317T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-09039041-c78.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/9lh4fbwv/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a97acd9a-a5d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270324T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-a97acd9a-a5d.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tsoqgl1n/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5502fbfa-30a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270331T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5502fbfa-30a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/m0o0fuz3/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-02068839-443@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270407T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-02068839-443.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/usub3909/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-12ddf400-3c3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270414T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-12ddf400-3c3.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gk6v9nov/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-38a8c13b-98e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270421T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-38a8c13b-98e.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/czfbw4t9/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-309e2bed-357@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270428T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-309e2bed-357.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wsgaomvz/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6252f608-ee1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270505T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-6252f608-ee1.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sg9b2k4m/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-71a7aa57-7c7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270512T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-71a7aa57-7c7.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/b3gpudxv/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9248c221-88e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270519T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-9248c221-88e.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tvhmc5n3/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b692c426-585@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270526T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-b692c426-585.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4qg4ej8u/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-803ec65b-f21@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270602T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-803ec65b-f21.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/715hde8o/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-aaceec1d-783@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270609T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-aaceec1d-783.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zglozh75/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ddf4f794-cbd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270616T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-ddf4f794-cbd.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gg79qjiy/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5386644c-6d9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270623T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5386644c-6d9.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pabjwrho/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-49f7bbe0-0ce@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270630T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-49f7bbe0-0ce.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/icem116g/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dd2218c2-353@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270707T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-dd2218c2-353.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/et2kw27a/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-334309b6-c3a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270714T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-334309b6-c3a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/h12j9xaa/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5725b3bb-888@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270721T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5725b3bb-888.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wjxpf6we/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-84845332-063@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270728T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-84845332-063.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2vpev5s6/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e4c2e60b-d46@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270804T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-e4c2e60b-d46.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/328ub97s/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-644be633-e92@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270811T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-644be633-e92.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/rzyzyrdi/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-54988f4a-545@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270818T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-54988f4a-545.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/v585inrd/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-32204520-74a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270825T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-32204520-74a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gk4qy9cv/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-845f0fc5-8bd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270901T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-845f0fc5-8bd.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mxp4fyuk/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-72f4e92b-1d9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270908T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-72f4e92b-1d9.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mptzf814/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-4203a1f7-31e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270915T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-4203a1f7-31e.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/k81925eg/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-829d7480-bac@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270922T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-829d7480-bac.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/q024yh13/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5deae674-54a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270929T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5deae674-54a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/63n5q51n/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ef635902-633@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271006T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-ef635902-633.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lp5szjh9/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-42502207-48b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271013T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-42502207-48b.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hzkjjep8/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3ebb8730-ca1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271020T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-3ebb8730-ca1.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3l8c6qny/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-78381a17-08d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271027T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-78381a17-08d.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/v8088arf/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3d3598a9-570@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271103T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-3d3598a9-570.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/r1leb7ho/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-075b7c7c-317@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271110T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-075b7c7c-317.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/l34reil7/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-fa22d3a4-7cc@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271117T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-fa22d3a4-7cc.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/46rxkkbe/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-67c03a65-dd7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271124T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-67c03a65-dd7.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/skaxipfv/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5e2a4baf-099@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271201T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5e2a4baf-099.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5zfv0ijp/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-29776001-5b9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271208T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-29776001-5b9.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zb4thfic/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9a15c327-040@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271215T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-9a15c327-040.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4868pi6m/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f3e93a42-987@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271222T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-f3e93a42-987.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/kbhm044y/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0b55820a-d5a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271229T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-0b55820a-d5a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/eglh0j1q/karaoke-dj-from-8pm\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

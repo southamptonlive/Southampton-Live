@@ -6,8 +6,17 @@ X-WR-CALNAME:Deluxe One — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
+UID:fat-7b0de76f-b50@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261231T180000
+SUMMARY:NEW YEAR'S EVE SHUTDOWN CROSSOVER!!🎊
+LOCATION:Deluxe One\, 1 Oxford St\, Southampton SO14 3DJ\, SO14 3DJ
+URL:https://southampton.live/e/new-years-eve-shutdown-crossover-fat-7b0de76f-b50.html
+DESCRIPTION:Club night\n£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wzgwzy1v/new-year-s-eve-shutdown-crossover\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:fat-bbd82d15-20b@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270213T200000
 SUMMARY:LICK N' LUV
 LOCATION:Deluxe One\, 1 Oxford St\, Southampton SO14 3DJ\, SO14 3DJ

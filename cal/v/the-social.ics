@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Southampton.Live//listings//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:The Social — Southampton.Live
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+BEGIN:VEVENT
+UID:fat-c460112e-447@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270205T190000
+SUMMARY:The Friday Vinyl Sessions
+LOCATION:The Social\, 21 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
+URL:https://southampton.live/e/the-friday-vinyl-sessions-fat-c460112e-447.html
+DESCRIPTION:Club night\n£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4qy04dms/the-friday-vinyl-sessions\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a9339edb-61a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270410T150000
+SUMMARY:Sociology 10.04.26
+LOCATION:The Social\, 21 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
+URL:https://southampton.live/e/sociology-100426-fat-a9339edb-61a.html
+DESCRIPTION:Club night\n£11–£18.70\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jwtbhlts/sociology-10-04-26\nDetails can change — check with the venue.
+END:VEVENT
+END:VCALENDAR

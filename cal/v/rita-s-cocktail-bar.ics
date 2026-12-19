@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Southampton.Live//listings//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Rita's Cocktail Bar — Southampton.Live
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+BEGIN:VEVENT
+UID:fat-c861b7fb-2f2@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261231T220000
+SUMMARY:HAVANA 🇨🇺 — REVOLUCION LATINA | New Year’s Eve Edition 🥂
+LOCATION:Rita's Cocktail Bar\, Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/havana-revolucion-latina-new-years-eve-edition-fat-c861b7fb-2f2.html
+DESCRIPTION:Club night\n£9\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/p6atenrf/havana-revolucion-latina-new-year-s-eve-edition\nDetails can change — check with the venue.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Southampton.Live//listings//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:TOKYO BAR — Southampton.Live
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+BEGIN:VEVENT
+UID:fat-de3c59e7-106@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270115T220000
+SUMMARY:Class dismissed
+LOCATION:TOKYO BAR\, Ground\, Vernon Walk\, Southampton SO15 2TZ\, SO15 2TZ
+URL:https://southampton.live/e/class-dismissed-fat-de3c59e7-106.html
+DESCRIPTION:Club night\n£6–£16.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gj9hpbex/class-dismissed\nDetails can change — check with the venue.
+END:VEVENT
+END:VCALENDAR

@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sg-43461826@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270416T193000
 SUMMARY:Tommy Blaize
 LOCATION:Thornden Hall\, Winchester Road\, Chandler's Ford\, SO53 2DW
@@ -15,8 +15,18 @@ URL:https://southampton.live/e/tommy-blaize-sg-43461826.html
 DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43461826-tommy-blaize-at-thornden-hall\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:sg-43565397@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:50 Years Of Fender - The Stratocaster Story
+LOCATION:Thornden Hall\, Winchester Road\, Chandler's Ford\, SO53 2DW
+URL:https://southampton.live/e/50-years-of-fender-the-stratocaster-story-sg-43565397.html
+DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43565397-50-years-of-fender-the-stratocaster-story-at-thornden-hall\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:sg-43414315@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Rob Kingsley

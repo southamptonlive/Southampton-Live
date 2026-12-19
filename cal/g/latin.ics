@@ -6,66 +6,498 @@ X-WR-CALNAME:Latin in Southampton — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:sk-42719298@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261121T223000
-SUMMARY:Reggaeton Party (Southampton) November 2026
-LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
-URL:https://southampton.live/e/reggaeton-party-southampton-november-2026-sk-42719298.html
-DESCRIPTION:Club night\n£7–£9\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Reggaeton-Party-Southampton-November-2026/42719298/\nDetails can change — check with the venue.
+UID:fat-eeee582e-cae@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261226T220000
+SUMMARY:Desi December
+LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
+URL:https://southampton.live/e/desi-december-fat-eeee582e-cae.html
+DESCRIPTION:Club night\n£4–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/88j788zj/desi-december\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-1af4b94e-7d4@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261123T220000
-SUMMARY:Southampton Punjabi Soc : DESI 023
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/southampton-punjabi-soc-desi-023-fat-1af4b94e-7d4.html
-DESCRIPTION:Club night\n£5–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/el32hux3/southampton-punjabi-soc-desi-023\nDetails can change — check with the venue.
+UID:fat-c861b7fb-2f2@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261231T220000
+SUMMARY:HAVANA 🇨🇺 — REVOLUCION LATINA | New Year’s Eve Edition 🥂
+LOCATION:Rita's Cocktail Bar\, Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/havana-revolucion-latina-new-years-eve-edition-fat-c861b7fb-2f2.html
+DESCRIPTION:Club night\n£9\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/p6atenrf/havana-revolucion-latina-new-year-s-eve-edition\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-df18bd64-29c@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261123T220000
-SUMMARY:DesiBeatz Southampton Presents : DESI 023
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/desibeatz-southampton-presents-desi-023-fat-df18bd64-29c.html
-DESCRIPTION:Club night\n£5–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/y2yfropg/desibeatz-southampton-presents-desi-023\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-0da04718-9a2@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261123T220000
-SUMMARY:UOP Punjabi Soc : DESI 023
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/uop-punjabi-soc-desi-023-fat-0da04718-9a2.html
-DESCRIPTION:Club night\n£5–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3f4eqy5f/uop-punjabi-soc-desi-023\nDetails can change — check with the venue.
+UID:fat-7a04617d-3a4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270108T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-7a04617d-3a4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wjamq0gw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3ab688a1-d5c@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261128T220000
-SUMMARY:South Indian x Bollywood Night Southampton | Tamil x Malayalam x Telugu x Kannada
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/south-indian-x-bollywood-night-southampton-tamil-x-malayalam-fat-3ab688a1-d5c.html
-DESCRIPTION:Club night\n£4.99–£26.40\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gwarfbzu/south-indian-x-bollywood-night-southampton-tamil-x-malayalam-x-telugu-x-kannada\nDetails can change — check with the venue.
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270115T110000
+SUMMARY:BOLLYWOOD x DESI END OF EXAMS PARTY | Bollywood Night Southampton
+LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
+URL:https://southampton.live/e/bollywood-x-desi-end-of-exams-party-bollywood-night-southamp-fat-3ab688a1-d5c.html
+DESCRIPTION:Club night\n£4.99–£26.40\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gwarfbzu/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-29c11ac5-b6d@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261128T220000
-SUMMARY:LATIN PARTY EXCLUSIVE OLD SCHOOL EDITION
-LOCATION:Mile High Southampton\, Vernon Walk\, Southampton SO15 2EJ\, SO15 2EJ
-URL:https://southampton.live/e/latin-party-exclusive-old-school-edition-fat-29c11ac5-b6d.html
-DESCRIPTION:Club night\n£6–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/34blxumo/latin-party-exclusive-old-school-edition\nDetails can change — check with the venue.
+UID:fat-b78b9df7-984@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270115T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-b78b9df7-984.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ui2qv8o1/nothing-but-hits-downstairs\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-22e10d2c-f58@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261201T230000
-SUMMARY:Fusion Nights - Southampton End of Term Special
-LOCATION:Orange Rooms\, 1-2 Vernon Walk\, Southampton SO15 2EJ\, SO15 2EJ
-URL:https://southampton.live/e/fusion-nights-southampton-end-of-term-special-fat-22e10d2c-f58.html
-DESCRIPTION:Club night\n£5–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xfb8njjj/fusion-nights-southampton-end-of-term-special\nDetails can change — check with the venue.
+UID:fat-730ebc06-885@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270115T230000
+SUMMARY:BOLLYWOOD x DESI END OF EXAMS PARTY | Bollywood Night Southampton
+LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
+URL:https://southampton.live/e/bollywood-x-desi-end-of-exams-party-bollywood-night-southamp-fat-730ebc06-885.html
+DESCRIPTION:Club night\n£6.99–£15.39\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sbpn4hho/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9d525ac7-825@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270122T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-9d525ac7-825.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/f0rb28wz/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7d947806-66f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270129T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-7d947806-66f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3eijxsut/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2b56d1f2-50f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270205T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-2b56d1f2-50f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gffp8zf4/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-00be1c98-721@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270212T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-00be1c98-721.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/uzri1onk/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f32d9bb1-811@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270212T230000
+SUMMARY:BE MY VALENTINE | SOUTHAMPTON'S BOLLYWOOD VALENTINE PARTY 💘♥️
+LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
+URL:https://southampton.live/e/be-my-valentine-southamptons-bollywood-valentine-party-fat-f32d9bb1-811.html
+DESCRIPTION:Club night\n£7.99–£15.39\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sc5e655l/be-my-valentine-southampton-s-bollywood-valentine-party\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-093314ee-f54@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270219T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-093314ee-f54.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/g32u2xlp/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b6944b15-69a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270226T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-b6944b15-69a.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/329kum47/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0921d37d-181@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270305T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-0921d37d-181.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/muotybdr/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dbbb16dd-2fd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270312T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-dbbb16dd-2fd.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/dzdmhjaf/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-87dca8b5-b9a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270319T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-87dca8b5-b9a.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xg4f9t40/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-03997774-ccf@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270326T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-03997774-ccf.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/yezrpsns/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e6c0374a-7a7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270402T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-e6c0374a-7a7.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5y2y1n1q/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8d96829b-633@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270409T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-8d96829b-633.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/9d4hld9z/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8e9b460e-2b4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270416T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-8e9b460e-2b4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xdf2y5ma/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c39cbec4-440@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270423T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-c39cbec4-440.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/i5mjierj/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6aa311ba-b42@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270430T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-6aa311ba-b42.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/iuyd19cn/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-1d60d3cd-3a1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270507T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-1d60d3cd-3a1.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lgns0iff/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-23425567-53f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270514T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-23425567-53f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ds6g4wqb/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7dfef2df-706@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270521T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-7dfef2df-706.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/n0qvro47/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-aad083a8-a22@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270528T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-aad083a8-a22.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/eoq2czpl/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f9cce210-d8c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270604T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-f9cce210-d8c.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lwsdke4z/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-14106cbc-286@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270611T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-14106cbc-286.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/l8wvelmw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6445b4cc-2d0@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270618T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-6445b4cc-2d0.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2kiz4zpd/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2cba50d8-693@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270625T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-2cba50d8-693.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/68zujs51/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6547e207-53b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270702T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-6547e207-53b.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/k4uuzayw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c5a16227-997@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270709T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-c5a16227-997.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zt7uo3a8/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5d0794e7-a49@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270716T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-5d0794e7-a49.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5vpzpugu/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b4876dc2-b27@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270723T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-b4876dc2-b27.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/d4h628mo/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-54728c65-20e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270730T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-54728c65-20e.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/qydqyw95/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-cb023a84-6f7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270806T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-cb023a84-6f7.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/svg5wspb/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-456b4022-f4f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270813T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-456b4022-f4f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fihpg9mx/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-371bdd8f-ecf@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270820T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-371bdd8f-ecf.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fwidrhea/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-032baeb9-fb4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270827T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-032baeb9-fb4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sal7agfj/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-affb51d1-4d3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270903T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-affb51d1-4d3.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/klinbb37/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9fae937d-b19@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270910T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-9fae937d-b19.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/z67rzypj/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-960aedbe-637@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270917T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-960aedbe-637.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/k1589doh/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-75257be5-1b8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270924T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-75257be5-1b8.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bdzu0htw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3cd95e3d-0eb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271001T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-3cd95e3d-0eb.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/d95bg6jw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-008f1c8c-4f6@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271008T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-008f1c8c-4f6.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wldm1i9h/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-45c607bf-d9c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271015T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-45c607bf-d9c.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/58h719bx/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-277c1043-a38@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271022T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-277c1043-a38.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/emgbwofm/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a5042886-899@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271029T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-a5042886-899.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fauv9ine/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-82d833cf-160@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271105T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-82d833cf-160.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xv8qqgws/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0606e829-003@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271112T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-0606e829-003.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/rhcs47vk/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3e059338-b29@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271119T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-3e059338-b29.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/p7y5oc7n/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dfbd5b87-cd7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271126T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-dfbd5b87-cd7.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hshrc3xj/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-fb600ddf-5c4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271203T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-fb600ddf-5c4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gcbwjter/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-86ee7236-dd1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271210T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-86ee7236-dd1.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bab01cmp/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-bcce4566-ac0@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271217T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-bcce4566-ac0.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tl9xfsd0/nothing-but-hits-downstairs\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

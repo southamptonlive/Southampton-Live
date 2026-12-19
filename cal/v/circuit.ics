@@ -7,12 +7,30 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sg-43492711@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Luke Dean
 LOCATION:Circuit\, Southampton\, SO14 7FN
 URL:https://southampton.live/e/luke-dean-sg-43492711.html
 DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43492711-luke-dean-at-circuit-southampton\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-acf448f5-ceb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270204T223000
+SUMMARY:SOUTHAMPTON THIS IS R.U.M: WINTER FESTIVAL: TION WAYNE / B YOUNG / JAY SILVA / TERMINAL 4 / MIDAS THE JAGABAN
+LOCATION:Circuit\, Southampton\, SO14 7FN
+URL:https://southampton.live/e/southampton-this-is-rum-winter-festival-tion-wayne-b-young-j-fat-acf448f5-ceb.html
+DESCRIPTION:Club night\n£6.95–£12.05\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ywquydkw/southampton-this-is-r-u-m-winter-festival-tion-wayne-b-young-jay-silva-terminal-4-midas-the-jagaban\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2fa26beb-052@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270605T140000
+SUMMARY:KEY4050 / Bryan Kearney / JOC / Giuseppe Ottaviani / Factor B / Maria Healy - Southampton
+LOCATION:Circuit\, Southampton\, SO14 7FN
+URL:https://southampton.live/e/key4050-bryan-kearney-joc-giuseppe-ottaviani-factor-b-maria--fat-2fa26beb-052.html
+DESCRIPTION:Club night\n£37.40–£46.75\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bifwo9a4/key4050-bryan-kearney-joc-giuseppe-ottaviani-factor-b-maria-healy-southampton\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

@@ -6,12 +6,12 @@ X-WR-CALNAME:Brave Night Lounge — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-9983412d-f5a@southampton.live
-DTSTAMP:20261031T192312Z
-DTSTART;TZID=Europe/London:20261031T203000
-SUMMARY:Halloween no escape
+UID:fat-4963de53-732@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261226T200000
+SUMMARY:Christmas ball mask party
 LOCATION:Brave Night Lounge\, Salisbury Street\, Southampton\, SO15 2TZ
-URL:https://southampton.live/e/halloween-no-escape-fat-9983412d-f5a.html
-DESCRIPTION:Club night\n£6\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8telo1ss/halloween-no-escape\nDetails can change — check with the venue.
+URL:https://southampton.live/e/christmas-ball-mask-party-fat-4963de53-732.html
+DESCRIPTION:Club night\n£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/asz1k81d/christmas-ball-mask-party\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

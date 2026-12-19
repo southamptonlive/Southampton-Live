@@ -6,13 +6,32 @@ X-WR-CALNAME:Vinilo — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
+UID:sg-43560121@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270115T190000
+SUMMARY:The Twang
+LOCATION:Vinilo\, 43 - 47 Queensway\, SO14 3BL
+URL:https://southampton.live/e/the-twang-sg-43560121.html
+DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43560121-twang-at-vinilo\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:sg-43484397@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:This Is The Kit
 LOCATION:Vinilo\, 43 - 47 Queensway\, SO14 3BL
 URL:https://southampton.live/e/this-is-the-kit-sg-43484397.html
 DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43484397-this-is-the-kit-at-vinilo\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-43526914@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Kate Nash
+LOCATION:Vinilo\, 43 - 47 Queensway\, SO14 3BL
+URL:https://southampton.live/e/kate-nash-sg-43526914.html
+DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43526914-kate-nash-at-vinilo\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

@@ -6,224 +6,8 @@ X-WR-CALNAME:The 1865 — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:tm-LvZ18QLia6yII8Yv193Mk@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261119T190000
-SUMMARY:Forevanescence\, Bring Me The Horizon UK & Sabotage
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/forevanescence-bring-me-the-horizon-uk-sabotage-tm-LvZ18QLia6yII8Yv193Mk.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/forevanescence-bring-me-the-horizon-uk-sabotage-tickets-64LHPQ?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QKOzaiKyMYZlBS5s@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261120T190000
-SUMMARY:The Undertones: 50th Anniversary Show + special guest Ruts DC
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/the-undertones-50th-anniversary-show-special-guest-ruts-dc-tm-LvZ18QKOzaiKyMYZlBS5s.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-undertones-50th-anniversary-show-special-guest-ruts-dc-tickets-P10Y7D?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-4mrj5Gb8vO_ZW6@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261121T190000
-SUMMARY:The Clause
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/the-clause-tm-LvZ18Q-4mrj5Gb8vO_ZW6.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-clause-tickets-NSTGDB?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sg-43155678@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261122T190000
-SUMMARY:Tribulation
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/tribulation-sg-43155678.html
-DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43155678-tribulation-at-1865\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QjVRk37SmYZzZDSE@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261122T190000
-SUMMARY:SOEN
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/soen-tm-LvZ18QjVRk37SmYZzZDSE.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/soen-tickets-VBGN1Y?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q0WUHs6OChz4VTmZ@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261124T190000
-SUMMARY:Hawklords
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/hawklords-tm-LvZ18Q0WUHs6OChz4VTmZ.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/hawklords-tickets-7G0XYC?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q_sgsaxFQ8ZlEcsv@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261127T190000
-SUMMARY:Stiff Bizkit
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/stiff-bizkit-tm-LvZ18Q_sgsaxFQ8ZlEcsv.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/stiff-bizkit-tickets-VCSBQZ?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q_o0fJ_xw8Zy53ii@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261128T190000
-SUMMARY:Limehouse Lizzy
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/limehouse-lizzy-tm-LvZ18Q_o0fJ_xw8Zy53ii.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/limehouse-lizzy-tickets-GSW2ZB?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QNSXOl28_EQT84-u@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261129T190000
-SUMMARY:Xentrix
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/xentrix-tm-LvZ18QNSXOl28_EQT84-u.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/xentrix-tickets-0CM4BV?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qj8hqpfsgYZ0EJE8@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261130T190000
-SUMMARY:Westside Cowboy
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/westside-cowboy-tm-LvZ18Qj8hqpfsgYZ0EJE8.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/westside-cowboy-tickets-2NYMXZ?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QN85-vjRKOZzUl4k@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261202T190000
-SUMMARY:The Fell w/ Billy Sheehan
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/the-fell-w-billy-sheehan-tm-LvZ18QN85-vjRKOZzUl4k.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-fell-w-billy-sheehan-tickets-120GS6?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sk-41654545@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261204T190000
-SUMMARY:The Tumbling Paddies
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/the-tumbling-paddies-sk-41654545.html
-DESCRIPTION:Gig\n£25\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/The-1865/The-Tumbling-Paddies/41654545/\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QpNiQ2isMOZlMAjX@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261205T190000
-SUMMARY:Colosseum + Soft Machine
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/colosseum-soft-machine-tm-LvZ18QpNiQ2isMOZlMAjX.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/colosseum-soft-machine-tickets-VW68Y2?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QJSGpEorQAmT8Bnx@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261206T190000
-SUMMARY:Keyside
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/keyside-tm-LvZ18QJSGpEorQAmT8Bnx.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/keyside-tickets-059Q16?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qq_KWap2u8ZzBm_Q@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261208T190000
-SUMMARY:The Mike Keneally report & Dave Cureton
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/the-mike-keneally-report-dave-cureton-tm-LvZ18Qq_KWap2u8ZzBm_Q.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-mike-keneally-report-dave-cureton-tickets-76PTG8?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QOM9dcH0M8Zz55my@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261209T190000
-SUMMARY:Mostly Autumn
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/mostly-autumn-tm-LvZ18QOM9dcH0M8Zz55my.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/mostly-autumn-tickets-GK5PQ4?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QoDXmLGZo8ZtDP3t@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261211T190000
-SUMMARY:Fleetwood Collective: A Tribute to Fleetwood Mac
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/fleetwood-collective-a-tribute-to-fleetwood-mac-tm-LvZ18QoDXmLGZo8ZtDP3t.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/fleetwood-collective-a-tribute-to-fleetwood-mac-tickets-KNY4Q8?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QqbOLP1SVZZJwLF7@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261212T190000
-SUMMARY:Sevendust
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/sevendust-tm-LvZ18QqbOLP1SVZZJwLF7.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/sevendust-tickets-3RTM05?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sg-43328381@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261213T120000
-SUMMARY:The Pop Kids
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/the-pop-kids-sg-43328381.html
-DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43328381-pop-kids-at-1865\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QP_4O4PTPjSzDrV7@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261213T120000
-SUMMARY:Popkids Southampton - Christmas Wonderland
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/popkids-southampton-christmas-wonderland-tm-LvZ18QP_4O4PTPjSzDrV7.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/popkids-southampton-christmas-wonderland-tickets-9MSQD4?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QOhX1kILPYZzwUZ6@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261213T190000
-SUMMARY:Love Distraction
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/love-distraction-tm-LvZ18QOhX1kILPYZzwUZ6.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/love-distraction-tickets-P4C61V?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QLwZdfbyM8v12S6o@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261217T190000
-SUMMARY:The Cureheads\, Siouxsie & The Budgiees
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/the-cureheads-siouxsie-the-budgiees-tm-LvZ18QLwZdfbyM8v12S6o.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-cureheads-siouxsie-the-budgiees-tickets-XF0CTJ?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sg-43462814@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261218T203000
-SUMMARY:DJ Stevie C
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/dj-stevie-c-sg-43462814.html
-DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43462814-dj-stevie-c-at-1865\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QizZzwjfQXtFNN9d@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261218T203000
-SUMMARY:Boogie Wonderland
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/boogie-wonderland-tm-LvZ18QizZzwjfQXtFNN9d.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/boogie-wonderland-tickets-D3H75S?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:sg-43403739@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261219T190000
 SUMMARY:Professor Elemental
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -232,7 +16,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QtlUCbX32fV-o3Y1@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261219T190000
 SUMMARY:Not A Band + Prof. Elemental
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -241,7 +25,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qfnl2ONLJYZ0tcsL@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261220T190000
 SUMMARY:Haze + Tiger Moth Tales
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -250,16 +34,16 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QOw4tCi21OZ0K0--@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261223T190000
-SUMMARY:Abba Angels
+SUMMARY:Abba's Angels
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/abba-angels-tm-LvZ18QOw4tCi21OZ0K0--.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/abba-angels-tickets-63R0JN?ref=ticketmaster\nDetails can change — check with the venue.
+URL:https://southampton.live/e/abbas-angels-tm-LvZ18QOw4tCi21OZ0K0--.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/abbas-angels-tickets-63R0JN?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43519513@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261230T190000
 SUMMARY:Dani
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -268,7 +52,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43520323@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261230T190000
 SUMMARY:Korn Again
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -277,7 +61,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QRx5ldEMwq4rjtc0@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261230T190000
 SUMMARY:NOT NEW YEAR?
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -286,7 +70,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43148116@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270102T190000
 SUMMARY:Switch x Minimal
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -295,7 +79,7 @@ DESCRIPTION:Club night\n£11–£20\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43127742@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270108T190000
 SUMMARY:Discharge
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -304,7 +88,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qj_R6NQpzOvGOUgQ@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270108T190000
 SUMMARY:The Sound of the Apocalypse 2
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -313,7 +97,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q4VTQS-kSYZlj-JJ@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270109T190000
 SUMMARY:Wrong Jovi
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -322,7 +106,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qx58Uq5bT8ZM-63E@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270115T190000
 SUMMARY:Diva Purple
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -331,7 +115,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q-TMhdvh98vOdSd0@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270116T190000
 SUMMARY:Coda - A Tribute To Led Zeppelin
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -340,7 +124,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QJqRU-JlEBWfJAEl@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270117T190000
 SUMMARY:Bram Stoker Vs The Book of Revelations
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -349,7 +133,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q-lSbzukSOvOHM86@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270122T190000
 SUMMARY:Stipe
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -358,7 +142,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q_9oDUC2vZZw_Nn4@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270123T190000
 SUMMARY:Kings of Lyon & UK Strokes & Razorlite
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -367,7 +151,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QcimCpsHhx5vsDCw@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270129T190000
 SUMMARY:Take Me Back: The Offspin\, Green 182\, Some 41
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -376,7 +160,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q4VsUCiH2ZZycH9W@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270130T190000
 SUMMARY:Electrik Live Orchestra
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -385,7 +169,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Ql47ZpbRBF3ZHV0H@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270203T190000
 SUMMARY:Anthony Gomes
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -394,7 +178,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QOw3pbJD6OvOdigt@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270205T190000
 SUMMARY:Tool Shed – A Tribute to Tool
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -403,7 +187,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q_jDXIBvm8Zygx2q@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270206T190000
 SUMMARY:The Devout: UK Depeche Mode Tribute
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -412,7 +196,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QlRPIwD5_jbOKbNX@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270207T190000
 SUMMARY:Zopp + Z Machine
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -421,7 +205,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QLwG9QEDrOZMkqsZ@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270212T190000
 SUMMARY:Anti Nowhere League
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -430,7 +214,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43295411@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270213T190000
 SUMMARY:Maet Live and The Never Neverland Express
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -439,7 +223,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QN8C75wszOvG0M-H@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270213T190000
 SUMMARY:Meat Loaf Tribute: Maet LIVE
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -448,7 +232,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qnguzh4YA3kHsbcW@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270220T190000
 SUMMARY:A Night for Jason
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -457,7 +241,7 @@ DESCRIPTION:Gig\n£11\nListed via Ticketmaster\nTickets: https://www.universe.co
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QhsZ4eRo98ZHIPfW@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270221T190000
 SUMMARY:An Evening With Steve Cradock
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -466,7 +250,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43436411@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Lawrence Chaney
@@ -476,7 +260,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QR9QaiZSV82S9sIX@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270226T190000
 SUMMARY:The Miami Sunshine Band + DJ Paul Mico
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -485,7 +269,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QhnMpnDxxZZV4Q2N@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270227T190000
 SUMMARY:The Duran Duran Experience
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -494,7 +278,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43388304@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270228T190000
 SUMMARY:John Otway
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -503,7 +287,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43388179@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270228T190000
 SUMMARY:John Otway And Wild Willy Barrett
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -512,7 +296,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QIOLQ0k_SBOGFlDz@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270228T190000
 SUMMARY:Otway and Barrett ‘ s Hit Anniversary Tour
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -521,7 +305,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QPMNc1tcHXRMAoCp@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270305T190000
 SUMMARY:Absolute Bowie
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -530,7 +314,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q-TRxSb7KZZzodrV@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270306T190000
 SUMMARY:TX2
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -539,7 +323,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QIHPaBU2EHhr8qO8@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270307T190000
 SUMMARY:The Pineapple Thief
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -548,7 +332,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QxTv-6zzBZZzWywq@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270310T193000
 SUMMARY:Henge
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -557,7 +341,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QiWqoCojtpXr_HIJ@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270311T190000
 SUMMARY:Dream State
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -566,7 +350,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q-leLmxhQYvOKvTX@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270312T190000
 SUMMARY:Motorheadache
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -575,7 +359,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QQv2YpyhyOZwjzAo@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270313T120000
 SUMMARY:March Of The Mods
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -583,8 +367,17 @@ URL:https://southampton.live/e/march-of-the-mods-tm-LvZ18QQv2YpyhyOZwjzAo.html
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/march-of-the-mods-tickets-QRBZ28?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QRHYFu_lNjuuvtdB@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270314T190000
+SUMMARY:Splink + Dorie Jackson
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/splink-dorie-jackson-tm-LvZ18QRHYFu_lNjuuvtdB.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/splink-dorie-jackson-tickets-K5TXZS?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QiW4Ti8_1fx0tPMJ@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270316T190000
 SUMMARY:Brooke Combe
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -593,7 +386,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QrNdkA4jnOZM8LPj@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270317T190000
 SUMMARY:The Lilacs
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -602,7 +395,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QLFJY9Ph5ZZMZJqU@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270319T190000
 SUMMARY:The View
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -611,7 +404,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QtP9ZDCqpszU5Heg@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270320T190000
 SUMMARY:Seattle's Finest
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -620,7 +413,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QPNqHAo4tl8Qsv6k@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270326T190000
 SUMMARY:UK Subs
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -629,7 +422,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QxnhSXMuQ8Z0BW90@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270409T190000
 SUMMARY:Poizon Tribute UK
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -638,7 +431,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q-TwVqmAsZZ0dXaA@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270410T190000
 SUMMARY:Oasis Supernova
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -647,7 +440,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43331863@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270415T190000
 SUMMARY:Vicky Jackson as PINK
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -656,7 +449,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QPNswV4RrVld5LDW@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270415T190000
 SUMMARY:Vicky Jackson as P!NK
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -665,7 +458,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q-g8rw6SSOZzBwPz@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270417T190000
 SUMMARY:Dressed To Kill - A Tribute To Kiss
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -674,7 +467,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q--NbMZOvZZJL9Eu@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270418T190000
 SUMMARY:U2BABY
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -683,7 +476,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QR6_SoRh2ppTOPT3@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270420T190000
 SUMMARY:Slomosa
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -692,7 +485,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qnl66dhbTe3O6R1N@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270422T190000
 SUMMARY:Mr Punch (Marillion tribute)
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -701,7 +494,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QEGAWgvUO_ye7zhG@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270423T190000
 SUMMARY:DC/UK
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -710,7 +503,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnAIK9bnsDmTXYHO@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270424T190000
 SUMMARY:The 9075
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -719,7 +512,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QtLHl69I0xmfh7ct@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270425T190000
 SUMMARY:Moving Pictures
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -728,7 +521,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QmonOAAabF2LHrdd@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270427T190000
 SUMMARY:Suicide Silence
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -737,7 +530,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QccTJ3v70byBDDLU@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270430T190000
 SUMMARY:From The Jam
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -746,7 +539,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qngp7LBi_5f4m3Q4@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270501T120000
 SUMMARY:Wanderlust
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -754,8 +547,17 @@ URL:https://southampton.live/e/wanderlust-tm-LvZ18Qngp7LBi_5f4m3Q4.html
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/wanderlust-tickets-H8M05G?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QwAbHYZyqBBpebBT@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270508T190000
+SUMMARY:Fleetwood Unchained
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/fleetwood-unchained-tm-LvZ18QwAbHYZyqBBpebBT.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/fleetwood-unchained-tickets-KGCSVX?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QlRjZQVQLJeU6GV1@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270509T190000
 SUMMARY:Bleech 9:3
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -764,7 +566,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Q-lFjCxhQYZ0KvuM@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270515T190000
 SUMMARY:Whitesnake UK
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -773,7 +575,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QiX1R24FHi8DA-79@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270516T190000
 SUMMARY:Rust For Glory - A Tribute To Neil Young
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -782,7 +584,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnZ8ugHdTDMIZCFa@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270518T190000
 SUMMARY:Hang Massive
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -791,7 +593,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qr_ag0BQW8vqAzzs@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270520T190000
 SUMMARY:John Lydon - I could be wrong\, I could be right
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -800,7 +602,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QmI1pSIq0fF2seog@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270521T190000
 SUMMARY:The Marley Experience + New School Reggae Jams
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -809,7 +611,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qc7qs9fGOGtZ0G5P@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270523T190000
 SUMMARY:The Emerald Dawn
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -818,7 +620,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43392704@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270529T190000
 SUMMARY:The Stone Garden
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -827,7 +629,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QIg08Q_GQJ4uZFQX@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270529T190000
 SUMMARY:The Gods of Grunge Tour ft. STONEGARDEN & The Smashed In Pumpkins
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -836,7 +638,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QirhphQaLsB2CtZo@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270604T190000
 SUMMARY:Black Flag
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -845,7 +647,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QO63Mi1jKZZ0dv5v@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270605T190000
 SUMMARY:Chris Difford: An Intimate Evening with the Co-Founder of Squeeze
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -854,7 +656,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QE658qVoXzE2zG31@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270612T190000
 SUMMARY:Crazy Diamond - Pink Floyd Tribute
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -863,7 +665,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QLIlER33v8v16Rlg@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270618T190000
 SUMMARY:Know Your Enemy + Skabba
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -871,8 +673,17 @@ URL:https://southampton.live/e/know-your-enemy-skabba-tm-LvZ18QLIlER33v8v16Rlg.h
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/know-your-enemy-skabba-tickets-2HKM9Y?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QRHm9VphEJmtwpAL@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270619T190000
+SUMMARY:Rammlied + Popestars
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/rammlied-popestars-tm-LvZ18QRHm9VphEJmtwpAL.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/rammlied-popestars-tickets-X45K3J?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QEkULxmzm9agWEcr@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270626T190000
 SUMMARY:The Take That Experience / Wannabe
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -881,7 +692,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43410438@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Viper Soup Complex
@@ -891,7 +702,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QltG4kuKW_A_hC8B@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270627T190000
 SUMMARY:Spriggan Mist
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -900,16 +711,16 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QxA4vDABkZZM3iOW@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270703T190000
-SUMMARY:Re Verve & Ocean Cover Scene
+SUMMARY:Re Verve & Stereoironics
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/re-verve-ocean-cover-scene-tm-LvZ18QxA4vDABkZZM3iOW.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/re-verve-ocean-cover-scene-tickets-1P52MV?ref=ticketmaster\nDetails can change — check with the venue.
+URL:https://southampton.live/e/re-verve-stereoironics-tm-LvZ18QxA4vDABkZZM3iOW.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/re-verve-stereoironics-tickets-1P52MV?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QrrGh_-bRZZMp1aH@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270709T190000
 SUMMARY:Fontaines YC & Two door cinema clone
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -918,7 +729,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QmFqoCv8XOR56J-V@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270710T190000
 SUMMARY:Nickelback UK
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -927,7 +738,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QceS8bV7ZMh0z_Qs@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270716T190000
 SUMMARY:Motley Crude
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -936,7 +747,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QiwD0oQpfQQ9B80T@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270717T190000
 SUMMARY:Ultimate Leppard
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -945,7 +756,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnPqhYCeTAQjsVIp@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270718T190000
 SUMMARY:Overhead + Damanek
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -953,8 +764,17 @@ URL:https://southampton.live/e/overhead-damanek-tm-LvZ18QnPqhYCeTAQjsVIp.html
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/overhead-damanek-tickets-8WC0JR?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QN85-vjRKOZzUl4k@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270725T190000
+SUMMARY:The Fell w/ Billy Sheehan - RESCHEDULED DATE
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/the-fell-w-billy-sheehan-rescheduled-date-tm-LvZ18QN85-vjRKOZzUl4k.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-fell-w-billy-sheehan-rescheduled-date-tickets-120GS6?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QNfFKOdrrZZzlAbi@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270731T190000
 SUMMARY:Faith No Man + Alice in Chains UK
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -962,8 +782,17 @@ URL:https://southampton.live/e/faith-no-man-alice-in-chains-uk-tm-LvZ18QNfFKOdrr
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/faith-no-man-alice-in-chains-uk-tickets-HG0SQ2?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QOhX1kILPYZzwUZ6@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270806T190000
+SUMMARY:Love Distraction
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/love-distraction-tm-LvZ18QOhX1kILPYZzwUZ6.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/love-distraction-tickets-P4C61V?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QbdQrGMWR8ZwPxvO@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270807T190000
 SUMMARY:Type Of Negative + Pantera A.D.
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -972,7 +801,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43144003@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270821T110000
 SUMMARY:Nozfest
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -981,7 +810,7 @@ DESCRIPTION:Gig\nFree\nListed via Skiddle\nTickets: https://www.skiddle.com/fest
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QNy_k906G6xtWq5d@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270821T190000
 SUMMARY:A Foreigner's Journey
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -989,8 +818,26 @@ URL:https://southampton.live/e/a-foreigners-journey-tm-LvZ18QNy_k906G6xtWq5d.htm
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/a-foreigners-journey-tickets-THQMD6?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QYDHb378ggvV3Mob@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270822T190000
+SUMMARY:Retreat From Moscow + Freedom To Glide
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/retreat-from-moscow-freedom-to-glide-tm-LvZ18QYDHb378ggvV3Mob.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/retreat-from-moscow-freedom-to-glide-tickets-2N59K7?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qi_hVXAlz1OKBnVC@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270823T190000
+SUMMARY:Prong
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/prong-tm-LvZ18Qi_hVXAlz1OKBnVC.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/prong-tickets-W78RTD?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QiS-Uxj1La5J-WNF@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270903T190000
 SUMMARY:Johnny Cash Roadshow
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -998,17 +845,8 @@ URL:https://southampton.live/e/johnny-cash-roadshow-tm-LvZ18QiS-Uxj1La5J-WNF.htm
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/johnny-cash-roadshow-tickets-215MSW?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QRujKk67vHaen2k8@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270910T190000
-SUMMARY:Foo Fighters GB
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/foo-fighters-gb-tm-LvZ18QRujKk67vHaen2k8.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/foo-fighters-gb-tickets-02XGSZ?ref=ticketmaster\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-LvZ18QirzXUTCoIxBsWc6@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270911T190000
 SUMMARY:Sounds of Seattle
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1016,8 +854,26 @@ URL:https://southampton.live/e/sounds-of-seattle-tm-LvZ18QirzXUTCoIxBsWc6.html
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/sounds-of-seattle-tickets-R7N5XS?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:sg-43570835@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270912T190000
+SUMMARY:Doris Brendel
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/doris-brendel-sg-43570835.html
+DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43570835-doris-brendel-at-1865\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QsYQ32ZVNdN2dXLa@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270917T190000
+SUMMARY:The Jam'd + South Street
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/the-jamd-south-street-tm-LvZ18QsYQ32ZVNdN2dXLa.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-jamd-south-street-tickets-671NQX?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QNnlCoZbo8v1deKM@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270918T190000
 SUMMARY:Speaking in Tongues (Talking Heads tribute)
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1025,8 +881,26 @@ URL:https://southampton.live/e/speaking-in-tongues-talking-heads-tribute-tm-LvZ1
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/speaking-in-tongues-talking-heads-tribute-tickets-NV49WC?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QsPMktDarYb1aNnG@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270919T190000
+SUMMARY:Doris Brendel Band + 25 Yard Screamer
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/doris-brendel-band-25-yard-screamer-tm-LvZ18QsPMktDarYb1aNnG.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/doris-brendel-band-25-yard-screamer-tickets-WRD9YC?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QYoBREsiftXFG3mg@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270923T190000
+SUMMARY:96 Bitter Beings
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/96-bitter-beings-tm-LvZ18QYoBREsiftXFG3mg.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/96-bitter-beings-tickets-XDZWPK?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QtkkokPcrSI9JYcj@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270925T190000
 SUMMARY:Just Radiohead
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1035,7 +909,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QccW73d97Aq-boye@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271001T190000
 SUMMARY:Guns 2 Roses
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1044,7 +918,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QcbkrXylObHR34e1@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271013T190000
 SUMMARY:The Chats
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1053,7 +927,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Ql78WhqZQwFiONpa@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271015T190000
 SUMMARY:Dr Feelgood & Nine Below Zero
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1062,7 +936,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43127741@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271016T190000
 SUMMARY:Bruce Foxton '50 years of The Jam'
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1071,7 +945,7 @@ DESCRIPTION:Gig\n£32.50\nListed via Skiddle\nTickets: https://www.skiddle.com/w
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qm-twNip9ZmEd-a5@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271020T190000
 SUMMARY:Shaun Ryder
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1080,7 +954,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42822139@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271022T190000
 SUMMARY:Ruts DC Prestents The Ruts
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1089,7 +963,7 @@ DESCRIPTION:Gig\n£27.50\nListed via Skiddle\nTickets: https://www.skiddle.com/w
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QngBzmcmsdtT-6f6@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271022T190000
 SUMMARY:The Ruts '50 Years of Ruts music 1977-2027'
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1097,8 +971,17 @@ URL:https://southampton.live/e/the-ruts-50-years-of-ruts-music-1977-2027-tm-LvZ1
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-ruts-50-years-of-ruts-music-1977-2027-tickets-GFLSRK?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QwAIwSFy8dkHCaxa@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271029T190000
+SUMMARY:bROTHERS iN bAND the dIRE sTRAITS Tribute Show
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/brothers-in-band-the-dire-straits-tribute-show-tm-LvZ18QwAIwSFy8dkHCaxa.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/brothers-in-band-the-dire-straits-tribute-show-tickets-DHM5ZG?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18QnARLBja9YPhXsPk@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271106T190000
 SUMMARY:Erasured
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1107,7 +990,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43514080@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271125T190000
 SUMMARY:Dom Joly
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1116,7 +999,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QtZWhroecMTUqUPi@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271127T190000
 SUMMARY:Ed Force One + Priest Unleashed
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1124,17 +1007,44 @@ URL:https://southampton.live/e/ed-force-one-priest-unleashed-tm-LvZ18QtZWhroecMT
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/ed-force-one-priest-unleashed-tickets-ZC7HX4?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:sg-43468541@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20271210T190000
-SUMMARY:Space Cowboy
+UID:sk-43221037@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271204T184500
+SUMMARY:The 1865 - ROCK & EMO Foo Fighters GB - Pan UK - Unreal Blood
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
-URL:https://southampton.live/e/space-cowboy-sg-43468541.html
-DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43468541-space-cowboy-at-1865\nDetails can change — check with the venue.
+URL:https://southampton.live/e/the-1865-rock-emo-foo-fighters-gb-pan-uk-unreal-blood-sk-43221037.html
+DESCRIPTION:Gig\n£10–£28\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/The-1865/The-1865---ROCK--EMO-Foo-Fighters-GB---Pan-UK---Unreal-Blood/43221037/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-43221495@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271204T184500
+SUMMARY:The 1865 - ROCK & EMO Pan UK At The Disco - FFGB - Unreal Blood
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/the-1865-rock-emo-pan-uk-at-the-disco-ffgb-unreal-blood-sk-43221495.html
+DESCRIPTION:Gig\n£10–£28\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/The-1865/The-1865---ROCK--EMO-Pan-UK-At-The-Disco---FFGB---Unreal-Blood/43221495/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-43246691@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271210T193000
+SUMMARY:Space Cowboy - The Ultimate Tribute To Jamiroquai
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/space-cowboy-the-ultimate-tribute-to-jamiroquai-sk-43246691.html
+DESCRIPTION:Gig\n£19.64\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/The-1865/Space-Cowboy---The-Ultimate-Tribute-To-Jamiroquai/43246691/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qc6hc1VG-87fWCcf@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271211T190000
+SUMMARY:Straighten Out
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/straighten-out-tm-LvZ18Qc6hc1VG-87fWCcf.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/straighten-out-tickets-YXNRPW?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Ql_v-q-8EzGFIqfq@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20280215T190000
 SUMMARY:The Watch Plays Genesis
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -1143,7 +1053,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43380734@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20280729T190000
 SUMMARY:A Foreigners Journey
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR

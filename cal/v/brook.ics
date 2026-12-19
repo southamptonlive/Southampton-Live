@@ -6,161 +6,17 @@ X-WR-CALNAME:The Brook — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:br-listening-room-live-sessions-2026-11-19@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261119T193000
-SUMMARY:Listening Room - Live Sessions
+UID:tm-LvZ18QnReJBAd1Y3MEvMJ@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261219T190000
+SUMMARY:Loonee Toons - Christmas Party
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/listening-room-live-sessions-br-listening-room-live-sessions-2026-11-19.html
-DESCRIPTION:Gig\n£6–£19.25\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/listening-room-live-the-brook-tickets/14306014\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-dessie-magee-venue-upgrade-2026-11-20@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261120T200000
-SUMMARY:Dessie Magee (Venue Upgrade)
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/dessie-magee-venue-upgrade-br-dessie-magee-venue-upgrade-2026-11-20.html
-DESCRIPTION:Gig\n£18.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/dessie-magee-venue-upgrade-the-brook-tickets/14430004\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sg-42742024@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261121T193000
-SUMMARY:Oh My God! It's The Church
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/oh-my-god-its-the-church-sg-42742024.html
-DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/42742024-oh-my-god-its-the-church-at-brook\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-omg-it-s-the-church-2026-11-21@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261121T203000
-SUMMARY:OMG It's the Church
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/omg-its-the-church-br-omg-it-s-the-church-2026-11-21.html
-DESCRIPTION:Gig\n£20.90\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/omg-its-the-church-the-brook-tickets/13945024\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-evergrey-2026-11-25@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261125T190000
-SUMMARY:Evergrey
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/evergrey-br-evergrey-2026-11-25.html
-DESCRIPTION:Gig\n£27.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/evergrey-the-brook-tickets/14973773\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-elles-bailey-2026-11-26@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261126T193000
-SUMMARY:Elles Bailey
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/elles-bailey-br-elles-bailey-2026-11-26.html
-DESCRIPTION:Gig\n£23–£25\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/elles-bailey-the-brook-tickets/14828063\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-d4511196-a7b@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261127T190000
-SUMMARY:Winter Metal Meltdown - Southampton
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/winter-metal-meltdown-southampton-fat-d4511196-a7b.html
-DESCRIPTION:Gig\n£30.80\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gm5pun5x/winter-metal-meltdown-southampton\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-girlschool-2026-11-27@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261127T193000
-SUMMARY:Girlschool
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/girlschool-br-girlschool-2026-11-27.html
-DESCRIPTION:Gig\n£30.80\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/girlschool-the-brook-tickets/14965503\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-los-pacaminos-featuring-paul-young-2026-11-28@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261128T201500
-SUMMARY:Los Pacaminos Featuring Paul Young
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/los-pacaminos-featuring-paul-young-br-los-pacaminos-featuring-paul-young-2026-11-28.html
-DESCRIPTION:Gig\n£27.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/los-pacaminos-featuring-paul-young-the-brook-tickets/14716103\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-jesus-jones-35-year-anniversary-of-doubt-2026-11-29@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261129T203000
-SUMMARY:Jesus Jones 35 Year Anniversary of Doubt
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/jesus-jones-35-year-anniversary-of-doubt-br-jesus-jones-35-year-anniversary-of-doubt-2026-11-29.html
-DESCRIPTION:Gig\n£22\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/jesus-jones-35-year-anniversary-the-brook-tickets/14740803\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-ssj-christmas-choir-2026-12-02@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261202T171500
-SUMMARY:SSJ Christmas Choir
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/ssj-christmas-choir-br-ssj-christmas-choir-2026-12-02.html
-DESCRIPTION:Gig\n£6\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/ssj-christmas-choir-the-brook-tickets/14443114\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-legend-a-tribute-to-bob-marley-2026-12-04@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261204T201000
-SUMMARY:Legend - A Tribute To Bob Marley
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/legend-a-tribute-to-bob-marley-br-legend-a-tribute-to-bob-marley-2026-12-04.html
-DESCRIPTION:Gig\n£19.80\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/legend-a-tribute-the-brook-tickets/14255894\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-mainly-madness-2026-12-05@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261205T200000
-SUMMARY:Mainly Madness
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/mainly-madness-br-mainly-madness-2026-12-05.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/mainly-madness-the-brook-tickets/14275814\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-jamie-and-the-falcons-2026-12-06@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261206T193000
-SUMMARY:Jamie and The Falcons
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/jamie-and-the-falcons-br-jamie-and-the-falcons-2026-12-06.html
-DESCRIPTION:Gig\n£26.40\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/jamie-and-the-falcons-the-brook-tickets/14994873\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-cloudbusting-the-music-of-kate-bush-2026-12-11@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261211T203000
-SUMMARY:Cloudbusting: The Music of Kate Bush.
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/cloudbusting-the-music-of-kate-bush-br-cloudbusting-the-music-of-kate-bush-2026-12-11.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/cloudbusting-the-music-of-kate-the-brook-tickets/14126384\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-t-rextasy-2026-12-12@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261212T203000
-SUMMARY:T.Rextasy
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/trextasy-br-t-rextasy-2026-12-12.html
-DESCRIPTION:Gig\n£18.15\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/trextasy-the-brook-tickets/14112844\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-foo-forgers-with-special-guests-foo-farm-2026-12-18@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261218T193000
-SUMMARY:Foo Forgers with special guests Foo Farmers
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/foo-forgers-with-special-guests-foo-farmers-br-foo-forgers-with-special-guests-foo-farm-2026-12-18.html
-DESCRIPTION:Gig\n£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/foo-forgers-with-special-guests-the-brook-tickets/15027453\nDetails can change — check with the venue.
+URL:https://southampton.live/e/loonee-toons-christmas-party-tm-LvZ18QnReJBAd1Y3MEvMJ.html
+DESCRIPTION:Gig\n£19.80\nListed via Ticketmaster\nTickets: https://www.universe.com/events/loonee-toons-christmas-party-tickets-QWGTHS?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43425112@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261219T190000
 SUMMARY:Loonee Tunes
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
@@ -168,350 +24,377 @@ URL:https://southampton.live/e/loonee-tunes-sg-43425112.html
 DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43425112-loonee-tunes-at-brook\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-loonee-toons-christmas-party-2026-12-19@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261219T200000
-SUMMARY:Loonee Toons - Christmas Party
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/loonee-toons-christmas-party-br-loonee-toons-christmas-party-2026-12-19.html
-DESCRIPTION:Gig\n£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/loonee-toons-christmas-the-brook-tickets/15015013\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-n-y-e-with-the-underdogs-2026-12-31@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261231T203000
+UID:tm-LvZ18QcGsvACpzI1KPZ8u@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261231T193000
 SUMMARY:N.Y.E. With The Underdogs
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/nye-with-the-underdogs-br-n-y-e-with-the-underdogs-2026-12-31.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/nye-with-the-underdogs-the-brook-tickets/14382964\nDetails can change — check with the venue.
+URL:https://southampton.live/e/nye-with-the-underdogs-tm-LvZ18QcGsvACpzI1KPZ8u.html
+DESCRIPTION:Gig\n£11\nListed via Ticketmaster\nTickets: https://www.universe.com/events/n-y-e-with-the-underdogs-tickets-BHC1RW?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-money-for-nothing-2027-01-09@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270109T203000
+UID:tm-LvZ18QnRJXVQNShy_La1E@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270109T193000
 SUMMARY:Money For Nothing
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/money-for-nothing-br-money-for-nothing-2027-01-09.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/money-for-nothing-the-brook-tickets/14070494\nDetails can change — check with the venue.
+URL:https://southampton.live/e/money-for-nothing-tm-LvZ18QnRJXVQNShy_La1E.html
+DESCRIPTION:Gig\n£27.50\nListed via Ticketmaster\nTickets: https://www.universe.com/events/money-for-nothing-tickets-C90F7G?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-oye-santana-derick-clapton-the-dynamos-2027-01-15@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270115T193000
+UID:tm-LvZ18QnRXwokBrnphfHPW@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270115T190000
 SUMMARY:Oye Santana + Derick Clapton & The Dynamos
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/oye-santana-derick-clapton-the-dynamos-br-oye-santana-derick-clapton-the-dynamos-2027-01-15.html
-DESCRIPTION:Gig\n£22\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/oye-santana-derick-clapton-the-brook-tickets/14824833\nDetails can change — check with the venue.
+URL:https://southampton.live/e/oye-santana-derick-clapton-the-dynamos-tm-LvZ18QnRXwokBrnphfHPW.html
+DESCRIPTION:Gig\n£22\nListed via Ticketmaster\nTickets: https://www.universe.com/events/oye-santana-derick-clapton-the-dynamos-tickets-CZ7W2X?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-fleetwood-bac-2027-01-16@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270116T201500
+UID:tm-LvZ18QlOrEK03ktDyKcY7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270116T190000
 SUMMARY:Fleetwood Bac
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/fleetwood-bac-br-fleetwood-bac-2027-01-16.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/fleetwood-bac-the-brook-tickets/14345354\nDetails can change — check with the venue.
+URL:https://southampton.live/e/fleetwood-bac-tm-LvZ18QlOrEK03ktDyKcY7.html
+DESCRIPTION:Gig\n£19.80\nListed via Ticketmaster\nTickets: https://www.universe.com/events/fleetwood-bac-tickets-QD8M32?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-beatallica-2027-01-20@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270120T193000
+UID:tm-LvZ18QmefF500krUoRiyR@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270120T190000
 SUMMARY:Beatallica
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/beatallica-br-beatallica-2027-01-20.html
-DESCRIPTION:Gig\n£18.70\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/beatallica-the-brook-tickets/14403654\nDetails can change — check with the venue.
+URL:https://southampton.live/e/beatallica-tm-LvZ18QmefF500krUoRiyR.html
+DESCRIPTION:Gig\n£18.70\nListed via Ticketmaster\nTickets: https://www.universe.com/events/beatallica-tickets-0DMTCZ?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-hi-on-maiden-2027-01-23@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270123T203000
+UID:tm-LvZ18QnRTInYHMBUakO1n@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270123T193000
 SUMMARY:Hi-On Maiden
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/hi-on-maiden-br-hi-on-maiden-2027-01-23.html
-DESCRIPTION:Gig\n£15.40\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/hi-on-maiden-the-brook-tickets/14210964\nDetails can change — check with the venue.
+URL:https://southampton.live/e/hi-on-maiden-tm-LvZ18QnRTInYHMBUakO1n.html
+DESCRIPTION:Gig\n£15.40\nListed via Ticketmaster\nTickets: https://www.universe.com/events/hi-on-maiden-tickets-V0D7QT?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-bywater-call-2027-01-28@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270128T200000
+UID:tm-LvZ18QnYvN8fv0imkI4AP@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270128T193000
 SUMMARY:Bywater Call
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/bywater-call-br-bywater-call-2027-01-28.html
-DESCRIPTION:Gig\n£23–£25\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/bywater-call-the-brook-tickets/14781353\nDetails can change — check with the venue.
+URL:https://southampton.live/e/bywater-call-tm-LvZ18QnYvN8fv0imkI4AP.html
+DESCRIPTION:Gig\n£28.60\nListed via Ticketmaster\nTickets: https://www.universe.com/events/bywater-call-tickets-9TCS3F?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-all-the-queen-s-men-2027-01-29@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270129T193000
-SUMMARY:All The Queen's Men...
+UID:tm-LvZ18Qm6ev2Ag8bIdOVBI@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270129T190000
+SUMMARY:All The Queen's Men
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/all-the-queens-men-br-all-the-queen-s-men-2027-01-29.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/all-the-queens-men-the-brook-tickets/14406194\nDetails can change — check with the venue.
+URL:https://southampton.live/e/all-the-queens-men-tm-LvZ18Qm6ev2Ag8bIdOVBI.html
+DESCRIPTION:Gig\n£33\nListed via Ticketmaster\nTickets: https://www.universe.com/events/all-the-queens-men-tickets-4L190V?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnV2BH96Nzj65DJt@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270130T190000
 SUMMARY:No Jacket Required
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
 URL:https://southampton.live/e/no-jacket-required-tm-LvZ18QnV2BH96Nzj65DJt.html
-DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/no-jacket-required-tickets-57KNF2?ref=ticketmaster\nDetails can change — check with the venue.
+DESCRIPTION:Gig\n£27.50\nListed via Ticketmaster\nTickets: https://www.universe.com/events/no-jacket-required-tickets-57KNF2?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-martyn-joseph-2027-01-31@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18QnVK0Z5coLp55tCO@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270131T190000
 SUMMARY:Martyn Joseph
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/martyn-joseph-br-martyn-joseph-2027-01-31.html
-DESCRIPTION:Gig\n£26.40\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/martyn-joseph-the-brook-tickets/15029203\nDetails can change — check with the venue.
+URL:https://southampton.live/e/martyn-joseph-tm-LvZ18QnVK0Z5coLp55tCO.html
+DESCRIPTION:Gig\n£26.40\nListed via Ticketmaster\nTickets: https://www.universe.com/events/martyn-joseph-tickets-LRDWX7?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-antarctic-monkeys-2027-02-05@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270205T193000
+UID:tm-LvZ18QnVLJ0Q8h5OZ4mrv@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270205T190000
 SUMMARY:Antarctic Monkeys
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/antarctic-monkeys-br-antarctic-monkeys-2027-02-05.html
-DESCRIPTION:Gig\n£22\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/antarctic-monkeys-the-brook-tickets/15027403\nDetails can change — check with the venue.
+URL:https://southampton.live/e/antarctic-monkeys-tm-LvZ18QnVLJ0Q8h5OZ4mrv.html
+DESCRIPTION:Gig\n£22\nListed via Ticketmaster\nTickets: https://www.universe.com/events/antarctic-monkeys-tickets-5Z8Q93?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-metallica-reloaded-2027-02-06@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270206T192000
+UID:tm-LvZ18QmenEtYqEzcuOsG3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270206T190000
 SUMMARY:Metallica Reloaded
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/metallica-reloaded-br-metallica-reloaded-2027-02-06.html
-DESCRIPTION:Gig\n£20.35\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/metallica-reloaded-the-brook-tickets/14403724\nDetails can change — check with the venue.
+URL:https://southampton.live/e/metallica-reloaded-tm-LvZ18QmenEtYqEzcuOsG3.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/metallica-reloaded-tickets-2PMLFT?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-bifr-st-the-final-farewell-2027-02-12@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18QiKTjdqPkLZcnoxL@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270212T193000
-SUMMARY:BIFRÖST — The Final Farewell
+SUMMARY:BIFRÖST — THE FINAL FAREWELL
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/bifrost-the-final-farewell-br-bifr-st-the-final-farewell-2027-02-12.html
-DESCRIPTION:Gig\n£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/bifrst-the-final-farewell-the-brook-tickets/14364744\nDetails can change — check with the venue.
+URL:https://southampton.live/e/bifrost-the-final-farewell-tm-LvZ18QiKTjdqPkLZcnoxL.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/bifrost-the-final-farewell-tickets-NTG2QC?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-ariel-posen-2027-02-15@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270215T193000
+UID:tm-LvZ18QnVIIOI2KuidYki7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270215T190000
 SUMMARY:Ariel Posen
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/ariel-posen-br-ariel-posen-2027-02-15.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/ariel-posen-the-brook-tickets/14976393\nDetails can change — check with the venue.
+URL:https://southampton.live/e/ariel-posen-tm-LvZ18QnVIIOI2KuidYki7.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/ariel-posen-tickets-DGFJRK?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-beaux-gris-gris-the-apocalypse-2027-02-18@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270218T193000
+UID:tm-LvZ18QnPzGTiU9mc0S-wv@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270218T190000
 SUMMARY:Beaux Gris Gris & The Apocalypse
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/beaux-gris-gris-the-apocalypse-br-beaux-gris-gris-the-apocalypse-2027-02-18.html
-DESCRIPTION:Gig\n£24.75\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/beaux-gris-gris-the-the-brook-tickets/14981453\nDetails can change — check with the venue.
+URL:https://southampton.live/e/beaux-gris-gris-the-apocalypse-tm-LvZ18QnPzGTiU9mc0S-wv.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/beaux-gris-gris-the-apocalypse-tickets-7G6X9K?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-downloaded-2027-02-20@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270220T193000
-SUMMARY:Downloaded
+UID:tm-LvZ18QnPwNQOGSI5vt4fP@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270220T190000
+SUMMARY:The Gig Cartel Presents Downloaded
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/downloaded-br-downloaded-2027-02-20.html
-DESCRIPTION:Gig\n£19.25\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/downloaded-the-brook-tickets/14865693\nDetails can change — check with the venue.
+URL:https://southampton.live/e/the-gig-cartel-presents-downloaded-tm-LvZ18QnPwNQOGSI5vt4fP.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-gig-cartel-presents-downloaded-tickets-80WFPG?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-russ-ballard-his-all-star-band-2027-02-21@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270221T193000
+UID:tm-LvZ18QRz2e_vHXv25TXKx@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270221T190000
 SUMMARY:Russ Ballard & His All Star Band
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/russ-ballard-his-all-star-band-br-russ-ballard-his-all-star-band-2027-02-21.html
-DESCRIPTION:Gig\n£27.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/russ-ballard-his-all-the-brook-tickets/15057083\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:br-listening-room-live-sessions-2027-02-25@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270225T193000
-SUMMARY:Listening Room - Live Sessions
-LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/listening-room-live-sessions-br-listening-room-live-sessions-2027-02-25.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/listening-room-live-the-brook-tickets/14448104\nDetails can change — check with the venue.
+URL:https://southampton.live/e/russ-ballard-his-all-star-band-tm-LvZ18QRz2e_vHXv25TXKx.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/russ-ballard-his-all-star-band-tickets-T85F39?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43466417@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270225T193000
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270225T190000
 SUMMARY:Charlotte Carpenter
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
 URL:https://southampton.live/e/charlotte-carpenter-sg-43466417.html
 DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43466417-charlotte-carpenter-at-brook\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-johnny-cash-roadshow-still-walking-the-l-2027-02-26@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270226T203000
+UID:tm-LvZ18QRLaPEIgrh2l45E3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270225T190000
+SUMMARY:Listening Room - Live Sessions Edition 4
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/listening-room-live-sessions-edition-4-tm-LvZ18QRLaPEIgrh2l45E3.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/listening-room-live-sessions-edition-4-tickets-60LP94?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnPiBE1Kc3Totf7q@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270226T190000
 SUMMARY:Johnny Cash Roadshow - Still Walking The Line At 95
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/johnny-cash-roadshow-still-walking-the-line-at-95-br-johnny-cash-roadshow-still-walking-the-l-2027-02-26.html
-DESCRIPTION:Gig\n£22\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/johnny-cash-roadshow-the-brook-tickets/14752943\nDetails can change — check with the venue.
+URL:https://southampton.live/e/johnny-cash-roadshow-still-walking-the-line-at-95-tm-LvZ18QnPiBE1Kc3Totf7q.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/johnny-cash-roadshow-still-walking-the-line-at-95-tickets-4WD9XF?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-king-king-acoustic-2027-03-01@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270301T193000
+UID:tm-LvZ18QmzHjJSSFIA_ImVk@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270301T190000
 SUMMARY:King King Acoustic
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/king-king-acoustic-br-king-king-acoustic-2027-03-01.html
-DESCRIPTION:Gig\n£29.15\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/king-king-acoustic-the-brook-tickets/14429104\nDetails can change — check with the venue.
+URL:https://southampton.live/e/king-king-acoustic-tm-LvZ18QmzHjJSSFIA_ImVk.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/king-king-acoustic-tickets-VFS1K9?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-signs-of-the-swarm-2027-03-06@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18QnVtxiFXoOc-5mIO@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270306T180000
 SUMMARY:Signs of the Swarm
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/signs-of-the-swarm-br-signs-of-the-swarm-2027-03-06.html
-DESCRIPTION:Gig\n£24.20\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/signs-of-the-swarm-the-brook-tickets/14306174\nDetails can change — check with the venue.
+URL:https://southampton.live/e/signs-of-the-swarm-tm-LvZ18QnVtxiFXoOc-5mIO.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/signs-of-the-swarm-tickets-WRNGJY?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-steve-n-seagulls-ben-mckelvey-2027-03-08@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270308T193000
-SUMMARY:Steve 'n' Seagulls\, Ben McKelvey
+UID:tm-LvZ18QnVnI5pGQU52Qe7C@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270308T190000
+SUMMARY:Steve 'n' Seagulls
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/steve-n-seagulls-ben-mckelvey-br-steve-n-seagulls-ben-mckelvey-2027-03-08.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/steve-n-seagulls-ben-mckelvey-the-brook-tickets/14821263\nDetails can change — check with the venue.
+URL:https://southampton.live/e/steve-n-seagulls-tm-LvZ18QnVnI5pGQU52Qe7C.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/steve-n-seagulls-tickets-G6MV0Z?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-alcest-2027-03-16@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18QsTVhT1g7s7RxPGI@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270312T193000
+SUMMARY:Limped Bizkit
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/limped-bizkit-tm-LvZ18QsTVhT1g7s7RxPGI.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/limped-bizkit-tickets-32K1R9?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QsYyqRV_15XaD0b2@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270313T193000
+SUMMARY:The Phonics - 'Word Gets Around' 30th Anniversary Tour
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/the-phonics-word-gets-around-30th-anniversary-tour-tm-LvZ18QsYyqRV_15XaD0b2.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-phonics-word-gets-around-30th-anniversary-tour-tickets-WF3QKJ?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnPEw0NmY133QHSw@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270316T190000
 SUMMARY:Alcest
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/alcest-br-alcest-2027-03-16.html
-DESCRIPTION:Gig\n£30.25\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/alcest-the-brook-tickets/14288024\nDetails can change — check with the venue.
+URL:https://southampton.live/e/alcest-tm-LvZ18QnPEw0NmY133QHSw.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/alcest-tickets-2F4C81?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-jam-baxter-2027-03-18@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18Qme6RlobKd2rRlLL@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270318T190000
 SUMMARY:Jam Baxter
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/jam-baxter-br-jam-baxter-2027-03-18.html
-DESCRIPTION:Gig\n£22\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/jam-baxter-the-brook-tickets/14403634\nDetails can change — check with the venue.
+URL:https://southampton.live/e/jam-baxter-tm-LvZ18Qme6RlobKd2rRlLL.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/jam-baxter-tickets-XW3K69?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-eddie-9v-2027-03-24@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270324T193000
-SUMMARY:Eddie 9V
+UID:tm-LvZ18QYUJ_iGvy7-I1Q_P@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270320T193000
+SUMMARY:Coldplace - The World's Leading Tribute to Coldplay
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/eddie-9v-br-eddie-9v-2027-03-24.html
-DESCRIPTION:Gig\n£27.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/eddie-9v-the-brook-tickets/14356654\nDetails can change — check with the venue.
+URL:https://southampton.live/e/coldplace-the-worlds-leading-tribute-to-coldplay-tm-LvZ18QYUJ_iGvy7-I1Q_P.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/coldplace-the-worlds-leading-tribute-to-coldplay-tickets-HDW05M?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-dirty-dc-special-bon-scott-brian-johnson-2027-03-27@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270327T201500
+UID:tm-LvZ18QlBMaI4k_YHXNl0e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270324T190000
+SUMMARY:Eddie 9v
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/eddie-9v-tm-LvZ18QlBMaI4k_YHXNl0e.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/eddie-9v-tickets-KX6GZD?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QRpVp6seMuFHUUMl@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270327T190000
 SUMMARY:Dirty DC - Special Bon Scott / Brian Johnson Show
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/dirty-dc-special-bon-scott-brian-johnson-show-br-dirty-dc-special-bon-scott-brian-johnson-2027-03-27.html
-DESCRIPTION:Gig\n£19.80\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/dirty-dc-special-the-brook-tickets/14442894\nDetails can change — check with the venue.
+URL:https://southampton.live/e/dirty-dc-special-bon-scott-brian-johnson-show-tm-LvZ18QRpVp6seMuFHUUMl.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/dirty-dc-special-bon-scott-brian-johnson-show-tickets-5S213Y?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-showhawk-duo-2027-03-28@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-1AwZk40GkdL0Z-5@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270328T193000
 SUMMARY:Showhawk Duo
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/showhawk-duo-br-showhawk-duo-2027-03-28.html
-DESCRIPTION:Gig\n£20.35\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/showhawk-duo-the-brook-tickets/14420114\nDetails can change — check with the venue.
+URL:https://southampton.live/e/showhawk-duo-tm-1AwZk40GkdL0Z-5.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketweb.uk/event/showhawk-duo-the-brook-tickets/14420114?REFERRAL_ID=tmfeed\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-noasis-2027-04-02@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270402T210000
+UID:tm-LvZ18QwAS6RBQrwBcG4Ym@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270331T190000
+SUMMARY:Fun Lovin Criminals
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/fun-lovin-criminals-tm-LvZ18QwAS6RBQrwBcG4Ym.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/fun-lovin-criminals-tickets-WM7G2K?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QRoxvrk032ojk3CT@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270402T193000
 SUMMARY:Noasis
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/noasis-br-noasis-2027-04-02.html
-DESCRIPTION:Gig\n£19.80\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/noasis-the-brook-tickets/14439764\nDetails can change — check with the venue.
+URL:https://southampton.live/e/noasis-tm-LvZ18QRoxvrk032ojk3CT.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/noasis-tickets-B2RJ54?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-quo-connection-2027-04-03@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270403T200000
+UID:tm-LvZ18QnPJuZlGyfJrtf4h@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270403T190000
 SUMMARY:Quo Connection
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/quo-connection-br-quo-connection-2027-04-03.html
-DESCRIPTION:Gig\n£19.80\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/quo-connection-the-brook-tickets/14828773\nDetails can change — check with the venue.
+URL:https://southampton.live/e/quo-connection-tm-LvZ18QnPJuZlGyfJrtf4h.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/quo-connection-tickets-F1QN3Z?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-the-anchoress-2027-04-08@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18QRjFoOVJXrTH54hG@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270408T190000
 SUMMARY:The Anchoress
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/the-anchoress-br-the-anchoress-2027-04-08.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/the-anchoress-the-brook-tickets/14446314\nDetails can change — check with the venue.
+URL:https://southampton.live/e/the-anchoress-tm-LvZ18QRjFoOVJXrTH54hG.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-anchoress-tickets-5329SG?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-hairforce-5-2027-04-17@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270417T204500
+UID:tm-LvZ18QRGq5MyJjnsR9GvF@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270417T193000
 SUMMARY:Hairforce 5
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/hairforce-5-br-hairforce-5-2027-04-17.html
-DESCRIPTION:Gig\n£14.30\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/hairforce-5-the-brook-tickets/14436954\nDetails can change — check with the venue.
+URL:https://southampton.live/e/hairforce-5-tm-LvZ18QRGq5MyJjnsR9GvF.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/hairforce-5-tickets-W38XV4?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-cody-pennington-2027-04-18@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-15dFZ_pp_8Z-Y@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270418T190000
 SUMMARY:Cody Pennington
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/cody-pennington-br-cody-pennington-2027-04-18.html
-DESCRIPTION:Gig\n£23–£25\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/cody-pennington-the-brook-tickets/14424334\nDetails can change — check with the venue.
+URL:https://southampton.live/e/cody-pennington-tm-15dFZ_pp_8Z-Y.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketweb.uk/event/cody-pennington-the-brook-tickets/14424334?REFERRAL_ID=tmfeed\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-deeper-purple-machine-head-tour-2027-2027-04-22@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270422T200000
+UID:tm-LvZ18QnP_aKsoLPCrN1y9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270422T190000
 SUMMARY:Deeper Purple – Machine Head Tour 2027
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/deeper-purple-machine-head-tour-2027-br-deeper-purple-machine-head-tour-2027-2027-04-22.html
-DESCRIPTION:Gig\n£19.25\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/deeper-purple-machine-head-the-brook-tickets/14317704\nDetails can change — check with the venue.
+URL:https://southampton.live/e/deeper-purple-machine-head-tour-2027-tm-LvZ18QnP_aKsoLPCrN1y9.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/deeper-purple-machine-head-tour-2027-tickets-V25LGS?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-brave-rival-2027-05-01@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18Ql50rOWDTBVphXBJ@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270501T190000
 SUMMARY:Brave Rival
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/brave-rival-br-brave-rival-2027-05-01.html
-DESCRIPTION:Gig\n£19.80\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/brave-rival-the-brook-tickets/14334024\nDetails can change — check with the venue.
+URL:https://southampton.live/e/brave-rival-tm-LvZ18Ql50rOWDTBVphXBJ.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/brave-rival-tickets-V8BSGL?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-toby-lee-2027-05-09@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270509T190000
+UID:tm-LvZ18QnP4UXQQiqcfDDMW@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270509T183000
 SUMMARY:Toby Lee
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/toby-lee-br-toby-lee-2027-05-09.html
-DESCRIPTION:Gig\n£29.70\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/toby-lee-the-brook-tickets/14819593\nDetails can change — check with the venue.
+URL:https://southampton.live/e/toby-lee-tm-LvZ18QnP4UXQQiqcfDDMW.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/toby-lee-tickets-FGQTZ4?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-arkayla-2027-05-15@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18Qi2_PvOHMOO7C2O4@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270515T190000
 SUMMARY:Arkayla
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/arkayla-br-arkayla-2027-05-15.html
-DESCRIPTION:Gig\n£19.25\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/arkayla-the-brook-tickets/14369694\nDetails can change — check with the venue.
+URL:https://southampton.live/e/arkayla-tm-LvZ18Qi2_PvOHMOO7C2O4.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/arkayla-tickets-NS4LKR?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43518542@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270521T190000
 SUMMARY:Soul 45 djs
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
@@ -519,44 +402,62 @@ URL:https://southampton.live/e/soul-45-djs-sg-43518542.html
 DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43518542-soul-45-djs-at-brook\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-soulsville-revue-2027-05-21@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270521T193000
+UID:tm-LvZ18QRql_x4K8WO_ZO7V@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270521T190000
 SUMMARY:Soulsville Revue
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/soulsville-revue-br-soulsville-revue-2027-05-21.html
-DESCRIPTION:Gig\n£22\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/soulsville-revue-the-brook-tickets/14408434\nDetails can change — check with the venue.
+URL:https://southampton.live/e/soulsville-revue-tm-LvZ18QRql_x4K8WO_ZO7V.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/soulsville-revue-tickets-MF138T?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-johnny-hates-jazz-the-shattered-dreams-t-2027-05-22@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20270522T193000
+UID:tm-LvZ18QcGgULHDOt-ArVxQ@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270522T190000
 SUMMARY:Johnny Hates Jazz - The Shattered Dreams Tour
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/johnny-hates-jazz-the-shattered-dreams-tour-br-johnny-hates-jazz-the-shattered-dreams-t-2027-05-22.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/johnny-hates-jazz-the-brook-tickets/14382854\nDetails can change — check with the venue.
+URL:https://southampton.live/e/johnny-hates-jazz-the-shattered-dreams-tour-tm-LvZ18QcGgULHDOt-ArVxQ.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/johnny-hates-jazz-the-shattered-dreams-tour-tickets-MF74N0?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-curved-air-farewell-tour-2026-2027-09-02@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-LvZ18QsGssbyMrbwg8q-A@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270524T190000
+SUMMARY:The Bros. Landreth: Tumbling Wild Tour 2027
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/the-bros-landreth-tumbling-wild-tour-2027-tm-LvZ18QsGssbyMrbwg8q-A.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/the-bros-landreth-tumbling-wild-tour-2027-tickets-6MFGVY?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnPo_CQQiqcfDDEB@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270902T190000
-SUMMARY:Curved Air Farewell Tour 2026
+SUMMARY:Curved Air Farewell Tour 2027
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/curved-air-farewell-tour-2026-br-curved-air-farewell-tour-2026-2027-09-02.html
-DESCRIPTION:Gig\n£26.40\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/curved-air-farewell-tour-2026-the-brook-tickets/14105414\nDetails can change — check with the venue.
+URL:https://southampton.live/e/curved-air-farewell-tour-2027-tm-LvZ18QnPo_CQQiqcfDDEB.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/curved-air-farewell-tour-2027-tickets-V8Y5WQ?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-elo-again-moved-from-8th-january-2027-10-16@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20271016T201500
-SUMMARY:ELO Again (Moved from 8th January)
+UID:tm-LvZ18Qsl2n98mX2C8Kq76@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270905T190000
+SUMMARY:Love/Hate: 35th Anniversary of "Wasted In America"
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/elo-again-moved-from-8th-january-br-elo-again-moved-from-8th-january-2027-10-16.html
-DESCRIPTION:Gig\n£11–£16.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/elo-again-moved-from-8th-the-brook-tickets/14075284\nDetails can change — check with the venue.
+URL:https://southampton.live/e/lovehate-35th-anniversary-of-wasted-in-america-tm-LvZ18Qsl2n98mX2C8Kq76.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/love-hate-35th-anniversary-of-wasted-in-america-tickets-F2S9QH?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnR7NVx9d7MAEvVf@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271016T190000
+SUMMARY:ELO Again
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/elo-again-tm-LvZ18QnR7NVx9d7MAEvVf.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/elo-again-tickets-19JV7Q?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QmwUGZc-rFCWcO78@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271019T190000
 SUMMARY:Newton Faulkner's 20 Year Anniversary Tour of 'Hands Built By Robots'
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
@@ -564,26 +465,71 @@ URL:https://southampton.live/e/newton-faulkners-20-year-anniversary-tour-of-hand
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/newton-faulkners-20-year-anniversary-tour-of-hands-built-by-robots-tickets-4YR1GW?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-newton-faulkner-sold-out-new-date-added-2027-10-19@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-1AwZk4PGkdcEY-V@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271019T193000
 SUMMARY:Newton Faulkner - Sold Out - New Date Added
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/newton-faulkner-sold-out-new-date-added-br-newton-faulkner-sold-out-new-date-added-2027-10-19.html
-DESCRIPTION:Gig\n£20.90\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/newton-faulkner-sold-the-brook-tickets/14424724\nDetails can change — check with the venue.
+URL:https://southampton.live/e/newton-faulkner-sold-out-new-date-added-tm-1AwZk4PGkdcEY-V.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketweb.uk/event/newton-faulkner-sold-the-brook-tickets/14424724?REFERRAL_ID=tmfeed\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-bon-giovi-2027-10-30@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20271030T203000
+UID:tm-LvZ18QRxwbxSfq7kWo2kh@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271030T193000
 SUMMARY:Bon Giovi
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/bon-giovi-br-bon-giovi-2027-10-30.html
-DESCRIPTION:Gig\n£18.70\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/bon-giovi-the-brook-tickets/14448574\nDetails can change — check with the venue.
+URL:https://southampton.live/e/bon-giovi-tm-LvZ18QRxwbxSfq7kWo2kh.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/bon-giovi-tickets-ZMKP0B?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QsqjF0eG67FuXhdk@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271112T193000
+SUMMARY:T'PAU
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/tpau-tm-LvZ18QsqjF0eG67FuXhdk.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/tpau-tickets-5XPT27?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-43545590@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271126T193000
+SUMMARY:Vicky Jackson as PINK
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/vicky-jackson-as-pink-sg-43545590.html
+DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43545590-vicky-jackson-as-pink-at-brook\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QYc8cAK4QEascJT3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271126T193000
+SUMMARY:PINK by Vicky Jackson
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/pink-by-vicky-jackson-tm-LvZ18QYc8cAK4QEascJT3.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/pink-by-vicky-jackson-tickets-CF3BV4?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QwZI-CfqEq4n8H4E@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271210T193000
+SUMMARY:Los Pacaminos Featuring Paul Young
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/los-pacaminos-featuring-paul-young-tm-LvZ18QwZI-CfqEq4n8H4E.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/los-pacaminos-featuring-paul-young-tickets-47Q2K0?ref=ticketmaster\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QsYS70TXv9FBqJqk@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271217T190000
+SUMMARY:Cloudbusting: The Music of Kate Bush 2027
+LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
+URL:https://southampton.live/e/cloudbusting-the-music-of-kate-bush-2027-tm-LvZ18QsYS70TXv9FBqJqk.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/cloudbusting-the-music-of-kate-bush-2027-tickets-R4XSD6?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QRqCcdI54QcFX2QN@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271218T190000
 SUMMARY:Newton Faulkner's 20 Year Anniversary Tour of 'Hands Built By Robots'
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
@@ -591,12 +537,12 @@ URL:https://southampton.live/e/newton-faulkners-20-year-anniversary-tour-of-hand
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/newton-faulkners-20-year-anniversary-tour-of-hands-built-by-robots-tickets-1T7DRZ?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:br-newton-faulkner-2nd-date-added-2027-12-18@southampton.live
-DTSTAMP:20261119T114447Z
+UID:tm-1AdFZ_pGkMTmZxs@southampton.live
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20271218T193000
 SUMMARY:Newton Faulkner - 2nd Date Added
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
-URL:https://southampton.live/e/newton-faulkner-2nd-date-added-br-newton-faulkner-2nd-date-added-2027-12-18.html
-DESCRIPTION:Gig\n£38.50–£71.50\nListed via the-brook.com\nTickets: https://www.ticketweb.uk/event/newton-faulkner-2nd-the-brook-tickets/14446874\nDetails can change — check with the venue.
+URL:https://southampton.live/e/newton-faulkner-2nd-date-added-tm-1AdFZ_pGkMTmZxs.html
+DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketweb.uk/event/newton-faulkner-2nd-the-brook-tickets/14446874?REFERRAL_ID=tmfeed\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

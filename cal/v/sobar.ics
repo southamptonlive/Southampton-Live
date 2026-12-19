@@ -6,99 +6,17 @@ X-WR-CALNAME:The Sobar — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-d69e4750-3cd@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261120T220000
-SUMMARY:Apocalypse Southampton - FREE FOR ALL! - Metal / Alternative / Emo
+UID:fat-563103b4-82d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261231T190000
+SUMMARY:Tempo & Sobar present: NYE W. WODDA
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/apocalypse-southampton-free-for-all-metal-alternative-emo-fat-d69e4750-3cd.html
-DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sw7g1hmd/apocalypse-southampton-free-for-all-metal-alternative-emo\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-1af4b94e-7d4@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261123T220000
-SUMMARY:Southampton Punjabi Soc : DESI 023
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/southampton-punjabi-soc-desi-023-fat-1af4b94e-7d4.html
-DESCRIPTION:Club night\n£5–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/el32hux3/southampton-punjabi-soc-desi-023\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-df18bd64-29c@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261123T220000
-SUMMARY:DesiBeatz Southampton Presents : DESI 023
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/desibeatz-southampton-presents-desi-023-fat-df18bd64-29c.html
-DESCRIPTION:Club night\n£5–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/y2yfropg/desibeatz-southampton-presents-desi-023\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-0da04718-9a2@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261123T220000
-SUMMARY:UOP Punjabi Soc : DESI 023
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/uop-punjabi-soc-desi-023-fat-0da04718-9a2.html
-DESCRIPTION:Club night\n£5–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3f4eqy5f/uop-punjabi-soc-desi-023\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-291330d4-8b3@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261127T220000
-SUMMARY:BLACK FRIDAY - 50p J BOMBS - £1 CANS - £2 DOUBLES - OPEN UNTILL 3AM
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/black-friday-50p-j-bombs-1-cans-2-doubles-open-untill-3am-fat-291330d4-8b3.html
-DESCRIPTION:Club night\n£1.99–£9\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/i4x4761r/black-friday-50p-j-bombs-1-cans-2-doubles-open-untill-3am\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-27e01cd5-453@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261127T220000
-SUMMARY:BLACK FRIDAY - 50p J BOMBS - £1 CANS - £2 DOUBLES - 100 FREE ENTRY TICKETS - OPEN UNTILL 3AM
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/black-friday-50p-j-bombs-1-cans-2-doubles-100-free-entry-tic-fat-27e01cd5-453.html
-DESCRIPTION:Club night\n£0–£9\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mz8oj8em/black-friday-50p-j-bombs-1-cans-2-doubles-100-free-entry-tickets-open-untill-3am\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-3ab688a1-d5c@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261128T220000
-SUMMARY:South Indian x Bollywood Night Southampton | Tamil x Malayalam x Telugu x Kannada
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/south-indian-x-bollywood-night-southampton-tamil-x-malayalam-fat-3ab688a1-d5c.html
-DESCRIPTION:Club night\n£4.99–£26.40\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gwarfbzu/south-indian-x-bollywood-night-southampton-tamil-x-malayalam-x-telugu-x-kannada\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-363eec7c-b1d@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261203T230000
-SUMMARY:OASIS × DND : WINTER BALL AFTERPARTY 🥂
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/oasis-dnd-winter-ball-afterparty-fat-363eec7c-b1d.html
-DESCRIPTION:Club night\n£6–£9\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/v7mbyfm7/oasis-dnd-winter-ball-afterparty\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-b40c5f13-474@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261205T170000
-SUMMARY:Concrete & Sobar Present: TURNO
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/concrete-sobar-present-turno-fat-b40c5f13-474.html
-DESCRIPTION:Club night\n£8–£16.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5n28d6dl/concrete-sobar-present-turno\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sg-43514717@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Jamie Fielding
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/jamie-fielding-sg-43514717.html
-DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43514717-jamie-fielding-at-sobar-southampton\nDetails can change — check with the venue.
+URL:https://southampton.live/e/tempo-sobar-present-nye-w-wodda-fat-563103b4-82d.html
+DESCRIPTION:Club night\n£6–£22\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/daf7iaum/tempo-sobar-present-nye-w-wodda\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c628b7cb-2ac@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:Apocalypse Southampton - NEW YEARS EVE!
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -106,8 +24,17 @@ URL:https://southampton.live/e/apocalypse-southampton-new-years-eve-fat-c628b7cb
 DESCRIPTION:Club night\n£6–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tnqx5aou/apocalypse-southampton-new-years-eve\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:fat-244e3aa4-4f2@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270501T170000
+SUMMARY:OVER 30's CLUB - Daytime Open Air Festival - Southampton • Sobar [DISCOUNTED TICKETS ON SALE NOW!]
+LOCATION:The Sobar\, Southampton\, SO14 0JZ
+URL:https://southampton.live/e/over-30s-club-daytime-open-air-festival-southampton-sobar-di-fat-244e3aa4-4f2.html
+DESCRIPTION:Gig\n£15.40–£132\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3hfkgtsg/over-30-s-club-daytime-open-air-festival-southampton-sobar-discounted-tickets-on-sale-now\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:fat-ec63696c-188@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270502T030000
 SUMMARY:R.U.M IN THE SUN : 10 YEARS OF R.U.M IN THE SUN
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -115,8 +42,17 @@ URL:https://southampton.live/e/rum-in-the-sun-10-years-of-rum-in-the-sun-fat-ec6
 DESCRIPTION:Gig\n£6.95–£15.35\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jyuibdos/r-u-m-in-the-sun-10-years-of-r-u-m-in-the-sun\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:fat-99cf1f7b-150@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270605T150000
+SUMMARY:R&B Lovers - Saturday 5th June - SOBAR Southampton [DISCOUNTED TICKETS ON SALE NOW!]
+LOCATION:The Sobar\, Southampton\, SO14 0JZ
+URL:https://southampton.live/e/rb-lovers-saturday-5th-june-sobar-southampton-discounted-tic-fat-99cf1f7b-150.html
+DESCRIPTION:Gig\n£16.50–£33\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/r7xrvymv/r-b-lovers-saturday-5th-june-sobar-southampton-discounted-tickets-on-sale-now\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:fat-0badd251-fd4@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270930T230000
 SUMMARY:Southampton Freshers 2027 Welcome Party
 LOCATION:The Sobar\, Southampton\, SO14 0JZ

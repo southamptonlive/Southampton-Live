@@ -6,12 +6,12 @@ X-WR-CALNAME:CRIB — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-9735fab1-94f@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261204T210000
-SUMMARY:CLUB KOKO - ALL WHITE PARTY
+UID:fat-8cd3545e-c97@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270129T210000
+SUMMARY:CLUB KOKO: DENIM PARTY x TAIFUNDS PERFORMING LIVE
 LOCATION:CRIB\, 3-4 Vernon Walk\, Southampton SO15 2EJ\, SO15 2EJ
-URL:https://southampton.live/e/club-koko-all-white-party-fat-9735fab1-94f.html
-DESCRIPTION:Club night\n£0–£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xir43cbq/club-koko-all-white-party\nDetails can change — check with the venue.
+URL:https://southampton.live/e/club-koko-denim-party-x-taifunds-performing-live-fat-8cd3545e-c97.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pxbykloo/club-koko-denim-party-x-taifunds-performing-live\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

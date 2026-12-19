@@ -6,75 +6,2766 @@ X-WR-CALNAME:Medbar — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-203ca87a-c52@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261120T220000
-SUMMARY:Urban Room Fridays | Upstairs
-LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
-URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-203ca87a-c52.html
-DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/e36im8yq/urban-room-fridays-upstairs\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-2df2bb0a-f86@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261121T160000
-SUMMARY:Daytime Clubbing | 4pm-10pm
-LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
-URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-2df2bb0a-f86.html
-DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/j5cn1b61/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-8c1aa27f-75a@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261121T220000
-SUMMARY:Afro Kulture | Urban Room
-LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
-URL:https://southampton.live/e/afro-kulture-urban-room-fat-8c1aa27f-75a.html
-DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/6rkri2tk/afro-kulture-urban-room\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-d9c8a151-6b3@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261125T200000
-SUMMARY:Karaoke & DJ from 8pm
-LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
-URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-d9c8a151-6b3.html
-DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/oo5bg5f8/karaoke-dj-from-8pm\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-fc0939ff-3f7@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261127T220000
-SUMMARY:Urban Room Fridays | Upstairs
-LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
-URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-fc0939ff-3f7.html
-DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ao34po01/urban-room-fridays-upstairs\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-8ec62d67-506@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261128T160000
-SUMMARY:Daytime Clubbing | 4pm-10pm
-LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
-URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-8ec62d67-506.html
-DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/eavhzjhk/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-9f57af6a-d2f@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261128T220000
-SUMMARY:Afro Kulture | Urban Room
-LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
-URL:https://southampton.live/e/afro-kulture-urban-room-fat-9f57af6a-d2f.html
-DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jh26g5vr/afro-kulture-urban-room\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:fat-2611718e-055@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:New Year's Eve Party!
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
 URL:https://southampton.live/e/new-years-eve-party-fat-2611718e-055.html
-DESCRIPTION:Club night\n£6–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/olgohzt1/new-year-s-eve-party\nDetails can change — check with the venue.
+DESCRIPTION:Club night\n£6–£66\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/olgohzt1/new-year-s-eve-party\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a8c19418-8ce@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270102T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-a8c19418-8ce.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/px0rcm70/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-07161848-a55@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270102T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-07161848-a55.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/rybchn5t/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dc4fc1f7-df0@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270102T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-dc4fc1f7-df0.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/v01fkg02/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-61cd8a19-3c4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270106T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-61cd8a19-3c4.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8dgv9v97/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7a04617d-3a4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270108T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-7a04617d-3a4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wjamq0gw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-579cde95-71f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270108T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-579cde95-71f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/r5qb1utz/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-1184aaf3-9b8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270109T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-1184aaf3-9b8.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/g23ptxun/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3957e0df-426@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270109T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-3957e0df-426.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8ivyopfw/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f99e3f08-710@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270109T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-f99e3f08-710.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/h8uerdi9/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-964f0c05-609@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270113T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-964f0c05-609.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/99uo3poe/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b78b9df7-984@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270115T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-b78b9df7-984.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ui2qv8o1/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0f9e49dc-53f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270115T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-0f9e49dc-53f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5x8ppydd/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6f614d01-f3f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270116T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-6f614d01-f3f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2i27oeam/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-38b96060-9a6@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270116T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-38b96060-9a6.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/yua18t73/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8fe18c91-af7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270116T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-8fe18c91-af7.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/s6deoep3/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6d1594f7-49a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270120T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-6d1594f7-49a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/s5zgx365/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9d525ac7-825@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270122T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-9d525ac7-825.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/f0rb28wz/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2d42963e-cb8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270122T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-2d42963e-cb8.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4vlxxk1q/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-87a6bfbd-564@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270123T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-87a6bfbd-564.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/284pzwlp/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-37bf7977-5c3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270123T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-37bf7977-5c3.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/u9x63ru7/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f7d7eb5c-909@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270123T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-f7d7eb5c-909.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/vv4pkvge/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3cf10c8c-669@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270127T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-3cf10c8c-669.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/izwtpnym/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7d947806-66f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270129T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-7d947806-66f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3eijxsut/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b68c6a29-a94@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270129T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-b68c6a29-a94.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/6ltlstxo/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a3cfa5a3-097@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270130T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-a3cfa5a3-097.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/68hejf5d/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-86cfc705-ec1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270130T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-86cfc705-ec1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ae2b6ako/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-da50337f-530@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270130T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-da50337f-530.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ixaku0o7/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-489151bb-704@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270203T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-489151bb-704.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/45oy0vm8/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2b56d1f2-50f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270205T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-2b56d1f2-50f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gffp8zf4/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-faf97eaf-2c5@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270205T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-faf97eaf-2c5.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ks74mufo/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-022f89d0-188@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270206T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-022f89d0-188.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/e7waauhm/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c7ff904c-408@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270206T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-c7ff904c-408.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/37x6k8on/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a21b634a-9bb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270206T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-a21b634a-9bb.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ejyo77te/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7bc0af66-2c2@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270210T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-7bc0af66-2c2.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/87auz8i4/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-00be1c98-721@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270212T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-00be1c98-721.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/uzri1onk/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f6777f80-a18@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270212T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-f6777f80-a18.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/50oaoerx/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-903c09f8-c28@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270213T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-903c09f8-c28.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/utlzumj8/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-044d03e0-0e8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270213T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-044d03e0-0e8.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/yqgdb6g3/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-678a6ba7-fc1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270213T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-678a6ba7-fc1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/m8rxb7pj/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-777e8095-854@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270217T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-777e8095-854.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/1o2mmdre/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-093314ee-f54@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270219T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-093314ee-f54.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/g32u2xlp/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f280c241-848@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270219T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-f280c241-848.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/1pr9ie6h/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6cec78d1-51b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270220T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-6cec78d1-51b.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/kq2v4jq3/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-534a4a22-b3f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270220T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-534a4a22-b3f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/877vr0lz/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6650af42-54a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270220T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-6650af42-54a.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ict78n4k/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-44d16bc9-f11@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270224T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-44d16bc9-f11.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/dso34e59/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b6944b15-69a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270226T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-b6944b15-69a.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/329kum47/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0ce95547-692@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270226T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-0ce95547-692.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/et227q9u/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7c587f16-450@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270227T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-7c587f16-450.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pru31tx8/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e4905484-885@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270227T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-e4905484-885.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jdpf86pc/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-89aaee44-793@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270227T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-89aaee44-793.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hwftpkfh/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-56630458-63d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270303T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-56630458-63d.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/b9u8ay6c/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0921d37d-181@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270305T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-0921d37d-181.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/muotybdr/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-603829ba-83a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270305T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-603829ba-83a.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tv1b2iw5/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d516c734-96c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270306T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-d516c734-96c.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gmq42d9i/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-353d087a-cfc@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270306T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-353d087a-cfc.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/nslqd2tz/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d5bf481a-f3c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270306T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-d5bf481a-f3c.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ojcnv47u/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6739da87-181@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270310T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-6739da87-181.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/r8w2sdu9/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dbbb16dd-2fd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270312T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-dbbb16dd-2fd.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/dzdmhjaf/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a3b75906-fac@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270312T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-a3b75906-fac.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gm60c9dp/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a7106a16-088@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270313T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-a7106a16-088.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/t4a9oz0n/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-87019a20-400@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270313T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-87019a20-400.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/54r86kzo/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e144edbb-699@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270313T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-e144edbb-699.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xfglgusv/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-09039041-c78@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270317T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-09039041-c78.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/9lh4fbwv/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-87dca8b5-b9a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270319T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-87dca8b5-b9a.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xg4f9t40/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dcda9156-1ea@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270319T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-dcda9156-1ea.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5q7tqerh/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7be053b5-872@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270320T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-7be053b5-872.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/63owqltv/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-89027d7b-3b5@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270320T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-89027d7b-3b5.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/u0lno4gy/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-af81b29d-3aa@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270320T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-af81b29d-3aa.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fkwdvb4q/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a97acd9a-a5d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270324T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-a97acd9a-a5d.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tsoqgl1n/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-03997774-ccf@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270326T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-03997774-ccf.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/yezrpsns/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c78fff2e-622@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270326T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-c78fff2e-622.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lgtonbh4/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c3d8085f-557@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270327T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-c3d8085f-557.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/71z9s0u1/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-86c54686-6b3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270327T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-86c54686-6b3.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/66d2nbq8/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a2e0bfc5-ff4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270327T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-a2e0bfc5-ff4.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ktumz1mq/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5502fbfa-30a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270331T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5502fbfa-30a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/m0o0fuz3/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e6c0374a-7a7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270402T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-e6c0374a-7a7.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5y2y1n1q/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8463c255-0c4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270402T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-8463c255-0c4.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jqbodaib/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-faf3c616-12d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270403T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-faf3c616-12d.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5bn3b14h/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ff6e68b7-827@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270403T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-ff6e68b7-827.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gai8s18a/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8dd75fb1-cc1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270403T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-8dd75fb1-cc1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xka86who/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-02068839-443@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270407T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-02068839-443.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/usub3909/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8d96829b-633@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270409T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-8d96829b-633.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/9d4hld9z/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-4e85752f-e69@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270409T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-4e85752f-e69.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hlqw6hk6/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-fde472db-4c9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270410T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-fde472db-4c9.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/o32mhllm/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b819dd18-e76@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270410T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-b819dd18-e76.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/aog41dut/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-05ea2541-2bb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270410T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-05ea2541-2bb.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/c8si8u9v/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-12ddf400-3c3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270414T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-12ddf400-3c3.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gk6v9nov/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8e9b460e-2b4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270416T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-8e9b460e-2b4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xdf2y5ma/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-90ddb4c5-1c7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270416T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-90ddb4c5-1c7.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bx4dhphm/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0cd793ae-465@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270417T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-0cd793ae-465.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/vjwnovr4/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b08e67bd-973@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270417T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-b08e67bd-973.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tj9jgprm/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b4f880d4-1f9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270417T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-b4f880d4-1f9.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jtnp6vel/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-38a8c13b-98e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270421T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-38a8c13b-98e.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/czfbw4t9/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c39cbec4-440@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270423T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-c39cbec4-440.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/i5mjierj/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7957561a-d1b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270423T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-7957561a-d1b.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ag7d3mcd/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c62294cd-4cb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270424T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-c62294cd-4cb.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ew5snk5c/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b040b375-8e1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270424T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-b040b375-8e1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5ynfm7jr/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b1e2843f-599@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270424T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-b1e2843f-599.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8r8ylia2/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-309e2bed-357@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270428T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-309e2bed-357.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wsgaomvz/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6aa311ba-b42@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270430T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-6aa311ba-b42.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/iuyd19cn/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-da5dd3dc-90f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270430T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-da5dd3dc-90f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/uj6b4esq/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-31606e2d-798@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270501T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-31606e2d-798.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xsfqp5tt/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-33d62069-23d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270501T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-33d62069-23d.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/p1zp475e/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f38563e0-373@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270501T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-f38563e0-373.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/38ll1q24/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6252f608-ee1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270505T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-6252f608-ee1.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sg9b2k4m/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-1d60d3cd-3a1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270507T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-1d60d3cd-3a1.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lgns0iff/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-70de5781-a0d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270507T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-70de5781-a0d.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wqxhlbhs/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0dd5cdb7-4f6@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270508T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-0dd5cdb7-4f6.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/w74iborr/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-87708045-d61@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270508T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-87708045-d61.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4vd6pxbd/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c8854ac2-b9d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270508T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-c8854ac2-b9d.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xe351q5x/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-71a7aa57-7c7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270512T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-71a7aa57-7c7.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/b3gpudxv/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-23425567-53f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270514T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-23425567-53f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ds6g4wqb/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9f7c1f9e-7db@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270514T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-9f7c1f9e-7db.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fv9nscin/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-90c185b0-31a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270515T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-90c185b0-31a.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mjx2dw2u/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a948104d-065@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270515T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-a948104d-065.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wjuexfo5/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5f763b92-155@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270515T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-5f763b92-155.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ktqwa686/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9248c221-88e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270519T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-9248c221-88e.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tvhmc5n3/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7dfef2df-706@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270521T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-7dfef2df-706.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/n0qvro47/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-190c2c2d-9f7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270521T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-190c2c2d-9f7.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wkz80iro/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5f54139e-a8e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270522T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-5f54139e-a8e.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/i8fbx29p/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e7d03adc-b77@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270522T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-e7d03adc-b77.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/uy67lv6k/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ce9cb833-fe7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270522T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-ce9cb833-fe7.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/cj5y60hl/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b692c426-585@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270526T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-b692c426-585.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4qg4ej8u/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-aad083a8-a22@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270528T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-aad083a8-a22.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/eoq2czpl/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-76692d16-e1c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270528T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-76692d16-e1c.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/skr8kbsi/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-777726d2-293@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270529T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-777726d2-293.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/np9gyh5n/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-140816e5-0f2@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270529T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-140816e5-0f2.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lm48nh03/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-bcac399d-d74@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270529T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-bcac399d-d74.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sr9y7j62/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-803ec65b-f21@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270602T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-803ec65b-f21.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/715hde8o/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f9cce210-d8c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270604T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-f9cce210-d8c.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lwsdke4z/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c9b8a7d7-791@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270604T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-c9b8a7d7-791.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/np1txsa3/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9eac5825-453@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270605T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-9eac5825-453.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ztbjtawr/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-14e53183-2df@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270605T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-14e53183-2df.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lm5zg395/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b610e1ea-0f1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270605T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-b610e1ea-0f1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/goygfnxs/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-aaceec1d-783@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270609T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-aaceec1d-783.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zglozh75/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-14106cbc-286@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270611T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-14106cbc-286.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/l8wvelmw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-bf550939-a91@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270611T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-bf550939-a91.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3c6qyc8v/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-561fe087-d92@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270612T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-561fe087-d92.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ei1rgps0/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6ad39afe-4e8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270612T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-6ad39afe-4e8.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ezmqaaub/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-bc60285d-7f9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270612T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-bc60285d-7f9.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bv3yzjmq/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ddf4f794-cbd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270616T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-ddf4f794-cbd.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gg79qjiy/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6445b4cc-2d0@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270618T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-6445b4cc-2d0.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2kiz4zpd/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0c7cbab9-341@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270618T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-0c7cbab9-341.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/t4158488/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8eee72fd-05e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270619T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-8eee72fd-05e.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/i1sql5qp/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f135049d-d50@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270619T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-f135049d-d50.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pvashgwd/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0e5a8845-a8d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270619T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-0e5a8845-a8d.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/kxjibmbt/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5386644c-6d9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270623T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5386644c-6d9.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pabjwrho/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2cba50d8-693@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270625T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-2cba50d8-693.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/68zujs51/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0223699f-d39@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270625T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-0223699f-d39.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/98cav29l/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-615fd745-b81@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270626T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-615fd745-b81.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hhfsdg7v/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9cba7c33-480@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270626T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-9cba7c33-480.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/iaetlm0z/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-4dda5638-877@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270626T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-4dda5638-877.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/21ny48fw/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-49f7bbe0-0ce@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270630T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-49f7bbe0-0ce.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/icem116g/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6547e207-53b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270702T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-6547e207-53b.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/k4uuzayw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d70a8465-ce5@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270702T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-d70a8465-ce5.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/1k6it1t8/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b2b740d4-cfb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270703T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-b2b740d4-cfb.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/plcpxex5/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f256849e-ce5@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270703T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-f256849e-ce5.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/odpcksad/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9d234f14-3d8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270703T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-9d234f14-3d8.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/j68i7071/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dd2218c2-353@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270707T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-dd2218c2-353.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/et2kw27a/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c5a16227-997@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270709T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-c5a16227-997.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zt7uo3a8/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a02c72cb-2e8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270709T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-a02c72cb-2e8.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/690rgoij/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-65fc8d3d-fbe@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270710T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-65fc8d3d-fbe.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jshcuraz/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-22054b56-dd3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270710T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-22054b56-dd3.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tu5gjeyj/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-19d49e6d-6d3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270710T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-19d49e6d-6d3.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ekyrlj78/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-334309b6-c3a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270714T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-334309b6-c3a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/h12j9xaa/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5d0794e7-a49@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270716T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-5d0794e7-a49.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5vpzpugu/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2c5f5dce-09e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270716T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-2c5f5dce-09e.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ltrtusu2/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-1987374b-309@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270717T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-1987374b-309.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/y5rqhyie/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b1049da5-959@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270717T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-b1049da5-959.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/c3jwgqsu/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d1c55521-fa7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270717T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-d1c55521-fa7.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wm6hn5q8/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5725b3bb-888@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270721T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5725b3bb-888.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wjxpf6we/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b4876dc2-b27@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270723T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-b4876dc2-b27.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/d4h628mo/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b1693721-6c3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270723T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-b1693721-6c3.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/j6f25dgi/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dfb98a6e-225@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270724T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-dfb98a6e-225.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zb2tk3na/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9754b332-5fe@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270724T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-9754b332-5fe.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fvomk7zm/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-03537e87-bf5@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270724T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-03537e87-bf5.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ld4yvnkz/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-84845332-063@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270728T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-84845332-063.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2vpev5s6/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-54728c65-20e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270730T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-54728c65-20e.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/qydqyw95/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a73261ca-ac1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270730T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-a73261ca-ac1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lik5nsn0/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-4f3e9406-a3f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270731T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-4f3e9406-a3f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/9ppgfvp2/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9170e361-ce5@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270731T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-9170e361-ce5.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/63g5m68a/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-008d1c8b-a71@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270731T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-008d1c8b-a71.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/vuz86kb4/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e4c2e60b-d46@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270804T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-e4c2e60b-d46.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/328ub97s/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-cb023a84-6f7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270806T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-cb023a84-6f7.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/svg5wspb/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e27a1180-c75@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270806T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-e27a1180-c75.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/byb47s04/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2b11d8dd-9db@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270807T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-2b11d8dd-9db.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/6ergs9vc/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-833231cb-6ff@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270807T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-833231cb-6ff.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ckf1p78k/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ed81a171-b68@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270807T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-ed81a171-b68.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/9fovley5/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-644be633-e92@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270811T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-644be633-e92.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/rzyzyrdi/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-456b4022-f4f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270813T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-456b4022-f4f.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fihpg9mx/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b8a30001-857@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270813T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-b8a30001-857.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mwu24v2k/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d7efd599-22e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270814T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-d7efd599-22e.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/nmirz4hp/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ef3f63c7-6c1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270814T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-ef3f63c7-6c1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pp6e4czk/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-57aa33f8-457@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270814T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-57aa33f8-457.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pf7zakwc/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-54988f4a-545@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270818T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-54988f4a-545.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/v585inrd/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-371bdd8f-ecf@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270820T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-371bdd8f-ecf.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fwidrhea/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-df43af70-934@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270820T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-df43af70-934.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/97nqm19e/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c249434c-a30@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270821T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-c249434c-a30.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/m04bzo05/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dc55105c-920@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270821T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-dc55105c-920.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8wbhqgdb/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2ff92c78-f67@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270821T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-2ff92c78-f67.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/7tlotdqy/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-32204520-74a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270825T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-32204520-74a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gk4qy9cv/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-032baeb9-fb4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270827T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-032baeb9-fb4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sal7agfj/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-25e7f3d7-075@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270827T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-25e7f3d7-075.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/qc8itise/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-61efd436-784@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270828T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-61efd436-784.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8cjh785a/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b9c1d368-3d1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270828T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-b9c1d368-3d1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bd46y5la/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7a9fc600-4d7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270828T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-7a9fc600-4d7.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/g24fkgy7/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-845f0fc5-8bd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270901T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-845f0fc5-8bd.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mxp4fyuk/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-affb51d1-4d3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270903T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-affb51d1-4d3.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/klinbb37/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0248c570-e7f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270903T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-0248c570-e7f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4lonam9a/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-061ec12d-1cd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270904T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-061ec12d-1cd.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zq8hy093/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-c3b249c2-444@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270904T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-c3b249c2-444.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wt3sbi4y/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-cfcdda43-674@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270904T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-cfcdda43-674.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zn88wgk3/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-72f4e92b-1d9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270908T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-72f4e92b-1d9.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mptzf814/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9fae937d-b19@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270910T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-9fae937d-b19.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/z67rzypj/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3a2a72f3-193@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270910T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-3a2a72f3-193.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ig4x5ja4/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-56129f57-6c4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270911T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-56129f57-6c4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/dfmns0qx/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f557503d-191@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270911T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-f557503d-191.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/nrm5xopz/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-63d56b7a-64c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270911T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-63d56b7a-64c.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zuhcv7d2/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-4203a1f7-31e@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270915T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-4203a1f7-31e.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/k81925eg/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-960aedbe-637@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270917T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-960aedbe-637.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/k1589doh/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5bf956ec-2f4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270917T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-5bf956ec-2f4.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ql94a204/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-fc301c10-ea1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270918T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-fc301c10-ea1.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/u67pdbq8/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2cb4bd6f-bd7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270918T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-2cb4bd6f-bd7.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mdahc21x/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-75358b4e-ca0@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270918T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-75358b4e-ca0.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pkw9q1cz/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-829d7480-bac@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270922T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-829d7480-bac.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/q024yh13/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-75257be5-1b8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270924T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-75257be5-1b8.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bdzu0htw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-15e9d970-d97@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270924T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-15e9d970-d97.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/grwew7qx/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a789820d-224@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270925T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-a789820d-224.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/inpoug4p/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5a460d7f-557@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270925T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-5a460d7f-557.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/7bq5u7x9/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6ebb57b5-853@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270925T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-6ebb57b5-853.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/1g8jhzph/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5deae674-54a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270929T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5deae674-54a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/63n5q51n/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3cd95e3d-0eb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271001T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-3cd95e3d-0eb.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/d95bg6jw/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-19dd016e-d41@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271001T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-19dd016e-d41.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fl50nbss/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ee23d3fb-382@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271002T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-ee23d3fb-382.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/w0n4et37/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-db78ffd3-5aa@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271002T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-db78ffd3-5aa.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fhbk0s21/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-65288311-faf@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271002T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-65288311-faf.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/6igqbov8/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ef635902-633@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271006T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-ef635902-633.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lp5szjh9/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-008f1c8c-4f6@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271008T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-008f1c8c-4f6.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wldm1i9h/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-91a5b943-158@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271008T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-91a5b943-158.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/7wwbvc0m/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-67f7b5f9-dd3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271009T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-67f7b5f9-dd3.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/opoax90e/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-823a7c92-cfd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271009T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-823a7c92-cfd.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tc8xqi77/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-8487f54a-ab8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271009T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-8487f54a-ab8.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/44mxwgpr/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-42502207-48b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271013T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-42502207-48b.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hzkjjep8/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-45c607bf-d9c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271015T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-45c607bf-d9c.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/58h719bx/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-1bf92591-382@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271015T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-1bf92591-382.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hlmta9a0/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-cf21db63-3df@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271016T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-cf21db63-3df.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xuo53he1/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0e516bd4-ffa@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271016T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-0e516bd4-ffa.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mf00cegm/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-248734fb-90b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271016T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-248734fb-90b.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/vw8toxac/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3ebb8730-ca1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271020T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-3ebb8730-ca1.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3l8c6qny/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-277c1043-a38@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271022T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-277c1043-a38.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/emgbwofm/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9efcdc18-216@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271022T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-9efcdc18-216.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/foy72svh/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a49fc72f-0bd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271023T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-a49fc72f-0bd.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/u936d3kx/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d179f323-6c6@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271023T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-d179f323-6c6.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2f3rk5cf/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7ffc0960-43c@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271023T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-7ffc0960-43c.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/eus3cifa/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-78381a17-08d@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271027T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-78381a17-08d.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/v8088arf/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a5042886-899@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271029T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-a5042886-899.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fauv9ine/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ee2d140f-1f9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271029T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-ee2d140f-1f9.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mwqr44sd/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-434b4ade-cdb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271030T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-434b4ade-cdb.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bs1f9fs8/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-05b8bc16-199@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271030T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-05b8bc16-199.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/6iye2lne/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d146d8e2-5d3@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271030T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-d146d8e2-5d3.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gbxa2tb0/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3d3598a9-570@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271103T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-3d3598a9-570.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/r1leb7ho/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-82d833cf-160@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271105T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-82d833cf-160.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xv8qqgws/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e088f999-8ee@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271105T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-e088f999-8ee.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/j2drvk4p/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b068f70b-1b4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271106T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-b068f70b-1b4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8se5miua/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a015d545-38f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271106T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-a015d545-38f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/46vo24o7/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-02b2c51e-28b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271106T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-02b2c51e-28b.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/f8ywr9u6/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-075b7c7c-317@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271110T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-075b7c7c-317.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/l34reil7/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0606e829-003@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271112T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-0606e829-003.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/rhcs47vk/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e3b76470-c2f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271112T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-e3b76470-c2f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/i9d48tww/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b3dec956-3ea@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271113T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-b3dec956-3ea.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/lgyf8p81/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-2d49de1a-4e8@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271113T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-2d49de1a-4e8.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tsjm3ylt/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f52a416f-8cb@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271113T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-f52a416f-8cb.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/e0i7wm3p/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-fa22d3a4-7cc@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271117T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-fa22d3a4-7cc.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/46rxkkbe/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3e059338-b29@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271119T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-3e059338-b29.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/p7y5oc7n/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-267921a1-ccd@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271119T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-267921a1-ccd.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/pwrexvme/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a98453b6-998@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271120T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-a98453b6-998.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/19em1cnf/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-242f8d10-1ab@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271120T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-242f8d10-1ab.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ydymt4mm/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-956e0455-b4f@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271120T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-956e0455-b4f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ch2cl1aj/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-67c03a65-dd7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271124T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-67c03a65-dd7.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/skaxipfv/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-dfbd5b87-cd7@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271126T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-dfbd5b87-cd7.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hshrc3xj/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-37599dab-a3a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271126T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-37599dab-a3a.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/1q6vzmv7/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b388e406-d89@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271127T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-b388e406-d89.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/xbp4or6p/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d8601618-72b@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271127T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-d8601618-72b.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/41ml2m8c/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ef2c3ce6-754@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271127T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-ef2c3ce6-754.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mnlgu7ra/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5e2a4baf-099@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271201T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-5e2a4baf-099.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5zfv0ijp/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-fb600ddf-5c4@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271203T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-fb600ddf-5c4.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gcbwjter/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-1b90d34b-c22@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271203T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-1b90d34b-c22.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/x9wte9ba/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-d9c69626-ad0@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271204T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-d9c69626-ad0.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/k7ofkw1w/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e4a72272-893@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271204T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-e4a72272-893.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/d5n9mx5i/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-caa280b2-813@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271204T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-caa280b2-813.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/h7gbxauc/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-29776001-5b9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271208T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-29776001-5b9.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/zb4thfic/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-86ee7236-dd1@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271210T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-86ee7236-dd1.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/bab01cmp/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-da65729c-b39@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271210T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-da65729c-b39.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gbmyz130/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-904a455f-4ad@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271211T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-904a455f-4ad.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/aq59nbcz/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b2055f7c-994@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271211T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-b2055f7c-994.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/m0122qvu/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-1b9e5d00-892@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271211T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-1b9e5d00-892.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2h8t4d8k/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-9a15c327-040@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271215T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-9a15c327-040.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4868pi6m/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-bcce4566-ac0@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271217T200000
+SUMMARY:Nothing But Hits [Downstairs]
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/nothing-but-hits-downstairs-fat-bcce4566-ac0.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tl9xfsd0/nothing-but-hits-downstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-687748f9-f04@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271217T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-687748f9-f04.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/f8swsgw8/urban-room-fridays-upstairs\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-27ae8827-995@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271218T160000
+SUMMARY:Daytime Clubbing | 4pm-10pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-27ae8827-995.html
+DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/rltsrqxk/daytime-clubbing-4pm-10pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-e1c40f48-de9@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271218T220000
+SUMMARY:Afro Kulture | Urban Room
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/afro-kulture-urban-room-fat-e1c40f48-de9.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/f563d31b/afro-kulture-urban-room\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5fb263b8-491@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271218T220000
+SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/destination-medbar-fat-5fb263b8-491.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/7i6a9ac4/destination-medbar\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-f3e93a42-987@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271222T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-f3e93a42-987.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/kbhm044y/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-0b55820a-d5a@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271229T200000
+SUMMARY:Karaoke & DJ from 8pm
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/karaoke-dj-from-8pm-fat-0b55820a-d5a.html
+DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/eglh0j1q/karaoke-dj-from-8pm\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-ed32ebe2-468@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271231T220000
+SUMMARY:Urban Room Fridays | Upstairs
+LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
+URL:https://southampton.live/e/urban-room-fridays-upstairs-fat-ed32ebe2-468.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/yo8ffypp/urban-room-fridays-upstairs\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

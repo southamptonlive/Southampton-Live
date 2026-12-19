@@ -6,18 +6,8 @@ X-WR-CALNAME:Turner Sims — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:sg-43238868@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Jesca Hoop
-LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
-URL:https://southampton.live/e/jesca-hoop-sg-43238868.html
-DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43238868-jesca-hoop-at-turner-sims-concert-hall-university-of-southampton\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:sg-43140480@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261219T140000
 SUMMARY:Down for the Count Swing Orchestra
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
@@ -26,7 +16,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43140484@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261219T190000
 SUMMARY:Down for the Count Swing Orchestra
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
@@ -34,8 +24,27 @@ URL:https://southampton.live/e/down-for-the-count-swing-orchestra-sg-43140484.ht
 DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43140484-down-for-the-count-swing-orchestra-at-turner-sims-concert-hall\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:sg-43556465@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Catrin Finch & Aoife Ní Bhriain
+LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
+URL:https://southampton.live/e/catrin-finch-aoife-ni-bhriain-sg-43556465.html
+DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43556465-catrin-finch-and-aoife-ni-bhriain-at-turner-sims-concert-hall-university-of-southampton\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-43562461@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270316T190000
+SUMMARY:The Saami Brothers ft. Ustad Naseeruddin Saami
+LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
+URL:https://southampton.live/e/the-saami-brothers-ft-ustad-naseeruddin-saami-sg-43562461.html
+DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43562461-saami-brothers-ft-ustad-naseeruddin-saami-at-turner-sims-concert-hall\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:sg-43521370@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270424T140000
 SUMMARY:Down for the Count Swing Orchestra
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
@@ -44,11 +53,20 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43521374@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270424T190000
 SUMMARY:Down for the Count Swing Orchestra
 LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
 URL:https://southampton.live/e/down-for-the-count-swing-orchestra-sg-43521374.html
 DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43521374-down-for-the-count-swing-orchestra-at-turner-sims-concert-hall\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-43541069@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270515T190000
+SUMMARY:Neil Cowley
+LOCATION:Turner Sims\, University of Southampton\, SO17 1BJ
+URL:https://southampton.live/e/neil-cowley-sg-43541069.html
+DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43541069-neil-cowley-at-turner-sims-concert-hall-university-of-southampton\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

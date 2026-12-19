@@ -7,11 +7,11 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-a7ef6cd7-f83@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270227T213000
 SUMMARY:Southampton U\, ME & RNB & SLOW JAMZ special
 LOCATION:Ruby's at the Grand\, South Western House\, Southampton\, SO14 3AS
 URL:https://southampton.live/e/southampton-u-me-rnb-slow-jamz-special-fat-a7ef6cd7-f83.html
-DESCRIPTION:Club night\n£11–£55\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/g7mt3js9/southampton-u-me-rnb-slow-jamz-special\nDetails can change — check with the venue.
+DESCRIPTION:Club night\n£11–£82.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/g7mt3js9/southampton-u-me-rnb-slow-jamz-special\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

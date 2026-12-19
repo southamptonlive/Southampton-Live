@@ -6,12 +6,12 @@ X-WR-CALNAME:The Bugle House — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-18ce1bca-eef@southampton.live
-DTSTAMP:20261114T223406Z
-DTSTART;TZID=Europe/London:20261114T190000
-SUMMARY:DREAMS OF VALHALLA
+UID:fat-bf48ff7d-5e0@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270313T060000
+SUMMARY:SO3 COLLECTIVE PRESENTS: BUGLE HOUSE EDITION II
 LOCATION:The Bugle House\, 1A Bugle Street\, Southampton\, SO14 2AL
-URL:https://southampton.live/e/dreams-of-valhalla-fat-18ce1bca-eef.html
-DESCRIPTION:Gig\n£16.50–£27.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2pxb0zeg/dreams-of-valhalla\nDetails can change — check with the venue.
+URL:https://southampton.live/e/so3-collective-presents-bugle-house-edition-ii-fat-bf48ff7d-5e0.html
+DESCRIPTION:Club night\n£16.50–£23.10\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/hgii8t69/so3-collective-presents-bugle-house-edition-ii\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

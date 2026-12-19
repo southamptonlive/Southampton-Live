@@ -6,63 +6,9 @@ X-WR-CALNAME:Emo / Alt in Southampton — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-d69e4750-3cd@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261120T220000
-SUMMARY:Apocalypse Southampton - FREE FOR ALL! - Metal / Alternative / Emo
-LOCATION:The Sobar\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/apocalypse-southampton-free-for-all-metal-alternative-emo-fat-d69e4750-3cd.html
-DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sw7g1hmd/apocalypse-southampton-free-for-all-metal-alternative-emo\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sk-42669967@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261126T223000
-SUMMARY:Taking Back Thursdays: MySpace Core
-LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
-URL:https://southampton.live/e/taking-back-thursdays-myspace-core-sk-42669967.html
-DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Taking-Back-Thursdays-MySpace-Core/42669967/\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-82c487ad-8dc@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261204T160000
-SUMMARY:DOOMED - WOMEN OF ALT!
-LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/doomed-women-of-alt-fat-82c487ad-8dc.html
-DESCRIPTION:Club night\n£2–£5\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/1yxn2sj3/doomed-women-of-alt\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sk-42393294@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261205T180000
-SUMMARY:Emo Fest Southampton
-LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
-URL:https://southampton.live/e/emo-fest-southampton-sk-42393294.html
-DESCRIPTION:Gig\n£18–£21\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/EngineRooms/Emo-Fest-Southampton/42393294/\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:sk-42670370@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261210T223000
-SUMMARY:Taking Back Thursdays: Merry AXEMAS
-LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
-URL:https://southampton.live/e/taking-back-thursdays-merry-axemas-sk-42670370.html
-DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Taking-Back-Thursdays-Merry-AXEMAS/42670370/\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-f9d1945e-9a3@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261212T183000
-SUMMARY:Jimmy Herrity. 12/12/26 - St Denys Church\, Southampton.
-LOCATION:St Denys Church\, Dundee Rd\, Southampton SO17 2ND\, SO17 2ND
-URL:https://southampton.live/e/jimmy-herrity-121226-st-denys-church-southampton-fat-f9d1945e-9a3.html
-DESCRIPTION:Gig\n£13.20–£16.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/8ik0hgus/jimmy-herrity-12-12-26-st-denys-church-southampton\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:fat-297e5b22-ddf@southampton.live
-DTSTAMP:20261119T114447Z
-DTSTART;TZID=Europe/London:20261219T223000
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20261219T230000
 SUMMARY:Strays - XMAS PARTY!
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
 URL:https://southampton.live/e/strays-xmas-party-fat-297e5b22-ddf.html
@@ -70,7 +16,7 @@ DESCRIPTION:Club night\n£4–£5\nListed via Fatsoma\nTickets: https://www.fats
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c628b7cb-2ac@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:Apocalypse Southampton - NEW YEARS EVE!
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -78,12 +24,66 @@ URL:https://southampton.live/e/apocalypse-southampton-new-years-eve-fat-c628b7cb
 DESCRIPTION:Club night\n£6–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tnqx5aou/apocalypse-southampton-new-years-eve\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:sk-43260127@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270121T223000
+SUMMARY:Taking Back Thursdays: Tumblr Trio
+LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
+URL:https://southampton.live/e/taking-back-thursdays-tumblr-trio-sk-43260127.html
+DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Taking-Back-Thursdays-Tumblr-Trio/43260127/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-43355572@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270131T180000
+SUMMARY:Heavy Jams: Pop Punk Anthems
+LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
+URL:https://southampton.live/e/heavy-jams-pop-punk-anthems-sk-43355572.html
+DESCRIPTION:Gig\nFree\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Heavy-Jams-Pop-Punk-Anthems/43355572/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:sk-42467362@southampton.live
-DTSTAMP:20261119T114447Z
+DTSTAMP:20261219T170914Z
 DTSTART;TZID=Europe/London:20270213T150000
 SUMMARY:Trance Day Party Southampton
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
 URL:https://southampton.live/e/trance-day-party-southampton-sk-42467362.html
 DESCRIPTION:Club night\n£15–£20\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/EngineRooms/Trance-Day-Party-Southampton/42467362/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-43260424@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270218T223000
+SUMMARY:Taking Back Thursdays: Emo Prom Valentine Special
+LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
+URL:https://southampton.live/e/taking-back-thursdays-emo-prom-valentine-special-sk-43260424.html
+DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Taking-Back-Thursdays-Emo-Prom-Valentine-Special/43260424/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-43349850@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20270318T223000
+SUMMARY:Taking Back Thursdays: Reload
+LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
+URL:https://southampton.live/e/taking-back-thursdays-reload-sk-43349850.html
+DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Taking-Back-Thursdays-Reload/43349850/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-43221037@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271204T184500
+SUMMARY:The 1865 - ROCK & EMO Foo Fighters GB - Pan UK - Unreal Blood
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/the-1865-rock-emo-foo-fighters-gb-pan-uk-unreal-blood-sk-43221037.html
+DESCRIPTION:Gig\n£10–£28\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/The-1865/The-1865---ROCK--EMO-Foo-Fighters-GB---Pan-UK---Unreal-Blood/43221037/\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-43221495@southampton.live
+DTSTAMP:20261219T170914Z
+DTSTART;TZID=Europe/London:20271204T184500
+SUMMARY:The 1865 - ROCK & EMO Pan UK At The Disco - FFGB - Unreal Blood
+LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+URL:https://southampton.live/e/the-1865-rock-emo-pan-uk-at-the-disco-ffgb-unreal-blood-sk-43221495.html
+DESCRIPTION:Gig\n£10–£28\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/The-1865/The-1865---ROCK--EMO-Pan-UK-At-The-Disco---FFGB---Unreal-Blood/43221495/\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR
