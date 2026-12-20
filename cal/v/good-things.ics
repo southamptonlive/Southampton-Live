@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Southampton.Live//listings//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Good Things — Southampton.Live
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+BEGIN:VEVENT
+UID:fat-4980806b-a75@southampton.live
+DTSTAMP:20261220T214052Z
+DTSTART;TZID=Europe/London:20270130T190000
+SUMMARY:High Tide at Good Things (3 Rooms of Music)
+LOCATION:Good Things\, 5 Canute Rd\, Southampton SO14 3FH\, SO14 3FH
+URL:https://southampton.live/e/high-tide-at-good-things-3-rooms-of-music-fat-4980806b-a75.html
+DESCRIPTION:Club night\n£8.50–£16.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/82afk2k2/high-tide-at-good-things-3-rooms-of-music\nDetails can change — check with the venue.
+END:VEVENT
+END:VCALENDAR
