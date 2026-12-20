@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:tm-17uOv0G6uaDGoL2@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270128T190000
 SUMMARY:Massive Wagons & Terrorvision
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -16,7 +16,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G65mQJFCe@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270201T190000
 SUMMARY:DMA'S
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -25,7 +25,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1AdbZ_bGknj_Niw@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270213T110000
 SUMMARY:Come & Sing Verdi's Requiem
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -34,7 +34,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1AdbZ_bGknyBpog@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270213T170000
 SUMMARY:Come & Watch Verdi's Requiem
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -43,7 +43,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G6ukNNgbE@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270225T190000
 SUMMARY:Saxon - Gods Of Thunder
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -52,7 +52,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G61UoJw6N@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270305T193000
 SUMMARY:Man In the Mirror
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -61,7 +61,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1AUZk3bGkd4T6W4@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270312T190000
 SUMMARY:The Editors
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -70,7 +70,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G6GXWV4jJ@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270319T193000
 SUMMARY:Ben Portsmouth: This Is Elvis
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -79,7 +79,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G62w6yoz9@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270428T190000
 SUMMARY:Richard Thompson - Hippies\, Thugs and Heroes - Band Tour 2027
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -88,7 +88,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1AUZkftGkeV2J27@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270512T190000
 SUMMARY:Palace
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -97,7 +97,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1AdbZ_8GkmRU09F@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20270515T193000
 SUMMARY:The Illegal Eagles Their Greatest Hits Tour 2027
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -106,7 +106,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1AdbZ_dGkSsNb0M@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20271008T193000
 SUMMARY:Michael Mania
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -115,7 +115,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QYQz0c8jKmLFgYm_@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20271016T190000
 SUMMARY:Reef
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -124,7 +124,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1kuOvPjtGA2b7pp@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20271102T190000
 SUMMARY:Frank Turner and The Sleeping Souls Last Evenings World Tour
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -133,7 +133,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-42956957@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20271112T193000
 SUMMARY:Roy "Chubby" Brown
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -142,7 +142,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1kuOvPjbGA5-wqO@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20271124T190000
 SUMMARY:Public Image Ltd
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -151,7 +151,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1kuOvPOzGA2Rxmh@southampton.live
-DTSTAMP:20261219T212206Z
+DTSTAMP:20261220T050415Z
 DTSTART;TZID=Europe/London:20271201T193000
 SUMMARY:James B Partridge - The Big Christmas Assembly 2027
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP

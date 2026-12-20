@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-19T21:22:06.867Z",
+ "generated": "2026-12-20T05:04:15.145Z",
  "region": "Greater Southampton",
  "note": "Listings aggregated from public venue pages and ticket outlets. Always confirm with the venue.",
  "sources": [
@@ -16,7 +16,7 @@
    "label": "Skiddle · EngineRooms",
    "url": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/",
    "ok": true,
-   "events": 56
+   "events": 55
   },
   {
    "id": "skiddle:Suburbia-Southampton",
@@ -86,7 +86,7 @@
    "label": "Songkick · Southampton metro",
    "url": "https://www.songkick.com/metro-areas/24584-uk-southampton",
    "ok": true,
-   "events": 396
+   "events": 390
   },
   {
    "id": "mitc",
@@ -114,14 +114,14 @@
    "label": "Fatsoma (api.fatsoma.com)",
    "url": "https://www.fatsoma.com/search?query=southampton",
    "ok": true,
-   "events": 448
+   "events": 444
   },
   {
    "id": "ticketmaster",
    "label": "Ticketmaster Discovery (optional key)",
    "url": "https://www.ticketmaster.co.uk/",
    "ok": true,
-   "events": 194
+   "events": 191
   }
  ],
  "venues": [
@@ -168,18 +168,6 @@
    "address": "466 Portswood Road, Southampton"
   },
   {
-   "id": "heartbreakers",
-   "name": "Heartbreakers",
-   "postcode": "SO14 1JX",
-   "address": "20 Hanover Buildings, Southampton"
-  },
-  {
-   "id": "turnersims",
-   "name": "Turner Sims",
-   "postcode": "SO17 1BJ",
-   "address": "University of Southampton"
-  },
-  {
    "id": "concorde-club",
    "name": "The Concorde Club",
    "postcode": "SO50 9HQ",
@@ -198,6 +186,12 @@
    "address": "194 Above Bar Street, Southampton"
   },
   {
+   "id": "heartbreakers",
+   "name": "Heartbreakers",
+   "postcode": "SO14 1JX",
+   "address": "20 Hanover Buildings, Southampton"
+  },
+  {
    "id": "vinilo",
    "name": "Vinilo",
    "postcode": "SO14 3BL",
@@ -214,6 +208,12 @@
    "name": "The Attic",
    "postcode": "SO40 9HQ",
    "address": "Totton, Southampton"
+  },
+  {
+   "id": "turnersims",
+   "name": "Turner Sims",
+   "postcode": "SO17 1BJ",
+   "address": "University of Southampton"
   },
   {
    "id": "the-point",
@@ -355,393 +355,6 @@
   }
  ],
  "events": [
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "sg-43504740",
-   "artist": "Wonk Unit",
-   "venueId": "joiners",
-   "venueName": "The Joiners",
-   "postcode": "SO14 1NS",
-   "date": "2026-12-19",
-   "time": null,
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "indie",
-   "img": null,
-   "ticketUrl": "https://www.songkick.com/concerts/43504740-wonk-unit-at-joiners",
-   "infoUrl": "https://www.songkick.com/concerts/43504740-wonk-unit-at-joiners",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "songkick",
-   "sourceRun": "songkick:metro",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "sg-43140480",
-   "artist": "Down for the Count Swing Orchestra",
-   "venueId": "turnersims",
-   "venueName": "Turner Sims",
-   "postcode": "SO17 1BJ",
-   "date": "2026-12-19",
-   "time": "14:00",
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "jazz",
-   "img": null,
-   "ticketUrl": "https://www.songkick.com/concerts/43140480-down-for-the-count-swing-orchestra-at-turner-sims-concert-hall",
-   "infoUrl": "https://www.songkick.com/concerts/43140480-down-for-the-count-swing-orchestra-at-turner-sims-concert-hall",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "songkick",
-   "sourceRun": "songkick:metro",
-   "genres": [
-    "jazz"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [
-    "tribute",
-    "xmas"
-   ],
-   "hot": false,
-   "id": "sk-43008039",
-   "artist": "Madchester Experience",
-   "venueId": "engine",
-   "venueName": "EngineRooms",
-   "postcode": "SO15 1GZ",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "doors": "19:00",
-   "doorsText": "openingtimes.doorsopen (Skiddle)",
-   "price": 10,
-   "priceMax": 35,
-   "priceText": "£10–£35",
-   "genre": "indie",
-   "img": "https://d31fr2pwly4c4s.cloudfront.net/2/9/1/2445906_03a48955_madchester-experience_1024.jpg",
-   "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Madchester-Experience/43008039/",
-   "infoUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Madchester-Experience/43008039/",
-   "going": 0,
-   "minage": "14",
-   "desc": "The Madchester Experience is back in Southampton for a big CHRISTMAS PARTY!",
-   "source": "skiddle",
-   "sourceRun": "skiddle:EngineRooms",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [
-    "xmas"
-   ],
-   "hot": false,
-   "id": "tm-LvZ18QnReJBAd1Y3MEvMJ",
-   "artist": "Loonee Toons - Christmas Party",
-   "venueId": "brook",
-   "venueName": "The Brook",
-   "postcode": "SO17 3QF",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "price": 16.5,
-   "priceMax": 16.5,
-   "priceText": null,
-   "genre": "indie",
-   "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
-   "ticketUrl": "https://www.universe.com/events/loonee-toons-christmas-party-tickets-QWGTHS?ref=ticketmaster",
-   "infoUrl": "https://www.universe.com/events/loonee-toons-christmas-party-tickets-QWGTHS?ref=ticketmaster",
-   "going": null,
-   "minage": null,
-   "desc": null,
-   "status": null,
-   "source": "ticketmaster",
-   "sourceRun": "ticketmaster",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "sg-43403739",
-   "artist": "Professor Elemental",
-   "venueId": "the-1865",
-   "venueName": "The 1865",
-   "postcode": "SO14 3AR",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "indie",
-   "img": null,
-   "ticketUrl": "https://www.songkick.com/concerts/43403739-professor-elemental-at-1865",
-   "infoUrl": "https://www.songkick.com/concerts/43403739-professor-elemental-at-1865",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "songkick",
-   "sourceRun": "songkick:metro",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "sg-43140484",
-   "artist": "Down for the Count Swing Orchestra",
-   "venueId": "turnersims",
-   "venueName": "Turner Sims",
-   "postcode": "SO17 1BJ",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "jazz",
-   "img": null,
-   "ticketUrl": "https://www.songkick.com/concerts/43140484-down-for-the-count-swing-orchestra-at-turner-sims-concert-hall",
-   "infoUrl": "https://www.songkick.com/concerts/43140484-down-for-the-count-swing-orchestra-at-turner-sims-concert-hall",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "songkick",
-   "sourceRun": "songkick:metro",
-   "genres": [
-    "jazz"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "sg-43425112",
-   "artist": "Loonee Tunes",
-   "venueId": "brook",
-   "venueName": "The Brook",
-   "postcode": "SO17 3QF",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "indie",
-   "img": null,
-   "ticketUrl": "https://www.songkick.com/concerts/43425112-loonee-tunes-at-brook",
-   "infoUrl": "https://www.songkick.com/concerts/43425112-loonee-tunes-at-brook",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "songkick",
-   "sourceRun": "songkick:metro",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "tm-LvZ18QtlUCbX32fV-o3Y1",
-   "artist": "Not A Band + Prof. Elemental",
-   "venueId": "the-1865",
-   "venueName": "The 1865",
-   "postcode": "SO14 3AR",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "indie",
-   "img": "https://images.universe.com/61cfc101-c1ee-439d-b5f2-cf48e98a67b4/-/resize/1200x/-/crop/1200x1201/0,0/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-   "ticketUrl": "https://www.universe.com/events/not-a-band-prof-elemental-tickets-M9LFVP?ref=ticketmaster",
-   "infoUrl": "https://www.universe.com/events/not-a-band-prof-elemental-tickets-M9LFVP?ref=ticketmaster",
-   "going": null,
-   "minage": null,
-   "desc": null,
-   "status": null,
-   "source": "ticketmaster",
-   "sourceRun": "ticketmaster",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "sg-43501985",
-   "artist": "Black Kat Boppers",
-   "venueId": "heartbreakers",
-   "venueName": "Heartbreakers",
-   "postcode": "SO14 1JX",
-   "date": "2026-12-19",
-   "time": "19:30",
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "indie",
-   "img": null,
-   "ticketUrl": "https://www.songkick.com/concerts/43501985-black-kat-boppers-at-heartbreakers",
-   "infoUrl": "https://www.songkick.com/concerts/43501985-black-kat-boppers-at-heartbreakers",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "songkick",
-   "sourceRun": "songkick:metro",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [],
-   "hot": false,
-   "id": "fat-7d4ce7c2-836",
-   "artist": "🎅 The Big One - Cocktails 2-4-1 🍹",
-   "venueId": "the-edge",
-   "venueName": "The Edge",
-   "postcode": "SO14 0BH",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "price": 4,
-   "priceMax": 7,
-   "priceText": "£4–£7",
-   "genre": "electronic",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/g6j73zv9/the-big-one-cocktails-2-4-1",
-   "infoUrl": "https://www.fatsoma.com/e/g6j73zv9/the-big-one-cocktails-2-4-1",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genres": [
-    "electronic"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
-    "free entry",
-    "xmas"
-   ],
-   "hot": false,
-   "id": "fat-4a6989ab-21a",
-   "artist": "SATURDAY - HOLIDAY-WHO-BE-WHAT-EE?",
-   "venueId": "popworld",
-   "venueName": "Popworld",
-   "postcode": "SO15 2EH",
-   "date": "2026-12-19",
-   "time": "21:00",
-   "price": 0,
-   "priceMax": 4,
-   "priceText": "£0–£4",
-   "genre": "electronic",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/ii7xdbp8/saturday-holiday-who-be-what-ee",
-   "infoUrl": "https://www.fatsoma.com/e/ii7xdbp8/saturday-holiday-who-be-what-ee",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genreGuess": true,
-   "genres": [
-    "electronic"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
-    "emo",
-    "indie",
-    "xmas"
-   ],
-   "hot": false,
-   "id": "fat-297e5b22-ddf",
-   "artist": "Strays - XMAS PARTY!",
-   "venueId": "heartbreakers",
-   "venueName": "Heartbreakers",
-   "postcode": "SO14 1JX",
-   "date": "2026-12-19",
-   "time": "23:00",
-   "price": 4,
-   "priceMax": 5,
-   "priceText": "£4–£5",
-   "genre": "emo-alt",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/3xyuxe33/strays-xmas-party",
-   "infoUrl": "https://www.fatsoma.com/e/3xyuxe33/strays-xmas-party",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genres": [
-    "emo-alt",
-    "indie"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
-    "free entry"
-   ],
-   "hot": false,
-   "id": "fat-eaf5a3b5-e00",
-   "artist": "Saturdays at Cafe Parfait",
-   "venueId": "cafe-parfait",
-   "venueName": "Café Parfait",
-   "postcode": "SO14 7DW",
-   "date": "2026-12-19",
-   "time": "23:00",
-   "price": 0,
-   "priceMax": 13.2,
-   "priceText": "£0–£13.20",
-   "genre": "afrobeat",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/xg44u2rg/saturdays-at-cafe-parfait",
-   "infoUrl": "https://www.fatsoma.com/e/xg44u2rg/saturdays-at-cafe-parfait",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genres": [
-    "afrobeat",
-    "electronic"
-   ]
-  },
   {
    "type": "theatre",
    "tags": [],
@@ -9007,8 +8620,8 @@
    "postcode": "SO17 3QF",
    "date": "2027-02-06",
    "time": "19:00",
-   "price": null,
-   "priceMax": null,
+   "price": 20.35,
+   "priceMax": 20.35,
    "priceText": null,
    "genre": "indie",
    "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
