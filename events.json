@@ -1,50 +1,50 @@
 {
  "version": 1,
- "generated": "2026-12-21T05:44:51.124Z",
+ "generated": "2026-12-21T15:25:32.054Z",
  "region": "Greater Southampton",
  "note": "Listings aggregated from public venue pages and ticket outlets. Always confirm with the venue.",
  "sources": [
   {
    "id": "skiddle:The-Hobbit",
    "label": "Skiddle · The Hobbit",
-   "url": "https://www.skiddle.com/whats-on/Southampton/The-Hobbit/",
-   "ok": true,
-   "events": 2
+   "ok": false,
+   "carried": 2,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:EngineRooms",
    "label": "Skiddle · EngineRooms",
-   "url": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/",
-   "ok": true,
-   "events": 55
+   "ok": false,
+   "carried": 54,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:Suburbia-Southampton",
    "label": "Skiddle · Suburbia Southampton",
-   "url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/",
-   "ok": true,
-   "events": 23
+   "ok": false,
+   "carried": 21,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:The-Joiners",
    "label": "Skiddle · The Joiners",
-   "url": "https://www.skiddle.com/whats-on/Southampton/The-Joiners/",
-   "ok": true,
-   "events": 3
+   "ok": false,
+   "carried": 3,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:The-1865",
    "label": "Skiddle · The 1865",
-   "url": "https://www.skiddle.com/whats-on/Southampton/The-1865/",
-   "ok": true,
-   "events": 7
+   "ok": false,
+   "carried": 7,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:Papillon",
    "label": "Skiddle · Papillon",
-   "url": "https://www.skiddle.com/whats-on/Southampton/Papillon/",
-   "ok": true,
-   "events": 2
+   "ok": false,
+   "carried": 2,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:The-Attic-Southampton",
@@ -77,9 +77,9 @@
   {
    "id": "thebrook",
    "label": "The Brook (the-brook.com)",
-   "url": "https://www.the-brook.com/",
-   "ok": true,
-   "events": 12
+   "ok": false,
+   "carried": 0,
+   "error": "no event cards parsed"
   },
   {
    "id": "songkick:metro",
@@ -100,7 +100,7 @@
    "label": "Mayflower Theatre + MAST (mayflower.org.uk)",
    "url": "https://www.mayflower.org.uk/whats-on/",
    "ok": true,
-   "events": 531
+   "events": 530
   },
   {
    "id": "skiddle:api",
@@ -126,10 +126,10 @@
  ],
  "venues": [
   {
-   "id": "hobbit",
-   "name": "The Hobbit",
-   "postcode": "SO14 0JZ",
-   "address": "134 Bevois Valley Road, Southampton"
+   "id": "concorde-club",
+   "name": "The Concorde Club",
+   "postcode": "SO50 9HQ",
+   "address": "Stoneham Lane, Eastleigh"
   },
   {
    "id": "engine",
@@ -138,46 +138,22 @@
    "address": "West Quay Road, Southampton"
   },
   {
-   "id": "suburbia",
-   "name": "Suburbia",
-   "postcode": "SO14 0JD",
-   "address": "55 London Road, Southampton"
-  },
-  {
-   "id": "joiners",
-   "name": "The Joiners",
-   "postcode": "SO14 1NS",
-   "address": "141 St Mary Street, Southampton"
+   "id": "circuit",
+   "name": "Circuit",
+   "postcode": "SO14 7FN",
+   "address": "Southampton"
   },
   {
    "id": "the-1865",
    "name": "The 1865",
    "postcode": "SO14 3AR",
-   "address": "Brunswick Square"
-  },
-  {
-   "id": "papillon",
-   "name": "Papillon",
-   "postcode": "SO15 1GG",
-   "address": "Commercial Road"
+   "address": "Brunswick Square, Southampton"
   },
   {
    "id": "brook",
    "name": "The Brook",
    "postcode": "SO17 3QF",
    "address": "466 Portswood Road, Southampton"
-  },
-  {
-   "id": "concorde-club",
-   "name": "The Concorde Club",
-   "postcode": "SO50 9HQ",
-   "address": "Stoneham Lane, Eastleigh"
-  },
-  {
-   "id": "circuit",
-   "name": "Circuit",
-   "postcode": "SO14 7FN",
-   "address": "Southampton"
   },
   {
    "id": "cafe-parfait",
@@ -192,10 +168,34 @@
    "address": "20 Hanover Buildings, Southampton"
   },
   {
+   "id": "hobbit",
+   "name": "The Hobbit",
+   "postcode": "SO14 0JZ",
+   "address": "134 Bevois Valley Road, Southampton"
+  },
+  {
+   "id": "joiners",
+   "name": "The Joiners",
+   "postcode": "SO14 1NS",
+   "address": "141 St Mary Street, Southampton"
+  },
+  {
    "id": "vinilo",
    "name": "Vinilo",
    "postcode": "SO14 3BL",
    "address": "43 - 47 Queensway"
+  },
+  {
+   "id": "suburbia",
+   "name": "Suburbia",
+   "postcode": "SO14 0JD",
+   "address": "55 London Road, Southampton"
+  },
+  {
+   "id": "papillon",
+   "name": "Papillon",
+   "postcode": "SO15 1GG",
+   "address": "West Quay Road, Southampton"
   },
   {
    "id": "guildhall",
@@ -361,33 +361,6 @@
   }
  ],
  "events": [
-  {
-   "type": "theatre",
-   "tags": [],
-   "hot": false,
-   "id": "mayf-robin-hood-2026-12-21-1400",
-   "artist": "Robin Hood",
-   "venueId": "mayflower",
-   "venueName": "Mayflower Theatre",
-   "postcode": "SO15 1GE",
-   "date": "2026-12-21",
-   "time": "14:00",
-   "price": 20,
-   "priceMax": 59.5,
-   "priceText": "£20–£59.50",
-   "genre": "theatre",
-   "img": "https://images.mayflower.org.uk/uploads/2025/12/MTSX171-Event-Card-960x600-FINAL.jpg?resize=640%2C400",
-   "ticketUrl": "https://ticketing.mayflower.org.uk/53220/53244",
-   "infoUrl": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "mayflower",
-   "sourceRun": "mayflower",
-   "genres": [
-    "theatre"
-   ]
-  },
   {
    "type": "theatre",
    "tags": [],
@@ -594,12 +567,12 @@
    "postcode": "SO14 7DU",
    "date": "2026-12-23",
    "time": "13:00",
-   "price": null,
-   "priceMax": null,
+   "price": 29.5,
+   "priceMax": 29.5,
    "priceText": null,
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2025/12/Mayflower_PeterPan_960x600px.jpg?resize=640%2C400",
-   "ticketUrl": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
+   "ticketUrl": "https://ticketing.mayflower.org.uk/53183/53190",
    "infoUrl": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
    "going": 0,
    "minage": null,
@@ -783,6 +756,33 @@
    "type": "theatre",
    "tags": [],
    "hot": false,
+   "id": "mayf-peter-pan-2026-12-24-1300",
+   "artist": "Peter Pan",
+   "venueId": "mast",
+   "venueName": "MAST Mayflower Studios",
+   "postcode": "SO14 7DU",
+   "date": "2026-12-24",
+   "time": "13:00",
+   "price": 29.5,
+   "priceMax": 29.5,
+   "priceText": null,
+   "genre": "theatre",
+   "img": "https://images.mayflower.org.uk/uploads/2025/12/Mayflower_PeterPan_960x600px.jpg?resize=640%2C400",
+   "ticketUrl": "https://ticketing.mayflower.org.uk/53183/53192",
+   "infoUrl": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
+   "going": 0,
+   "minage": null,
+   "desc": null,
+   "source": "mayflower",
+   "sourceRun": "mayflower",
+   "genres": [
+    "theatre"
+   ]
+  },
+  {
+   "type": "theatre",
+   "tags": [],
+   "hot": false,
    "id": "mayf-robin-hood-2026-12-24-1300",
    "artist": "Robin Hood",
    "venueId": "mayflower",
@@ -797,33 +797,6 @@
    "img": "https://images.mayflower.org.uk/uploads/2025/12/MTSX171-Event-Card-960x600-FINAL.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/53220/53250",
    "infoUrl": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "mayflower",
-   "sourceRun": "mayflower",
-   "genres": [
-    "theatre"
-   ]
-  },
-  {
-   "type": "theatre",
-   "tags": [],
-   "hot": false,
-   "id": "mayf-peter-pan-2026-12-24-1300",
-   "artist": "Peter Pan",
-   "venueId": "mast",
-   "venueName": "MAST Mayflower Studios",
-   "postcode": "SO14 7DU",
-   "date": "2026-12-24",
-   "time": "13:00",
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "theatre",
-   "img": "https://images.mayflower.org.uk/uploads/2025/12/Mayflower_PeterPan_960x600px.jpg?resize=640%2C400",
-   "ticketUrl": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
-   "infoUrl": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
    "going": 0,
    "minage": null,
    "desc": null,
@@ -943,7 +916,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "trance"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -1405,9 +1379,9 @@
    "postcode": "SO14 7DU",
    "date": "2026-12-28",
    "time": "17:30",
-   "price": 19.5,
-   "priceMax": 29.5,
-   "priceText": "£19.50–£29.50",
+   "price": 27.5,
+   "priceMax": 27.5,
+   "priceText": null,
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2025/12/Mayflower_PeterPan_960x600px.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/53183/53194",
@@ -1563,33 +1537,6 @@
    "type": "theatre",
    "tags": [],
    "hot": false,
-   "id": "mayf-robin-hood-2026-12-30-1300",
-   "artist": "Robin Hood",
-   "venueId": "mayflower",
-   "venueName": "Mayflower Theatre",
-   "postcode": "SO15 1GE",
-   "date": "2026-12-30",
-   "time": "13:00",
-   "price": 19.5,
-   "priceMax": 39.5,
-   "priceText": "£19.50–£39.50",
-   "genre": "theatre",
-   "img": "https://images.mayflower.org.uk/uploads/2025/12/MTSX171-Event-Card-960x600-FINAL.jpg?resize=640%2C400",
-   "ticketUrl": "https://ticketing.mayflower.org.uk/53220/53260",
-   "infoUrl": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "mayflower",
-   "sourceRun": "mayflower",
-   "genres": [
-    "theatre"
-   ]
-  },
-  {
-   "type": "theatre",
-   "tags": [],
-   "hot": false,
    "id": "mayf-peter-pan-2026-12-30-1300",
    "artist": "Peter Pan",
    "venueId": "mast",
@@ -1604,6 +1551,33 @@
    "img": "https://images.mayflower.org.uk/uploads/2025/12/Mayflower_PeterPan_960x600px.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/53183/53196",
    "infoUrl": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
+   "going": 0,
+   "minage": null,
+   "desc": null,
+   "source": "mayflower",
+   "sourceRun": "mayflower",
+   "genres": [
+    "theatre"
+   ]
+  },
+  {
+   "type": "theatre",
+   "tags": [],
+   "hot": false,
+   "id": "mayf-robin-hood-2026-12-30-1300",
+   "artist": "Robin Hood",
+   "venueId": "mayflower",
+   "venueName": "Mayflower Theatre",
+   "postcode": "SO15 1GE",
+   "date": "2026-12-30",
+   "time": "13:00",
+   "price": 19.5,
+   "priceMax": 39.5,
+   "priceText": "£19.50–£39.50",
+   "genre": "theatre",
+   "img": "https://images.mayflower.org.uk/uploads/2025/12/MTSX171-Event-Card-960x600-FINAL.jpg?resize=640%2C400",
+   "ticketUrl": "https://ticketing.mayflower.org.uk/53220/53260",
+   "infoUrl": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
    "going": 0,
    "minage": null,
    "desc": null,
@@ -1845,33 +1819,6 @@
    "type": "theatre",
    "tags": [],
    "hot": false,
-   "id": "mayf-robin-hood-2026-12-31-1300",
-   "artist": "Robin Hood",
-   "venueId": "mayflower",
-   "venueName": "Mayflower Theatre",
-   "postcode": "SO15 1GE",
-   "date": "2026-12-31",
-   "time": "13:00",
-   "price": 25.5,
-   "priceMax": 49.5,
-   "priceText": "£25.50–£49.50",
-   "genre": "theatre",
-   "img": "https://images.mayflower.org.uk/uploads/2025/12/MTSX171-Event-Card-960x600-FINAL.jpg?resize=640%2C400",
-   "ticketUrl": "https://ticketing.mayflower.org.uk/53220/53262",
-   "infoUrl": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "mayflower",
-   "sourceRun": "mayflower",
-   "genres": [
-    "theatre"
-   ]
-  },
-  {
-   "type": "theatre",
-   "tags": [],
-   "hot": false,
    "id": "mayf-peter-pan-2026-12-31-1300",
    "artist": "Peter Pan",
    "venueId": "mast",
@@ -1886,6 +1833,33 @@
    "img": "https://images.mayflower.org.uk/uploads/2025/12/Mayflower_PeterPan_960x600px.jpg?resize=640%2C400",
    "ticketUrl": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
    "infoUrl": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
+   "going": 0,
+   "minage": null,
+   "desc": null,
+   "source": "mayflower",
+   "sourceRun": "mayflower",
+   "genres": [
+    "theatre"
+   ]
+  },
+  {
+   "type": "theatre",
+   "tags": [],
+   "hot": false,
+   "id": "mayf-robin-hood-2026-12-31-1300",
+   "artist": "Robin Hood",
+   "venueId": "mayflower",
+   "venueName": "Mayflower Theatre",
+   "postcode": "SO15 1GE",
+   "date": "2026-12-31",
+   "time": "13:00",
+   "price": 19.5,
+   "priceMax": 49.5,
+   "priceText": "£19.50–£49.50",
+   "genre": "theatre",
+   "img": "https://images.mayflower.org.uk/uploads/2025/12/MTSX171-Event-Card-960x600-FINAL.jpg?resize=640%2C400",
+   "ticketUrl": "https://ticketing.mayflower.org.uk/53220/53262",
+   "infoUrl": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
    "going": 0,
    "minage": null,
    "desc": null,
@@ -1984,7 +1958,8 @@
    "genres": [
     "dnb",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -2063,8 +2038,8 @@
    "postcode": "SO17 3QF",
    "date": "2026-12-31",
    "time": "19:30",
-   "price": 11,
-   "priceMax": 11,
+   "price": null,
+   "priceMax": null,
    "priceText": null,
    "genre": "indie",
    "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
@@ -2111,7 +2086,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -2146,7 +2122,8 @@
     "dnb",
     "punk",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -2194,8 +2171,8 @@
    "date": "2026-12-31",
    "time": "20:00",
    "price": 5,
-   "priceMax": 5,
-   "priceText": null,
+   "priceMax": 8,
+   "priceText": "£5–£8",
    "genre": "electronic",
    "img": null,
    "ticketUrl": "https://www.fatsoma.com/e/nn5gupit/new-years-eve-reverence-sound-meets-cgc-sound-system",
@@ -2592,7 +2569,8 @@
    "sourceRun": "skiddle:The-1865",
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -3230,7 +3208,8 @@
    "sourceRun": "skiddle:Papillon",
    "genres": [
     "comedy"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -3465,8 +3444,8 @@
    "postcode": "SO17 3QF",
    "date": "2027-01-09",
    "time": "19:30",
-   "price": 27.5,
-   "priceMax": 27.5,
+   "price": null,
+   "priceMax": null,
    "priceText": null,
    "genre": "indie",
    "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
@@ -3690,7 +3669,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -3984,35 +3964,6 @@
    "type": "gig",
    "tags": [],
    "hot": false,
-   "id": "tm-LvZ18QnRXwokBrnphfHPW",
-   "artist": "Oye Santana + Derick Clapton & The Dynamos",
-   "venueId": "brook",
-   "venueName": "The Brook",
-   "postcode": "SO17 3QF",
-   "date": "2027-01-15",
-   "time": "19:00",
-   "price": 22,
-   "priceMax": 22,
-   "priceText": null,
-   "genre": "indie",
-   "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
-   "ticketUrl": "https://www.universe.com/events/oye-santana-derick-clapton-the-dynamos-tickets-CZ7W2X?ref=ticketmaster",
-   "infoUrl": "https://www.universe.com/events/oye-santana-derick-clapton-the-dynamos-tickets-CZ7W2X?ref=ticketmaster",
-   "going": null,
-   "minage": null,
-   "desc": null,
-   "status": null,
-   "source": "ticketmaster",
-   "sourceRun": "ticketmaster",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
    "id": "sg-43560121",
    "artist": "The Twang",
    "venueId": "vinilo",
@@ -4032,6 +3983,35 @@
    "desc": null,
    "source": "songkick",
    "sourceRun": "songkick:metro",
+   "genreGuess": true,
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "type": "gig",
+   "tags": [],
+   "hot": false,
+   "id": "tm-LvZ18QnRXwokBrnphfHPW",
+   "artist": "Oye Santana + Derick Clapton & The Dynamos",
+   "venueId": "brook",
+   "venueName": "The Brook",
+   "postcode": "SO17 3QF",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "price": null,
+   "priceMax": null,
+   "priceText": null,
+   "genre": "indie",
+   "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
+   "ticketUrl": "https://www.universe.com/events/oye-santana-derick-clapton-the-dynamos-tickets-CZ7W2X?ref=ticketmaster",
+   "infoUrl": "https://www.universe.com/events/oye-santana-derick-clapton-the-dynamos-tickets-CZ7W2X?ref=ticketmaster",
+   "going": null,
+   "minage": null,
+   "desc": null,
+   "status": null,
+   "source": "ticketmaster",
+   "sourceRun": "ticketmaster",
    "genreGuess": true,
    "genres": [
     "indie"
@@ -4253,7 +4233,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -4377,35 +4358,6 @@
   },
   {
    "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "tm-LvZ18QlOrEK03ktDyKcY7",
-   "artist": "Fleetwood Bac",
-   "venueId": "brook",
-   "venueName": "The Brook",
-   "postcode": "SO17 3QF",
-   "date": "2027-01-16",
-   "time": "19:00",
-   "price": 19.8,
-   "priceMax": 19.8,
-   "priceText": null,
-   "genre": "indie",
-   "img": "https://s1.ticketm.net/dam/a/10a/e79e499e-8170-4ea9-a9bd-16730770010a_SOURCE",
-   "ticketUrl": "https://www.universe.com/events/fleetwood-bac-tickets-QD8M32?ref=ticketmaster",
-   "infoUrl": "https://www.universe.com/events/fleetwood-bac-tickets-QD8M32?ref=ticketmaster",
-   "going": null,
-   "minage": null,
-   "desc": null,
-   "status": null,
-   "source": "ticketmaster",
-   "sourceRun": "ticketmaster",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
-   "type": "gig",
    "tags": [
     "tribute"
    ],
@@ -4432,6 +4384,35 @@
    "sourceRun": "ticketmaster",
    "genres": [
     "rock"
+   ]
+  },
+  {
+   "type": "gig",
+   "tags": [],
+   "hot": false,
+   "id": "tm-LvZ18QlOrEK03ktDyKcY7",
+   "artist": "Fleetwood Bac",
+   "venueId": "brook",
+   "venueName": "The Brook",
+   "postcode": "SO17 3QF",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "price": null,
+   "priceMax": null,
+   "priceText": null,
+   "genre": "indie",
+   "img": "https://s1.ticketm.net/dam/a/10a/e79e499e-8170-4ea9-a9bd-16730770010a_SOURCE",
+   "ticketUrl": "https://www.universe.com/events/fleetwood-bac-tickets-QD8M32?ref=ticketmaster",
+   "infoUrl": "https://www.universe.com/events/fleetwood-bac-tickets-QD8M32?ref=ticketmaster",
+   "going": null,
+   "minage": null,
+   "desc": null,
+   "status": null,
+   "source": "ticketmaster",
+   "sourceRun": "ticketmaster",
+   "genreGuess": true,
+   "genres": [
+    "indie"
    ]
   },
   {
@@ -4585,7 +4566,8 @@
    "genres": [
     "dnb",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -4745,8 +4727,8 @@
    "postcode": "SO17 3QF",
    "date": "2027-01-20",
    "time": "19:00",
-   "price": 18.7,
-   "priceMax": 18.7,
+   "price": null,
+   "priceMax": null,
    "priceText": null,
    "genre": "indie",
    "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
@@ -5056,7 +5038,8 @@
     "disco",
     "emo-alt",
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -5088,7 +5071,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -5335,7 +5319,8 @@
     "dnb",
     "jungle",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -5521,8 +5506,8 @@
    "postcode": "SO17 3QF",
    "date": "2027-01-23",
    "time": "19:30",
-   "price": 15.4,
-   "priceMax": 15.4,
+   "price": null,
+   "priceMax": null,
    "priceText": null,
    "genre": "indie",
    "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
@@ -5750,7 +5735,8 @@
     "trance",
     "rock",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -6247,7 +6233,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -6288,8 +6275,8 @@
    "postcode": "SO17 3QF",
    "date": "2027-01-28",
    "time": "19:30",
-   "price": 28.6,
-   "priceMax": 28.6,
+   "price": null,
+   "priceMax": null,
    "priceText": null,
    "genre": "indie",
    "img": "https://s1.ticketm.net/dam/a/0b4/5ce1576e-b1a9-4956-820c-4539fc7340b4_SOURCE",
@@ -6395,7 +6382,7 @@
    ],
    "hot": false,
    "id": "fat-83d953dd-57c",
-   "artist": "Glam Thursdays | END OF EXAMS PARTY! 🥳 Southampton's Best Student Night! 😻 99p Shots All Night! 🥃",
+   "artist": "Glam Thursdays | END OF EXAMS PARTY! 🥳 Southampton's Best Student Night! 😻 99p Shots All Night! 🥃 (*Gala Event)",
    "venueId": "trilogy",
    "venueName": "Trilogy",
    "postcode": "SO15 2AD",
@@ -6406,8 +6393,8 @@
    "priceText": "£3.80–£7",
    "genre": "electronic",
    "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/m8vqjqi2/glam-thursdays-end-of-exams-party-southampton-s-best-student-night-99p-shots-all-night",
-   "infoUrl": "https://www.fatsoma.com/e/m8vqjqi2/glam-thursdays-end-of-exams-party-southampton-s-best-student-night-99p-shots-all-night",
+   "ticketUrl": "https://www.fatsoma.com/e/m8vqjqi2/glam-thursdays-end-of-exams-party-southampton-s-best-student-night-99p-shots-all-night-gala-event",
+   "infoUrl": "https://www.fatsoma.com/e/m8vqjqi2/glam-thursdays-end-of-exams-party-southampton-s-best-student-night-99p-shots-all-night-gala-event",
    "going": null,
    "minage": "18+",
    "status": null,
@@ -6477,36 +6464,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "hip-hop"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "tm-LvZ18Qm6ev2Ag8bIdOVBI",
-   "artist": "All The Queen's Men",
-   "venueId": "brook",
-   "venueName": "The Brook",
-   "postcode": "SO17 3QF",
-   "date": "2027-01-29",
-   "time": "19:00",
-   "price": 33,
-   "priceMax": 33,
-   "priceText": null,
-   "genre": "indie",
-   "img": "https://s1.ticketm.net/dam/a/3f6/3fba14af-2fd7-4424-bd94-7158ed09c3f6_SOURCE",
-   "ticketUrl": "https://www.universe.com/events/all-the-queens-men-tickets-4L190V?ref=ticketmaster",
-   "infoUrl": "https://www.universe.com/events/all-the-queens-men-tickets-4L190V?ref=ticketmaster",
-   "going": null,
-   "minage": null,
-   "desc": null,
-   "status": null,
-   "source": "ticketmaster",
-   "sourceRun": "ticketmaster",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -6554,6 +6513,35 @@
    "img": "https://images.universe.com/b0ecb66e-0297-4c2a-82cd-73e5618a91b8/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
    "ticketUrl": "https://www.universe.com/events/take-me-back-the-offspin-green-182-some-41-tickets-VW4JZ6?ref=ticketmaster",
    "infoUrl": "https://www.universe.com/events/take-me-back-the-offspin-green-182-some-41-tickets-VW4JZ6?ref=ticketmaster",
+   "going": null,
+   "minage": null,
+   "desc": null,
+   "status": null,
+   "source": "ticketmaster",
+   "sourceRun": "ticketmaster",
+   "genreGuess": true,
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "type": "gig",
+   "tags": [],
+   "hot": false,
+   "id": "tm-LvZ18Qm6ev2Ag8bIdOVBI",
+   "artist": "All The Queen's Men",
+   "venueId": "brook",
+   "venueName": "The Brook",
+   "postcode": "SO17 3QF",
+   "date": "2027-01-29",
+   "time": "19:00",
+   "price": null,
+   "priceMax": null,
+   "priceText": null,
+   "genre": "indie",
+   "img": "https://s1.ticketm.net/dam/a/3f6/3fba14af-2fd7-4424-bd94-7158ed09c3f6_SOURCE",
+   "ticketUrl": "https://www.universe.com/events/all-the-queens-men-tickets-4L190V?ref=ticketmaster",
+   "infoUrl": "https://www.universe.com/events/all-the-queens-men-tickets-4L190V?ref=ticketmaster",
    "going": null,
    "minage": null,
    "desc": null,
@@ -6778,7 +6766,8 @@
     "indie",
     "electronic",
     "disco"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -6986,7 +6975,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -7017,36 +7007,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rnb"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "tm-LvZ18QnV2BH96Nzj65DJt",
-   "artist": "No Jacket Required",
-   "venueId": "brook",
-   "venueName": "The Brook",
-   "postcode": "SO17 3QF",
-   "date": "2027-01-30",
-   "time": "19:00",
-   "price": 27.5,
-   "priceMax": 27.5,
-   "priceText": null,
-   "genre": "indie",
-   "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
-   "ticketUrl": "https://www.universe.com/events/no-jacket-required-tickets-57KNF2?ref=ticketmaster",
-   "infoUrl": "https://www.universe.com/events/no-jacket-required-tickets-57KNF2?ref=ticketmaster",
-   "going": null,
-   "minage": null,
-   "desc": null,
-   "status": null,
-   "source": "ticketmaster",
-   "sourceRun": "ticketmaster",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -7105,6 +7067,35 @@
    "genreGuess": true,
    "genres": [
     "electronic"
+   ]
+  },
+  {
+   "type": "gig",
+   "tags": [],
+   "hot": false,
+   "id": "tm-LvZ18QnV2BH96Nzj65DJt",
+   "artist": "No Jacket Required",
+   "venueId": "brook",
+   "venueName": "The Brook",
+   "postcode": "SO17 3QF",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "price": null,
+   "priceMax": null,
+   "priceText": null,
+   "genre": "indie",
+   "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
+   "ticketUrl": "https://www.universe.com/events/no-jacket-required-tickets-57KNF2?ref=ticketmaster",
+   "infoUrl": "https://www.universe.com/events/no-jacket-required-tickets-57KNF2?ref=ticketmaster",
+   "going": null,
+   "minage": null,
+   "desc": null,
+   "status": null,
+   "source": "ticketmaster",
+   "sourceRun": "ticketmaster",
+   "genreGuess": true,
+   "genres": [
+    "indie"
    ]
   },
   {
@@ -7252,7 +7243,8 @@
     "emo-alt",
     "punk",
     "dance"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -7265,8 +7257,8 @@
    "postcode": "SO17 3QF",
    "date": "2027-01-31",
    "time": "19:00",
-   "price": 26.4,
-   "priceMax": 26.4,
+   "price": null,
+   "priceMax": null,
    "priceText": null,
    "genre": "folk-acoustic",
    "img": "https://s1.ticketm.net/dam/a/c96/6fd6aa75-2952-468a-9bce-6cea896fbc96_SOURCE",
@@ -7858,7 +7850,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -7979,7 +7972,8 @@
    "genres": [
     "metal",
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -8122,7 +8116,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -8135,8 +8130,8 @@
    "postcode": "SO17 3QF",
    "date": "2027-02-05",
    "time": "19:00",
-   "price": 22,
-   "priceMax": 22,
+   "price": null,
+   "priceMax": null,
    "priceText": null,
    "genre": "indie",
    "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
@@ -8461,7 +8456,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -8474,8 +8470,8 @@
    "postcode": "SO17 3QF",
    "date": "2027-02-06",
    "time": "19:00",
-   "price": 20.35,
-   "priceMax": 20.35,
+   "price": null,
+   "priceMax": null,
    "priceText": null,
    "genre": "indie",
    "img": "https://images.universe.com/0c0000b9-2cae-43da-a14f-c116b8eb0313/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
@@ -8692,7 +8688,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -8843,7 +8840,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -9128,7 +9126,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -9299,7 +9298,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -9444,7 +9444,8 @@
    "sourceRun": "skiddle:Papillon",
    "genres": [
     "comedy"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -9574,7 +9575,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -9748,7 +9750,8 @@
     "trance",
     "emo-alt",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -10100,7 +10103,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -10157,7 +10161,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -10243,7 +10248,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -10676,7 +10682,8 @@
    "genres": [
     "emo-alt",
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -10814,7 +10821,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -10845,7 +10853,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -11028,7 +11037,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -11087,7 +11097,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -11232,7 +11243,8 @@
    "genres": [
     "rnb",
     "dance"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -11262,7 +11274,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -11807,7 +11820,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -12069,7 +12083,8 @@
     "punk",
     "ska",
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -12629,7 +12644,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -13034,7 +13050,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -13234,7 +13251,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "hip-hop"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -13508,7 +13526,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -13712,7 +13731,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "house"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -13742,7 +13762,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -13858,7 +13879,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -14141,7 +14163,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -14317,7 +14340,8 @@
    "genres": [
     "theatre",
     "disco"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -15284,7 +15308,8 @@
     "metal",
     "emo-alt",
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -15341,7 +15366,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "jungle"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -15697,7 +15723,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -15874,7 +15901,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -16520,7 +16548,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -16720,7 +16749,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -17091,7 +17121,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -18193,7 +18224,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -18592,7 +18624,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -18706,7 +18739,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -18943,7 +18977,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "country"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -19177,7 +19212,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "folk-acoustic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -19604,7 +19640,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -19758,7 +19795,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -19844,7 +19882,8 @@
    "genres": [
     "electronic",
     "dance"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -20390,7 +20429,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -20602,7 +20642,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -21062,7 +21103,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "theatre"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -21329,7 +21371,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -21842,7 +21885,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -22056,7 +22100,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "reggae"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -22575,7 +22620,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "hip-hop"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -23385,7 +23431,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -23584,7 +23631,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "soul"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -24059,7 +24107,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -24477,7 +24526,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "theatre"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "theatre",
@@ -24536,7 +24586,8 @@
    "sourceRun": "skiddle:The-Joiners",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -25554,7 +25605,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -29026,7 +29078,8 @@
    "genres": [
     "indie",
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -29467,8 +29520,8 @@
    "date": "2027-09-02",
    "time": "14:00",
    "price": 45,
-   "priceMax": 89.5,
-   "priceText": "£45–£89.50",
+   "priceMax": 87.5,
+   "priceText": "£45–£87.50",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2026/05/8721_01_JCS_Southampton_960x600px.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/54081/54102",
@@ -29731,8 +29784,8 @@
    "date": "2027-09-04",
    "time": "19:30",
    "price": 45,
-   "priceMax": 110,
-   "priceText": "£45–£110",
+   "priceMax": 95,
+   "priceText": "£45–£95",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2026/05/8721_01_JCS_Southampton_960x600px.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/54081/54108",
@@ -30707,7 +30760,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -30736,7 +30790,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -32877,7 +32932,8 @@
    "sourceRun": "skiddle:The-1865",
    "genres": [
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -33108,7 +33164,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -33420,7 +33477,8 @@
    "genres": [
     "punk",
     "reggae"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -34432,7 +34490,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -36015,7 +36074,8 @@
     "disco",
     "emo-alt",
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",
@@ -36051,7 +36111,8 @@
     "disco",
     "emo-alt",
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "club",
@@ -36201,7 +36262,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-21T05:44:51.124Z"
   },
   {
    "type": "gig",

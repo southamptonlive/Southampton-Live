@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-cf5e5971-f50@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:SOUTHAMPTON: New Years Eve party. HEELS & HENNESEY
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£6.95–£8.95\nListed via Fatsoma\nTickets: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-579cde95-71f@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270108T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -25,7 +25,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0f9e49dc-53f@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270115T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -34,7 +34,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2d42963e-cb8@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270122T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -43,7 +43,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42612504@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270129T180000
 SUMMARY:Michael Mathers - Eminem Tribute
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -52,7 +52,7 @@ DESCRIPTION:Gig\n£10\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b68c6a29-a94@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270129T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -61,7 +61,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-faf97eaf-2c5@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270205T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -70,7 +70,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f6777f80-a18@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270212T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -79,7 +79,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f280c241-848@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270219T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -88,7 +88,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0ce95547-692@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270226T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -97,7 +97,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43125232@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270305T200000
 SUMMARY:On A Mission Rewind - Dillinja\, Hazard\, Hype\, Rap
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -106,7 +106,7 @@ DESCRIPTION:Club night\n£22\nListed via Skiddle\nTickets: https://www.skiddle.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-603829ba-83a@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270305T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -115,7 +115,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a3b75906-fac@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270312T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -124,7 +124,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dcda9156-1ea@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270319T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -133,7 +133,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c78fff2e-622@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270326T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -142,7 +142,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-8463c255-0c4@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270402T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -151,7 +151,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-4e85752f-e69@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270409T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -160,7 +160,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-90ddb4c5-1c7@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270416T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -169,7 +169,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7957561a-d1b@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270423T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -178,7 +178,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-da5dd3dc-90f@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270430T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -187,7 +187,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-70de5781-a0d@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270507T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -196,7 +196,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9f7c1f9e-7db@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270514T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -205,7 +205,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42504843@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270521T190000
 SUMMARY:The Eminem Experience in Southampton
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -214,7 +214,7 @@ DESCRIPTION:Gig\n£18–£21\nListed via Skiddle\nTickets: https://www.skiddle.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-190c2c2d-9f7@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270521T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -223,7 +223,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-76692d16-e1c@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270528T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -232,7 +232,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c9b8a7d7-791@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270604T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -241,7 +241,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-bf550939-a91@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270611T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -250,7 +250,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0c7cbab9-341@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270618T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -259,7 +259,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0223699f-d39@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270625T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -268,7 +268,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d70a8465-ce5@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270702T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -277,7 +277,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a02c72cb-2e8@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270709T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -286,7 +286,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2c5f5dce-09e@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270716T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -295,7 +295,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b1693721-6c3@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270723T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -304,7 +304,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a73261ca-ac1@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270730T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -313,7 +313,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e27a1180-c75@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270806T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -322,7 +322,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b8a30001-857@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270813T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -331,7 +331,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-df43af70-934@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270820T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -340,7 +340,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-25e7f3d7-075@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270827T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -349,7 +349,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0248c570-e7f@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270903T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -358,7 +358,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3a2a72f3-193@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270910T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -367,7 +367,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5bf956ec-2f4@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270917T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -376,7 +376,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-15e9d970-d97@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270924T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -385,7 +385,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-19dd016e-d41@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271001T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -394,7 +394,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-91a5b943-158@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271008T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -403,7 +403,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-1bf92591-382@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271015T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -412,7 +412,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9efcdc18-216@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271022T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -421,7 +421,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ee2d140f-1f9@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271029T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -430,7 +430,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e088f999-8ee@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271105T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -439,7 +439,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e3b76470-c2f@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271112T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -448,7 +448,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-267921a1-ccd@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271119T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -457,7 +457,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-37599dab-a3a@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271126T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -466,7 +466,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-1b90d34b-c22@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271203T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -475,7 +475,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-da65729c-b39@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271210T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -484,7 +484,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-687748f9-f04@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271217T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -493,7 +493,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ed32ebe2-468@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271231T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP

@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-c628b7cb-2ac@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:Apocalypse Southampton - NEW YEARS EVE!
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£6–£11\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43260163@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270204T223000
 SUMMARY:Taking Back Thursdays: COREKID
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -25,16 +25,16 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QOw3pbJD6OvOdigt@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270205T190000
 SUMMARY:Tool Shed – A Tribute to Tool
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+LOCATION:The 1865\, Brunswick Square\, Southampton\, SO14 3AR
 URL:https://southampton.live/e/tool-shed-a-tribute-to-tool-tm-LvZ18QOw3pbJD6OvOdigt.html
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/tool-shed-a-tribute-to-tool-tickets-KLZN9Y?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42400774@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270215T190000
 SUMMARY:Shred Fest
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -43,7 +43,7 @@ DESCRIPTION:Gig\n£33\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42491717@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270216T190000
 SUMMARY:As Everything Unfolds
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -52,7 +52,7 @@ DESCRIPTION:Gig\n£20\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43351713@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270219T180000
 SUMMARY:HammerDown Presents: Exist Immortal
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -61,7 +61,7 @@ DESCRIPTION:Gig\n£12.50\nListed via Skiddle\nTickets: https://www.skiddle.com/w
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G6ukNNgbE@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270225T190000
 SUMMARY:Saxon - Gods Of Thunder
 LOCATION:O2 Guildhall\, West Marlands Road\, Southampton\, SO14 7LP
@@ -70,7 +70,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.ticketmaster.co.u
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43260568@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270304T223000
 SUMMARY:Taking Back Thursdays: Woman in Metal
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -79,7 +79,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnPEw0NmY133QHSw@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270316T190000
 SUMMARY:Alcest
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
@@ -88,7 +88,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43349850@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270318T223000
 SUMMARY:Taking Back Thursdays: Reload
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -97,7 +97,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42666691@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270605T190000
 SUMMARY:Mosh Spice (Spice Girls Metal Tribute)- The Joiners\, Southampton
 LOCATION:The Joiners\, 141 St Mary Street\, Southampton\, SO14 1NS
@@ -106,19 +106,19 @@ DESCRIPTION:Gig\n£20\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QbdQrGMWR8ZwPxvO@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270807T190000
 SUMMARY:Type Of Negative + Pantera A.D.
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+LOCATION:The 1865\, Brunswick Square\, Southampton\, SO14 3AR
 URL:https://southampton.live/e/type-of-negative-pantera-ad-tm-LvZ18QbdQrGMWR8ZwPxvO.html
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/type-of-negative-pantera-a-d-tickets-1JY352?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QtZWhroecMTUqUPi@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271127T190000
 SUMMARY:Ed Force One + Priest Unleashed
-LOCATION:The 1865\, Brunswick Square\, SO14 3AR
+LOCATION:The 1865\, Brunswick Square\, Southampton\, SO14 3AR
 URL:https://southampton.live/e/ed-force-one-priest-unleashed-tm-LvZ18QtZWhroecMTUqUPi.html
 DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/events/ed-force-one-priest-unleashed-tickets-ZC7HX4?ref=ticketmaster\nDetails can change — check with the venue.
 END:VEVENT

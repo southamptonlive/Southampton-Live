@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-61cd8a19-3c4@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270106T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -16,7 +16,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-964f0c05-609@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270113T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -25,7 +25,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6d1594f7-49a@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270120T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -34,7 +34,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3cf10c8c-669@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270127T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -43,7 +43,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-489151bb-704@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270203T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -52,7 +52,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7bc0af66-2c2@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270210T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -61,7 +61,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-777e8095-854@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270217T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -70,7 +70,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-44d16bc9-f11@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270224T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -79,7 +79,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-56630458-63d@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270303T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -88,7 +88,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6739da87-181@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270310T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -97,7 +97,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-09039041-c78@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270317T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -106,7 +106,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a97acd9a-a5d@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270324T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -115,7 +115,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5502fbfa-30a@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270331T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -124,7 +124,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-02068839-443@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270407T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -133,7 +133,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-12ddf400-3c3@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270414T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -142,7 +142,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-38a8c13b-98e@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270421T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -151,7 +151,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-309e2bed-357@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270428T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -160,7 +160,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6252f608-ee1@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270505T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -169,7 +169,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-71a7aa57-7c7@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270512T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -178,7 +178,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9248c221-88e@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270519T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -187,7 +187,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b692c426-585@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270526T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -196,7 +196,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-803ec65b-f21@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270602T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -205,7 +205,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-aaceec1d-783@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270609T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -214,7 +214,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ddf4f794-cbd@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270616T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -223,7 +223,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5386644c-6d9@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270623T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -232,7 +232,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-49f7bbe0-0ce@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270630T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -241,7 +241,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dd2218c2-353@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270707T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -250,7 +250,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-334309b6-c3a@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270714T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -259,7 +259,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5725b3bb-888@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270721T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -268,7 +268,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-84845332-063@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270728T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -277,7 +277,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e4c2e60b-d46@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270804T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -286,7 +286,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-644be633-e92@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270811T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -295,7 +295,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-54988f4a-545@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270818T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -304,7 +304,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-32204520-74a@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270825T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -313,7 +313,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-845f0fc5-8bd@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270901T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -322,7 +322,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-72f4e92b-1d9@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270908T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -331,7 +331,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-4203a1f7-31e@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270915T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -340,7 +340,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-829d7480-bac@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270922T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -349,7 +349,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5deae674-54a@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20270929T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -358,7 +358,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ef635902-633@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271006T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -367,7 +367,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-42502207-48b@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271013T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -376,7 +376,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3ebb8730-ca1@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271020T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -385,7 +385,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-78381a17-08d@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271027T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -394,7 +394,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3d3598a9-570@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271103T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -403,7 +403,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-075b7c7c-317@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271110T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -412,7 +412,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-fa22d3a4-7cc@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271117T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -421,7 +421,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-67c03a65-dd7@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271124T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -430,7 +430,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5e2a4baf-099@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271201T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -439,7 +439,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-29776001-5b9@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271208T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -448,7 +448,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9a15c327-040@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271215T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -457,7 +457,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f3e93a42-987@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271222T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -466,7 +466,7 @@ DESCRIPTION:Event\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0b55820a-d5a@southampton.live
-DTSTAMP:20261221T054451Z
+DTSTAMP:20261221T152532Z
 DTSTART;TZID=Europe/London:20271229T200000
 SUMMARY:Karaoke & DJ from 8pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
