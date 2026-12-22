@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-67693f37-e99@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261226T230000
 SUMMARY:Saturdays: Boxing Day Special
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0043195a-962@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261231T170000
 SUMMARY:NEW YEARS EVE AT THE HOBBIT & THE SHOOTING STAR
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -25,7 +25,7 @@ DESCRIPTION:Club night\n£3–£10\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42081960@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261231T180000
 SUMMARY:ON A MISSION - New Years Eve 2026
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -34,7 +34,7 @@ DESCRIPTION:Club night\n£10–£30.50\nListed via Skiddle\nTickets: https://www
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-563103b4-82d@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261231T190000
 SUMMARY:Tempo & Sobar present: NYE W. WODDA
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -43,7 +43,7 @@ DESCRIPTION:Club night\n£6–£22\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42589316@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:Future Focus NYE 2026-27
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -52,7 +52,7 @@ DESCRIPTION:Club night\n£5–£12.50\nListed via Skiddle\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2611718e-055@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:New Year's Eve Party!
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -61,7 +61,7 @@ DESCRIPTION:Club night\n£6–£66\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a8c19418-8ce@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270102T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -70,7 +70,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43148116@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270102T190000
 SUMMARY:Switch x Minimal
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -79,7 +79,7 @@ DESCRIPTION:Club night\n£11–£20\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dc4fc1f7-df0@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270102T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -88,7 +88,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ae310c2e-94a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270102T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -97,7 +97,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7a04617d-3a4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270108T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -106,7 +106,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-1184aaf3-9b8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270109T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -115,7 +115,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f99e3f08-710@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270109T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -124,7 +124,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-950225c0-9f4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270109T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -133,7 +133,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b78b9df7-984@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270115T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -142,7 +142,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6f614d01-f3f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270116T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -151,7 +151,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-38b96060-9a6@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270116T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -160,7 +160,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43383570@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270116T223000
 SUMMARY:Full Stack DnB FREE RAVE
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -169,7 +169,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7bfde7e4-2d5@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270116T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -178,7 +178,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9d525ac7-825@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270122T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -187,7 +187,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43231447@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270122T223000
 SUMMARY:Codename: Amen
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -196,7 +196,7 @@ DESCRIPTION:Club night\n£4–£6\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-87a6bfbd-564@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270123T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -205,7 +205,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f7d7eb5c-909@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270123T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -214,7 +214,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43383693@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270123T223000
 SUMMARY:E.M.F Trance Rave
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -222,8 +222,17 @@ URL:https://southampton.live/e/emf-trance-rave-sk-43383693.html
 DESCRIPTION:Club night\n£1\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/EMF-Trance-Rave/43383693/\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:fat-c71f0e83-37c@southampton.live
+DTSTAMP:20261222T192335Z
+DTSTART;TZID=Europe/London:20270123T230000
+SUMMARY:Saturdays at Cafe Parfait
+LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
+URL:https://southampton.live/e/saturdays-at-cafe-parfait-fat-c71f0e83-37c.html
+DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jwxm95fm/saturdays-at-cafe-parfait\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:fat-5cb9a10a-92b@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270125T223000
 SUMMARY:F*CK ME It's Refreshers | Southampton Freshers 2027
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -232,7 +241,7 @@ DESCRIPTION:Club night\n£8\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7234e99d-bbf@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270125T223000
 SUMMARY:F*CK ME It's Refreshers | Southampton Freshers 2027 - Second Release Selling Fast ⚠️
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -241,7 +250,7 @@ DESCRIPTION:Club night\n£2–£16.50\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43492543@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270129T193000
 SUMMARY:Garage Flower
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -250,7 +259,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7d947806-66f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270129T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -259,7 +268,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43245004@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270129T230000
 SUMMARY:Propaganda: Indie Club Night
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -268,7 +277,7 @@ DESCRIPTION:Club night\n£3–£6\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a3cfa5a3-097@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270130T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -277,7 +286,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-86cfc705-ec1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270130T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -285,8 +294,17 @@ URL:https://southampton.live/e/destination-medbar-fat-86cfc705-ec1.html
 DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ae2b6ako/destination-medbar\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:fat-40882c3f-24c@southampton.live
+DTSTAMP:20261222T192335Z
+DTSTART;TZID=Europe/London:20270201T220000
+SUMMARY:Southampton ASOC : REFRESHERS RAVE! | 01.02.27 | CIRCUIT SOUTHAMPTON
+LOCATION:Circuit\, Southampton\, SO14 7FN
+URL:https://southampton.live/e/southampton-asoc-refreshers-rave-010227-circuit-southampton-fat-40882c3f-24c.html
+DESCRIPTION:Club night\n£5–£13.20\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/x4xk1shn/southampton-asoc-refreshers-rave-01-02-27-circuit-southampton\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:fat-16f4730b-dfe@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270201T220000
 SUMMARY:Desi Beatz Southampton : REFRESHERS RAVE! | 01.02.27 | CIRCUIT SOUTHAMPTON
 LOCATION:Circuit\, Southampton\, SO14 7FN
@@ -295,7 +313,7 @@ DESCRIPTION:Club night\n£5–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2b56d1f2-50f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270205T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -304,7 +322,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-022f89d0-188@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270206T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -313,7 +331,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c7ff904c-408@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270206T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -322,7 +340,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43191695@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270206T223000
 SUMMARY:IN2IT 001: Harold Heath & Resident DJ's
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -331,7 +349,7 @@ DESCRIPTION:Club night\n£10–£20\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-238c01fe-8bc@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270206T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -340,7 +358,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-00be1c98-721@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270212T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -349,7 +367,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42467362@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270213T150000
 SUMMARY:Trance Day Party Southampton
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -358,7 +376,7 @@ DESCRIPTION:Club night\n£15–£20\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-903c09f8-c28@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270213T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -367,7 +385,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-044d03e0-0e8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270213T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -376,7 +394,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43169483@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270214T110000
 SUMMARY:Roaming Raven Witch Market
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -385,7 +403,7 @@ DESCRIPTION:Gig\nFree\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-093314ee-f54@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270219T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -394,7 +412,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6cec78d1-51b@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270220T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -403,7 +421,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18Qnguzh4YA3kHsbcW@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270220T190000
 SUMMARY:A Night for Jason
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -412,7 +430,7 @@ DESCRIPTION:Gig\n£11\nListed via Ticketmaster\nTickets: https://www.universe.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6650af42-54a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270220T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -421,7 +439,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QR9QaiZSV82S9sIX@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270226T190000
 SUMMARY:The Miami Sunshine Band + DJ Paul Mico
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -430,7 +448,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b6944b15-69a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270226T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -439,7 +457,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7c587f16-450@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270227T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -448,7 +466,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e4905484-885@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270227T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -457,7 +475,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0921d37d-181@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270305T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -466,7 +484,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d516c734-96c@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270306T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -475,7 +493,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-353d087a-cfc@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270306T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -484,7 +502,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dbbb16dd-2fd@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270312T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -493,7 +511,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a7106a16-088@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270313T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -502,7 +520,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-87019a20-400@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270313T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -511,7 +529,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-87dca8b5-b9a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270319T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -520,7 +538,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43581516@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:DJ Yoda
@@ -530,7 +548,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7be053b5-872@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270320T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -539,7 +557,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-af81b29d-3aa@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270320T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -548,7 +566,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-03997774-ccf@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270326T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -557,7 +575,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0a965660-402@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270326T220000
 SUMMARY:AFROFUSION NIGHT SOUTHAMPTON
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -566,7 +584,7 @@ DESCRIPTION:Club night\n£10–£308\nListed via Fatsoma\nTickets: https://www.f
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c3d8085f-557@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270327T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -575,7 +593,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-86c54686-6b3@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270327T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -584,7 +602,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e6c0374a-7a7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270402T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -593,7 +611,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-faf3c616-12d@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270403T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -602,7 +620,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ff6e68b7-827@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270403T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -611,7 +629,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-8d96829b-633@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270409T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -620,7 +638,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a9339edb-61a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270410T150000
 SUMMARY:Sociology 10.04.26
 LOCATION:The Social\, 21 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -629,7 +647,7 @@ DESCRIPTION:Club night\n£11–£18.70\nListed via Fatsoma\nTickets: https://www
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-fde472db-4c9@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270410T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -638,7 +656,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-05ea2541-2bb@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270410T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -647,7 +665,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-8e9b460e-2b4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270416T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -656,7 +674,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0cd793ae-465@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270417T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -665,7 +683,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b08e67bd-973@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270417T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -674,7 +692,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c39cbec4-440@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270423T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -683,7 +701,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43126199@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270423T230000
 SUMMARY:Swiftogeddon - the REPUTATION special
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -692,7 +710,7 @@ DESCRIPTION:Club night\n£10–£12\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43019216@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270424T150000
 SUMMARY:Old Skool Day Rave: Southampton
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -701,7 +719,7 @@ DESCRIPTION:Club night\n£15–£20\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c62294cd-4cb@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270424T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -710,7 +728,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b1e2843f-599@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270424T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -719,7 +737,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6aa311ba-b42@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270430T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -728,7 +746,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-31606e2d-798@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270501T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -737,7 +755,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f38563e0-373@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270501T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -746,7 +764,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-1d60d3cd-3a1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270507T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -755,7 +773,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0dd5cdb7-4f6@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270508T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -764,7 +782,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c8854ac2-b9d@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270508T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -773,7 +791,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-23425567-53f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270514T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -782,7 +800,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-90c185b0-31a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270515T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -791,7 +809,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a948104d-065@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270515T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -800,7 +818,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43518542@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270521T190000
 SUMMARY:Soul 45 djs
 LOCATION:The Brook\, 466 Portswood Road\, Southampton\, SO17 3QF
@@ -809,7 +827,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7dfef2df-706@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270521T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -818,7 +836,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5f54139e-a8e@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270522T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -827,7 +845,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e7d03adc-b77@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270522T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -836,7 +854,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-aad083a8-a22@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270528T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -845,7 +863,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0aabecc1-716@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270529T160000
 SUMMARY:UK Garage Classics Day Party: Southampton
 LOCATION:Popworld\, 17 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -854,7 +872,7 @@ DESCRIPTION:Club night\n£12–£22\nListed via Fatsoma\nTickets: https://www.fa
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-777726d2-293@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270529T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -863,7 +881,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-140816e5-0f2@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270529T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -872,7 +890,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f9cce210-d8c@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270604T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -881,7 +899,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9eac5825-453@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270605T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -890,7 +908,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-14e53183-2df@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270605T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -899,7 +917,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-14106cbc-286@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270611T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -908,7 +926,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-561fe087-d92@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270612T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -917,7 +935,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-bc60285d-7f9@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270612T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -926,7 +944,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6445b4cc-2d0@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270618T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -935,7 +953,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-8eee72fd-05e@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270619T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -944,7 +962,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0e5a8845-a8d@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270619T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -953,7 +971,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2cba50d8-693@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270625T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -962,7 +980,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-615fd745-b81@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270626T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -971,7 +989,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9cba7c33-480@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270626T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -980,7 +998,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6547e207-53b@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270702T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -989,7 +1007,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b2b740d4-cfb@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270703T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -998,7 +1016,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f256849e-ce5@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270703T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1007,7 +1025,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c5a16227-997@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270709T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1016,7 +1034,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-65fc8d3d-fbe@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270710T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1025,7 +1043,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-22054b56-dd3@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270710T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1034,7 +1052,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5d0794e7-a49@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270716T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1043,7 +1061,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-1987374b-309@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270717T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1052,7 +1070,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d1c55521-fa7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270717T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1061,7 +1079,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b4876dc2-b27@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270723T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1070,7 +1088,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dfb98a6e-225@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270724T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1079,7 +1097,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-03537e87-bf5@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270724T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1088,7 +1106,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-54728c65-20e@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270730T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1097,7 +1115,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-4f3e9406-a3f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270731T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1106,7 +1124,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9170e361-ce5@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270731T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1115,7 +1133,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-cb023a84-6f7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270806T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1124,7 +1142,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2b11d8dd-9db@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270807T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1133,7 +1151,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ed81a171-b68@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270807T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1142,7 +1160,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-456b4022-f4f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270813T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1151,7 +1169,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d7efd599-22e@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270814T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1160,7 +1178,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-57aa33f8-457@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270814T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1169,7 +1187,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-371bdd8f-ecf@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270820T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1178,7 +1196,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c249434c-a30@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270821T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1187,7 +1205,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2ff92c78-f67@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270821T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1196,7 +1214,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-032baeb9-fb4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270827T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1205,7 +1223,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-61efd436-784@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270828T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1214,7 +1232,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b9c1d368-3d1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270828T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1223,7 +1241,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-affb51d1-4d3@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270903T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1232,7 +1250,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-061ec12d-1cd@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270904T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1241,7 +1259,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c3b249c2-444@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270904T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1250,7 +1268,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9fae937d-b19@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270910T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1259,7 +1277,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-56129f57-6c4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270911T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1268,7 +1286,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-63d56b7a-64c@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270911T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1277,7 +1295,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-960aedbe-637@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270917T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1286,7 +1304,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-fc301c10-ea1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270918T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1295,7 +1313,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2cb4bd6f-bd7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270918T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1304,7 +1322,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-75257be5-1b8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270924T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1313,7 +1331,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a789820d-224@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270925T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1322,7 +1340,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5a460d7f-557@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270925T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1331,7 +1349,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3cd95e3d-0eb@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271001T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1340,7 +1358,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ee23d3fb-382@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271002T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1349,7 +1367,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-65288311-faf@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271002T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1358,7 +1376,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-008f1c8c-4f6@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271008T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1367,7 +1385,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-67f7b5f9-dd3@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271009T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1376,7 +1394,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-8487f54a-ab8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271009T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1385,7 +1403,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-45c607bf-d9c@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271015T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1394,7 +1412,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-cf21db63-3df@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271016T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1403,7 +1421,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-248734fb-90b@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271016T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1412,7 +1430,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-277c1043-a38@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271022T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1421,7 +1439,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a49fc72f-0bd@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271023T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1430,7 +1448,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7ffc0960-43c@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271023T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1439,7 +1457,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a5042886-899@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271029T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1448,7 +1466,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-434b4ade-cdb@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271030T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1457,7 +1475,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d146d8e2-5d3@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271030T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1466,7 +1484,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-82d833cf-160@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271105T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1475,7 +1493,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b068f70b-1b4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271106T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1484,7 +1502,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-02b2c51e-28b@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271106T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1493,7 +1511,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0606e829-003@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271112T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1502,7 +1520,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b3dec956-3ea@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271113T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1511,7 +1529,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f52a416f-8cb@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271113T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1520,7 +1538,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3e059338-b29@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271119T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1529,7 +1547,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a98453b6-998@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271120T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1538,7 +1556,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-956e0455-b4f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271120T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1547,7 +1565,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dfbd5b87-cd7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271126T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1556,7 +1574,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b388e406-d89@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271127T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1565,7 +1583,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d8601618-72b@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271127T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1574,7 +1592,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-fb600ddf-5c4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271203T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1583,7 +1601,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d9c69626-ad0@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271204T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1592,7 +1610,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e4a72272-893@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271204T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1601,7 +1619,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-86ee7236-dd1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271210T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1610,7 +1628,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-904a455f-4ad@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271211T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1619,7 +1637,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-1b9e5d00-892@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271211T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1628,7 +1646,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-bcce4566-ac0@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271217T200000
 SUMMARY:Nothing But Hits [Downstairs]
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1637,7 +1655,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-27ae8827-995@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271218T160000
 SUMMARY:Daytime Clubbing | 4pm-10pm
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -1646,7 +1664,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5fb263b8-491@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271218T220000
 SUMMARY:🌴🍹 DESTINATION MEDBAR 🍹🌴
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP

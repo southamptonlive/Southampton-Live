@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sk-42589316@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:Future Focus NYE 2026-27
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£5–£12.50\nListed via Skiddle\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42603940@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:Future Focus New Years Eve
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -25,7 +25,7 @@ DESCRIPTION:Club night\n£7.50–£12.50\nListed via Skiddle\nTickets: https://w
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43367767@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270115T223000
 SUMMARY:Motion RELOADED: BACK2THE2000'S - BADDIES VS BALLERZ
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -34,7 +34,7 @@ DESCRIPTION:Club night\n£3\nListed via Skiddle\nTickets: https://www.skiddle.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43383570@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270116T223000
 SUMMARY:Full Stack DnB FREE RAVE
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -43,7 +43,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43260127@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270121T223000
 SUMMARY:Taking Back Thursdays: Tumblr Trio
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -52,7 +52,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43231447@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270122T223000
 SUMMARY:Codename: Amen
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -61,7 +61,7 @@ DESCRIPTION:Club night\n£4–£6\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43383693@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270123T223000
 SUMMARY:E.M.F Trance Rave
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -70,7 +70,7 @@ DESCRIPTION:Club night\n£1\nListed via Skiddle\nTickets: https://www.skiddle.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42612504@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270129T180000
 SUMMARY:Michael Mathers - Eminem Tribute
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -79,7 +79,7 @@ DESCRIPTION:Gig\n£10\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43127377@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270130T170000
 SUMMARY:Suburbia Presents: Mark Breeze + Support
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -88,7 +88,7 @@ DESCRIPTION:Club night\n£12.50\nListed via Skiddle\nTickets: https://www.skiddl
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43355572@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270131T180000
 SUMMARY:Heavy Jams: Pop Punk Anthems
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -97,7 +97,7 @@ DESCRIPTION:Gig\nFree\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43260163@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270204T223000
 SUMMARY:Taking Back Thursdays: COREKID
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -106,7 +106,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43191695@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270206T223000
 SUMMARY:IN2IT 001: Harold Heath & Resident DJ's
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -115,7 +115,7 @@ DESCRIPTION:Club night\n£10–£20\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43354938@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270212T180000
 SUMMARY:Iwrong Maiden live at Suburbia
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -124,7 +124,7 @@ DESCRIPTION:Gig\n£14\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43260424@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270218T223000
 SUMMARY:Taking Back Thursdays: Emo Prom Valentine Special
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -133,7 +133,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43351713@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270219T180000
 SUMMARY:HammerDown Presents: Exist Immortal
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -142,7 +142,7 @@ DESCRIPTION:Gig\n£12.50\nListed via Skiddle\nTickets: https://www.skiddle.com/w
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43021706@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270225T180000
 SUMMARY:HammerDown Presents: Froglord + Support
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -151,7 +151,7 @@ DESCRIPTION:Gig\n£12\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43260568@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270304T223000
 SUMMARY:Taking Back Thursdays: Woman in Metal
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -160,7 +160,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42793601@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270312T180000
 SUMMARY:The Greatest MUSICALS Disco - Southampton
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -169,7 +169,7 @@ DESCRIPTION:Event\n£10–£17\nListed via Skiddle\nTickets: https://www.skiddle
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43349850@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270318T223000
 SUMMARY:Taking Back Thursdays: Reload
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -178,7 +178,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43021714@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270320T180000
 SUMMARY:Hammerdown and Obsidian Gathering presents: Black Altar
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -187,7 +187,7 @@ DESCRIPTION:Gig\n£15\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0a965660-402@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270326T220000
 SUMMARY:AFROFUSION NIGHT SOUTHAMPTON
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -196,7 +196,7 @@ DESCRIPTION:Club night\n£10–£308\nListed via Fatsoma\nTickets: https://www.f
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43126199@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270423T230000
 SUMMARY:Swiftogeddon - the REPUTATION special
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD

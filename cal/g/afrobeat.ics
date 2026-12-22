@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-67693f37-e99@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261226T230000
 SUMMARY:Saturdays: Boxing Day Special
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-cf5e5971-f50@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:SOUTHAMPTON: New Years Eve party. HEELS & HENNESEY
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
@@ -25,7 +25,7 @@ DESCRIPTION:Club night\n£6.95–£8.95\nListed via Fatsoma\nTickets: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-07161848-a55@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270102T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -34,7 +34,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ae310c2e-94a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270102T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -43,7 +43,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-579cde95-71f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270108T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -52,7 +52,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3957e0df-426@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270109T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -61,7 +61,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-950225c0-9f4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270109T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -70,7 +70,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0f9e49dc-53f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270115T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -79,7 +79,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-8fe18c91-af7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270116T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -88,7 +88,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7bfde7e4-2d5@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270116T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -97,7 +97,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2d42963e-cb8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270122T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -106,7 +106,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-37bf7977-5c3@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270123T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -114,8 +114,17 @@ URL:https://southampton.live/e/afro-kulture-urban-room-fat-37bf7977-5c3.html
 DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/u9x63ru7/afro-kulture-urban-room\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:fat-c71f0e83-37c@southampton.live
+DTSTAMP:20261222T192335Z
+DTSTART;TZID=Europe/London:20270123T230000
+SUMMARY:Saturdays at Cafe Parfait
+LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
+URL:https://southampton.live/e/saturdays-at-cafe-parfait-fat-c71f0e83-37c.html
+DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/jwxm95fm/saturdays-at-cafe-parfait\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:fat-8cd3545e-c97@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270129T210000
 SUMMARY:CLUB KOKO: DENIM PARTY x TAIFUNDS PERFORMING LIVE
 LOCATION:CRIB\, 3-4 Vernon Walk\, Southampton SO15 2EJ\, SO15 2EJ
@@ -124,7 +133,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b68c6a29-a94@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270129T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -133,7 +142,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-da50337f-530@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270130T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -142,7 +151,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-faf97eaf-2c5@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270205T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -151,7 +160,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a21b634a-9bb@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270206T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -160,7 +169,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-238c01fe-8bc@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270206T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -169,7 +178,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f6777f80-a18@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270212T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -178,7 +187,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-678a6ba7-fc1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270213T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -187,7 +196,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f280c241-848@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270219T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -196,7 +205,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-534a4a22-b3f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270220T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -205,7 +214,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0ce95547-692@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270226T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -214,7 +223,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-89aaee44-793@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270227T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -223,7 +232,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-603829ba-83a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270305T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -232,7 +241,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d5bf481a-f3c@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270306T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -241,7 +250,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a3b75906-fac@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270312T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -250,7 +259,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e144edbb-699@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270313T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -259,7 +268,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dcda9156-1ea@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270319T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -268,7 +277,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-89027d7b-3b5@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270320T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -277,7 +286,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c78fff2e-622@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270326T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -286,7 +295,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a2e0bfc5-ff4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270327T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -295,7 +304,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-8463c255-0c4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270402T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -304,7 +313,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-8dd75fb1-cc1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270403T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -313,7 +322,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-4e85752f-e69@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270409T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -322,7 +331,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b819dd18-e76@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270410T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -331,7 +340,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-90ddb4c5-1c7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270416T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -340,7 +349,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b4f880d4-1f9@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270417T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -349,7 +358,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7957561a-d1b@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270423T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -358,7 +367,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b040b375-8e1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270424T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -367,7 +376,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-da5dd3dc-90f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270430T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -376,7 +385,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-33d62069-23d@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270501T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -385,7 +394,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-70de5781-a0d@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270507T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -394,7 +403,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-87708045-d61@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270508T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -403,7 +412,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9f7c1f9e-7db@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270514T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -412,7 +421,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5f763b92-155@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270515T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -421,7 +430,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-190c2c2d-9f7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270521T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -430,7 +439,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ce9cb833-fe7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270522T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -439,7 +448,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-76692d16-e1c@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270528T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -448,7 +457,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-bcac399d-d74@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270529T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -457,7 +466,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c9b8a7d7-791@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270604T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -466,7 +475,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b610e1ea-0f1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270605T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -475,7 +484,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-bf550939-a91@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270611T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -484,7 +493,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6ad39afe-4e8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270612T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -493,7 +502,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0c7cbab9-341@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270618T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -502,7 +511,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f135049d-d50@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270619T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -511,7 +520,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0223699f-d39@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270625T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -520,7 +529,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-4dda5638-877@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270626T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -529,7 +538,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d70a8465-ce5@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270702T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -538,7 +547,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9d234f14-3d8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270703T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -547,7 +556,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a02c72cb-2e8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270709T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -556,7 +565,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-19d49e6d-6d3@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270710T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -565,7 +574,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2c5f5dce-09e@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270716T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -574,7 +583,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b1049da5-959@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270717T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -583,7 +592,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b1693721-6c3@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270723T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -592,7 +601,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9754b332-5fe@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270724T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -601,7 +610,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a73261ca-ac1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270730T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -610,7 +619,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-008d1c8b-a71@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270731T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -619,7 +628,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e27a1180-c75@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270806T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -628,7 +637,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-833231cb-6ff@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270807T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -637,7 +646,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b8a30001-857@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270813T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -646,7 +655,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ef3f63c7-6c1@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270814T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -655,7 +664,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-df43af70-934@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270820T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -664,7 +673,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dc55105c-920@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270821T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -673,7 +682,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-25e7f3d7-075@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270827T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -682,7 +691,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7a9fc600-4d7@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270828T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -691,7 +700,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0248c570-e7f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270903T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -700,7 +709,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-cfcdda43-674@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270904T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -709,7 +718,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3a2a72f3-193@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270910T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -718,7 +727,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f557503d-191@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270911T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -727,7 +736,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-5bf956ec-2f4@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270917T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -736,7 +745,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-75358b4e-ca0@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270918T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -745,7 +754,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-15e9d970-d97@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270924T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -754,7 +763,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6ebb57b5-853@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20270925T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -763,7 +772,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-19dd016e-d41@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271001T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -772,7 +781,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-db78ffd3-5aa@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271002T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -781,7 +790,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-91a5b943-158@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271008T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -790,7 +799,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-823a7c92-cfd@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271009T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -799,7 +808,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-1bf92591-382@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271015T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -808,7 +817,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0e516bd4-ffa@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271016T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -817,7 +826,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-9efcdc18-216@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271022T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -826,7 +835,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d179f323-6c6@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271023T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -835,7 +844,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ee2d140f-1f9@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271029T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -844,7 +853,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-05b8bc16-199@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271030T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -853,7 +862,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e088f999-8ee@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271105T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -862,7 +871,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-a015d545-38f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271106T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -871,7 +880,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e3b76470-c2f@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271112T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -880,7 +889,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2d49de1a-4e8@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271113T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -889,7 +898,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-267921a1-ccd@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271119T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -898,7 +907,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-242f8d10-1ab@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271120T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -907,7 +916,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-37599dab-a3a@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271126T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -916,7 +925,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ef2c3ce6-754@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271127T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -925,7 +934,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-1b90d34b-c22@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271203T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -934,7 +943,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-caa280b2-813@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271204T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -943,7 +952,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-da65729c-b39@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271210T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -952,7 +961,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-b2055f7c-994@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271211T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -961,7 +970,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-687748f9-f04@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271217T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -970,7 +979,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-e1c40f48-de9@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271218T220000
 SUMMARY:Afro Kulture | Urban Room
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -979,7 +988,7 @@ DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ed32ebe2-468@southampton.live
-DTSTAMP:20261222T101732Z
+DTSTAMP:20261222T192335Z
 DTSTART;TZID=Europe/London:20271231T220000
 SUMMARY:Urban Room Fridays | Upstairs
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
