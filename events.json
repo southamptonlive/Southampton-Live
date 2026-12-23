@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-22T19:23:35.211Z",
+ "generated": "2026-12-23T01:28:36.903Z",
  "region": "Greater Southampton",
  "note": "Listings aggregated from public venue pages and ticket outlets. Always confirm with the venue.",
  "sources": [
@@ -361,38 +361,6 @@
   }
  ],
  "events": [
-  {
-   "type": "club",
-   "tags": [
-    "house",
-    "xmas"
-   ],
-   "hot": false,
-   "id": "fat-cc896a2c-83e",
-   "artist": "🍫Xmas Pounded Tuesdays - £1 Drinks 🍫",
-   "venueId": "the-edge",
-   "venueName": "The Edge",
-   "postcode": "SO14 0BH",
-   "date": "2026-12-22",
-   "time": "22:00",
-   "price": 1.5,
-   "priceMax": 3.5,
-   "priceText": "£1.50–£3.50",
-   "genre": "house",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/nw8icums/xmas-pounded-tuesdays-1-drinks",
-   "infoUrl": "https://www.fatsoma.com/e/nw8icums/xmas-pounded-tuesdays-1-drinks",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genres": [
-    "house"
-   ]
-  },
   {
    "type": "gig",
    "tags": [],
@@ -1797,7 +1765,7 @@
     "drum & bass",
     "xmas"
    ],
-   "hot": false,
+   "hot": true,
    "id": "sk-42081960",
    "artist": "ON A MISSION - New Years Eve 2026",
    "venueId": "engine",
@@ -3601,9 +3569,9 @@
    "postcode": "SO15 1GE",
    "date": "2027-01-11",
    "time": "19:30",
-   "price": 29.5,
+   "price": 37.5,
    "priceMax": 44.5,
-   "priceText": "£29.50–£44.50",
+   "priceText": "£37.50–£44.50",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2025/07/MG-2026-09-Tour-Web-Banners-62551SGA-Southampton-Event-Card-960x600px.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/52243/52245",
@@ -4484,38 +4452,6 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
-    "free entry"
-   ],
-   "hot": false,
-   "id": "fat-9df90db0-e08",
-   "artist": "Sunday Funday! Half price drinks with a Sunday Funday Card!",
-   "venueId": "cafe-parfait",
-   "venueName": "Café Parfait",
-   "postcode": "SO14 7DW",
-   "date": "2027-01-17",
-   "time": "23:00",
-   "price": 0,
-   "priceMax": 5,
-   "priceText": "£0–£5",
-   "genre": "electronic",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/2dp4czz3/sunday-funday-half-price-drinks-with-a-sunday-funday-card",
-   "infoUrl": "https://www.fatsoma.com/e/2dp4czz3/sunday-funday-half-price-drinks-with-a-sunday-funday-card",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genreGuess": true,
-   "genres": [
-    "electronic"
    ]
   },
   {
@@ -9436,7 +9372,7 @@
    "img": "https://d31fr2pwly4c4s.cloudfront.net/4/3/d/2477437_0b496c26_beave-invested-tour-2027-southampton_1024.jpg",
    "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Beave-Invest-Tour-2027--Southampton/43221798/",
    "infoUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Beave-Invest-Tour-2027--Southampton/43221798/",
-   "going": 0,
+   "going": 96,
    "minage": "18",
    "desc": "Beave brings his new tour Invested across the UK in 2027! Invest now, thank us later.",
    "source": "skiddle",
@@ -17156,8 +17092,8 @@
    "date": "2027-04-03",
    "time": "14:00",
    "price": 25,
-   "priceMax": 77,
-   "priceText": "£25–£77",
+   "priceMax": 76,
+   "priceText": "£25–£76",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2026/01/8500_73_CATS_MOON_Southampton_600x375px.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/53500/53507",
