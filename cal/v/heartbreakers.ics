@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sg-43433994@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Big Red
@@ -17,7 +17,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43442751@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270110T190000
 SUMMARY:Tramhaus
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -26,7 +26,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43543377@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270122T193000
 SUMMARY:CLUB BRAT
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -35,7 +35,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c8b24c71-708@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270123T210000
 SUMMARY:Strays
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -44,7 +44,7 @@ DESCRIPTION:Club night\n£4–£5\nListed via Fatsoma\nTickets: https://www.fats
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43516256@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270125T193000
 SUMMARY:Marla Kether
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -53,7 +53,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43512141@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270128T193000
 SUMMARY:Sandhouse
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -62,7 +62,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43492543@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270129T193000
 SUMMARY:Garage Flower
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -71,7 +71,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43539690@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270131T193000
 SUMMARY:Fletchr Fletchr
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -80,7 +80,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43406146@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270202T193000
 SUMMARY:Modern Woman
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -89,7 +89,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43521660@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270206T213000
 SUMMARY:Fat Dog
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -98,7 +98,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43501045@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Sunday\, June
@@ -108,7 +108,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43513598@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Afflecks Palace
@@ -118,7 +118,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnVOXs6Oj-ZS5TMk@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270213T190000
 SUMMARY:Catlea @ Heartbreakers
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -127,7 +127,7 @@ DESCRIPTION:Gig\nListed via Ticketmaster\nTickets: https://www.universe.com/even
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43480825@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270215T193000
 SUMMARY:Holy Motors
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -136,7 +136,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43574636@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270216T193000
 SUMMARY:NCY Milky Band
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -145,7 +145,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43531712@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270218T193000
 SUMMARY:Ear Candy
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -154,7 +154,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43554250@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270219T183000
 SUMMARY:Lazy Ghost
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -163,7 +163,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43568725@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270225T193000
 SUMMARY:Inversion
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -172,7 +172,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43480595@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270305T193000
 SUMMARY:Family Stereo
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -181,7 +181,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43485942@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:happydaze
@@ -191,7 +191,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43553397@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270314T190000
 SUMMARY:cases
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -200,7 +200,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43468522@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Chaosbay
@@ -210,7 +210,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43553511@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270323T193000
 SUMMARY:Burglar
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -219,7 +219,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43551365@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Take Breath
@@ -229,7 +229,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43519491@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270326T190000
 SUMMARY:The Wran
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -238,7 +238,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43502987@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Surge
@@ -248,7 +248,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43471456@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270408T193000
 SUMMARY:Vic Allen
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -257,7 +257,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43464387@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Lachlan Horne
@@ -267,7 +267,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43559135@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270411T190000
 SUMMARY:The Wild Things
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -276,7 +276,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43554320@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270414T193000
 SUMMARY:Preen
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -285,7 +285,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43543556@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270426T193000
 SUMMARY:ARXX
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -294,7 +294,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43429990@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270501T110000
 SUMMARY:Billy Nomates
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -303,7 +303,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43362597@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270521T193000
 SUMMARY:Sound of the Sirens
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -312,7 +312,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43509425@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270523T190000
 SUMMARY:Dutch Mustard
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -321,7 +321,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43547007@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270528T193000
 SUMMARY:Joyeria
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
@@ -330,7 +330,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43354565@southampton.live
-DTSTAMP:20261223T100332Z
+DTSTAMP:20261223T190338Z
 DTSTART;TZID=Europe/London:20270611T193000
 SUMMARY:Dakka Skanks
 LOCATION:Heartbreakers\, 20 Hanover Buildings\, Southampton\, SO14 1JX
