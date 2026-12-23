@@ -6,17 +6,8 @@ X-WR-CALNAME:The Hobbit — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-0043195a-962@southampton.live
-DTSTAMP:20261223T012836Z
-DTSTART;TZID=Europe/London:20261231T170000
-SUMMARY:NEW YEARS EVE AT THE HOBBIT & THE SHOOTING STAR
-LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
-URL:https://southampton.live/e/new-years-eve-at-the-hobbit-the-shooting-star-fat-0043195a-962.html
-DESCRIPTION:Club night\n£3–£10\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/7t5c5s7b/new-years-eve-at-the-hobbit-the-shooting-star\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:sg-43387186@southampton.live
-DTSTAMP:20261223T012836Z
+DTSTAMP:20261223T100332Z
 DTSTART;TZID=Europe/London:20270108T190000
 SUMMARY:Parasitic Encephalitis
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -25,7 +16,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43185698@southampton.live
-DTSTAMP:20261223T012836Z
+DTSTAMP:20261223T100332Z
 DTSTART;TZID=Europe/London:20270220T190000
 SUMMARY:Asleep At The Helm
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -34,7 +25,7 @@ DESCRIPTION:Gig\n£12\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43568893@southampton.live
-DTSTAMP:20261223T012836Z
+DTSTAMP:20261223T100332Z
 DTSTART;TZID=Europe/London:20270221T190000
 SUMMARY:Ferb
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -43,7 +34,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43355791@southampton.live
-DTSTAMP:20261223T012836Z
+DTSTAMP:20261223T100332Z
 DTSTART;TZID=Europe/London:20270501T140000
 SUMMARY:On A Mission Garden Party 2027
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
