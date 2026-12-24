@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-0043195a-962@southampton.live
-DTSTAMP:20261224T102725Z
+DTSTAMP:20261224T184835Z
 DTSTART;TZID=Europe/London:20261231T170000
 SUMMARY:NEW YEARS EVE AT THE HOBBIT & THE SHOOTING STAR
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£3–£10\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43387186@southampton.live
-DTSTAMP:20261224T102725Z
+DTSTAMP:20261224T184835Z
 DTSTART;TZID=Europe/London:20270108T190000
 SUMMARY:Parasitic Encephalitis
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -25,7 +25,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-28db9094-9f9@southampton.live
-DTSTAMP:20261224T102725Z
+DTSTAMP:20261224T184835Z
 DTSTART;TZID=Europe/London:20270215T190000
 SUMMARY:TUESDAY FALL + ONE MAN BOYCOTT + WEEK ASLEEP
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -34,7 +34,7 @@ DESCRIPTION:Gig\n£9\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/7g5
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43185698@southampton.live
-DTSTAMP:20261224T102725Z
+DTSTAMP:20261224T184835Z
 DTSTART;TZID=Europe/London:20270220T190000
 SUMMARY:Asleep At The Helm
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -43,7 +43,7 @@ DESCRIPTION:Gig\n£12\nListed via Skiddle\nTickets: https://www.skiddle.com/what
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43568893@southampton.live
-DTSTAMP:20261224T102725Z
+DTSTAMP:20261224T184835Z
 DTSTART;TZID=Europe/London:20270221T190000
 SUMMARY:Ferb
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
@@ -52,7 +52,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43355791@southampton.live
-DTSTAMP:20261224T102725Z
+DTSTAMP:20261224T184835Z
 DTSTART;TZID=Europe/London:20270501T140000
 SUMMARY:On A Mission Garden Party 2027
 LOCATION:The Hobbit\, 134 Bevois Valley Road\, Southampton\, SO14 0JZ
