@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sk-43260127@southampton.live
-DTSTAMP:20261224T013251Z
+DTSTAMP:20261224T102725Z
 DTSTART;TZID=Europe/London:20270121T223000
 SUMMARY:Taking Back Thursdays: Tumblr Trio
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£0–£3\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43245004@southampton.live
-DTSTAMP:20261224T013251Z
+DTSTAMP:20261224T102725Z
 DTSTART;TZID=Europe/London:20270129T230000
 SUMMARY:Propaganda: Indie Club Night
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -25,7 +25,7 @@ DESCRIPTION:Club night\n£3–£6\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-42793601@southampton.live
-DTSTAMP:20261224T013251Z
+DTSTAMP:20261224T102725Z
 DTSTART;TZID=Europe/London:20270312T180000
 SUMMARY:The Greatest MUSICALS Disco - Southampton
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -34,7 +34,7 @@ DESCRIPTION:Event\n£10–£17\nListed via Skiddle\nTickets: https://www.skiddle
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f158dc83-269@southampton.live
-DTSTAMP:20261224T013251Z
+DTSTAMP:20261224T102725Z
 DTSTART;TZID=Europe/London:20270320T150000
 SUMMARY:Dolly's Disco: Southampton 💋👢
 LOCATION:Trilogy\, Waterloo Buildings\, 55 London Rd\, Southampton SO15 2AD\, SO15 2AD
@@ -43,7 +43,7 @@ DESCRIPTION:Club night\n£12.50–£22.50\nListed via Fatsoma\nTickets: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-cce85e1d-fd2@southampton.live
-DTSTAMP:20261224T013251Z
+DTSTAMP:20261224T102725Z
 DTSTART;TZID=Europe/London:20270626T150000
 SUMMARY:80s Day Disco: Southampton 🪩
 LOCATION:Trilogy\, Waterloo Buildings\, 55 London Rd\, Southampton SO15 2AD\, SO15 2AD
@@ -52,7 +52,7 @@ DESCRIPTION:Club night\n£12.50–£22.50\nListed via Fatsoma\nTickets: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43221037@southampton.live
-DTSTAMP:20261224T013251Z
+DTSTAMP:20261224T102725Z
 DTSTART;TZID=Europe/London:20271204T184500
 SUMMARY:The 1865 - ROCK & EMO Foo Fighters GB - Pan UK - Unreal Blood
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
@@ -61,7 +61,7 @@ DESCRIPTION:Gig\n£10–£28\nListed via Skiddle\nTickets: https://www.skiddle.c
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43221495@southampton.live
-DTSTAMP:20261224T013251Z
+DTSTAMP:20261224T102725Z
 DTSTART;TZID=Europe/London:20271204T184500
 SUMMARY:The 1865 - ROCK & EMO Pan UK At The Disco - FFGB - Unreal Blood
 LOCATION:The 1865\, Brunswick Square\, SO14 3AR
