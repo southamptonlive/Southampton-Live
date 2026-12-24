@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sk-43231447@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20270122T223000
 SUMMARY:Codename: Amen
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£4–£6\nListed via Skiddle\nTickets: https://www.skid
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43046634@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20270319T180000
 SUMMARY:SJM Concerts & Wild Combination Present: 4am Kru + Support
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ

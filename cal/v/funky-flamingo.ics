@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-e9a7c6a4-140@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20261226T210000
 SUMMARY:BOXING DAY | SATURDAY 26TH DECEMBER 2026
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-eeee582e-cae@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20261226T220000
 SUMMARY:Desi December
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
@@ -25,7 +25,7 @@ DESCRIPTION:Club night\n£4–£11\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-73103b51-280@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20261227T203000
 SUMMARY:THE HOLIDAY HANGOVER | BANK HOLIDAY SUNDAY 27TH DECEMBER 2026
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
@@ -34,7 +34,7 @@ DESCRIPTION:Club night\nFree\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6343f8d5-68a@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:2026 NYE MULTI-VENUE - FUNKY FLAMINGO X TOKYO X CRIB
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
@@ -43,7 +43,7 @@ DESCRIPTION:Club night\n£11\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ff5cf467-47b@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20261231T210000
 SUMMARY:NEW YEARS EVE 2026
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
@@ -52,7 +52,7 @@ DESCRIPTION:Club night\n£6–£55\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-cf5e5971-f50@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:SOUTHAMPTON: New Years Eve party. HEELS & HENNESEY
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
@@ -61,7 +61,7 @@ DESCRIPTION:Club night\n£6.95–£8.95\nListed via Fatsoma\nTickets: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-45f71b5b-b66@southampton.live
-DTSTAMP:20261223T190338Z
+DTSTAMP:20261224T013251Z
 DTSTART;TZID=Europe/London:20270201T223000
 SUMMARY:$OME $EXY $ONGS 4 $OUTHAMPTON
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
