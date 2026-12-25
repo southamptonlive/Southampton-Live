@@ -1,43 +1,43 @@
 {
  "version": 1,
- "generated": "2026-12-25T10:36:54.558Z",
+ "generated": "2026-12-25T18:46:53.343Z",
  "region": "Greater Southampton",
  "note": "Listings aggregated from public venue pages and ticket outlets. Always confirm with the venue.",
  "sources": [
   {
    "id": "skiddle:The-Hobbit",
    "label": "Skiddle · The Hobbit",
-   "url": "https://www.skiddle.com/whats-on/Southampton/The-Hobbit/",
-   "ok": true,
-   "events": 2
+   "ok": false,
+   "carried": 2,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:EngineRooms",
    "label": "Skiddle · EngineRooms",
-   "url": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/",
-   "ok": true,
-   "events": 55
+   "ok": false,
+   "carried": 54,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:Suburbia-Southampton",
    "label": "Skiddle · Suburbia Southampton",
-   "url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/",
-   "ok": true,
-   "events": 23
+   "ok": false,
+   "carried": 21,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:The-Joiners",
    "label": "Skiddle · The Joiners",
-   "url": "https://www.skiddle.com/whats-on/Southampton/The-Joiners/",
-   "ok": true,
-   "events": 3
+   "ok": false,
+   "carried": 3,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:The-1865",
    "label": "Skiddle · The 1865",
-   "url": "https://www.skiddle.com/whats-on/Southampton/The-1865/",
-   "ok": true,
-   "events": 7
+   "ok": false,
+   "carried": 7,
+   "error": "no SSR eventsData (soft-blocked?)"
   },
   {
    "id": "skiddle:Papillon",
@@ -126,10 +126,10 @@
  ],
  "venues": [
   {
-   "id": "hobbit",
-   "name": "The Hobbit",
-   "postcode": "SO14 0JZ",
-   "address": "134 Bevois Valley Road, Southampton"
+   "id": "brook",
+   "name": "The Brook",
+   "postcode": "SO17 3QF",
+   "address": "466 Portswood Road, Southampton"
   },
   {
    "id": "engine",
@@ -138,34 +138,16 @@
    "address": "West Quay Road, Southampton"
   },
   {
-   "id": "suburbia",
-   "name": "Suburbia",
-   "postcode": "SO14 0JD",
-   "address": "55 London Road, Southampton"
-  },
-  {
-   "id": "joiners",
-   "name": "The Joiners",
-   "postcode": "SO14 1NS",
-   "address": "141 St Mary Street, Southampton"
+   "id": "circuit",
+   "name": "Circuit",
+   "postcode": "SO14 7FN",
+   "address": "Southampton"
   },
   {
    "id": "the-1865",
    "name": "The 1865",
    "postcode": "SO14 3AR",
-   "address": "Brunswick Square"
-  },
-  {
-   "id": "brook",
-   "name": "The Brook",
-   "postcode": "SO17 3QF",
-   "address": "466 Portswood Road, Southampton"
-  },
-  {
-   "id": "circuit",
-   "name": "Circuit",
-   "postcode": "SO14 7FN",
-   "address": "Southampton"
+   "address": "Brunswick Square, Southampton"
   },
   {
    "id": "cafe-parfait",
@@ -180,10 +162,28 @@
    "address": "20 Hanover Buildings, Southampton"
   },
   {
+   "id": "hobbit",
+   "name": "The Hobbit",
+   "postcode": "SO14 0JZ",
+   "address": "134 Bevois Valley Road, Southampton"
+  },
+  {
+   "id": "joiners",
+   "name": "The Joiners",
+   "postcode": "SO14 1NS",
+   "address": "141 St Mary Street, Southampton"
+  },
+  {
    "id": "vinilo",
    "name": "Vinilo",
    "postcode": "SO14 3BL",
    "address": "43 - 47 Queensway"
+  },
+  {
+   "id": "suburbia",
+   "name": "Suburbia",
+   "postcode": "SO14 0JD",
+   "address": "55 London Road, Southampton"
   },
   {
    "id": "papillon",
@@ -444,7 +444,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "trance"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -1485,7 +1486,8 @@
    "genres": [
     "dnb",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -1612,7 +1614,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -1647,7 +1650,8 @@
     "dnb",
     "punk",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -2093,7 +2097,8 @@
    "sourceRun": "skiddle:The-1865",
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -3192,7 +3197,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -3783,7 +3789,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -4115,7 +4122,8 @@
    "genres": [
     "dnb",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -4586,7 +4594,8 @@
     "disco",
     "emo-alt",
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -4618,7 +4627,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -4865,7 +4875,8 @@
     "dnb",
     "jungle",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -5280,7 +5291,8 @@
     "trance",
     "rock",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -5450,38 +5462,6 @@
    "img": null,
    "ticketUrl": "https://www.fatsoma.com/e/8ygykjjr/f-ck-me-it-s-refreshers-southampton-freshers-2027",
    "infoUrl": "https://www.fatsoma.com/e/8ygykjjr/f-ck-me-it-s-refreshers-southampton-freshers-2027",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genres": [
-    "electronic"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
-    "rave",
-    "freshers"
-   ],
-   "hot": false,
-   "id": "fat-7234e99d-bbf",
-   "artist": "F*CK ME It's Refreshers | Southampton Freshers 2027 - Second Release Selling Fast ⚠️",
-   "venueId": "engine",
-   "venueName": "Engine Rooms",
-   "postcode": "SO15 1GZ",
-   "date": "2027-01-25",
-   "time": "22:30",
-   "price": 2,
-   "priceMax": 16.5,
-   "priceText": "£2–£16.50",
-   "genre": "electronic",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/8uzegwj5/f-ck-me-it-s-refreshers-southampton-freshers-2027-second-release-selling-fast",
-   "infoUrl": "https://www.fatsoma.com/e/8uzegwj5/f-ck-me-it-s-refreshers-southampton-freshers-2027-second-release-selling-fast",
    "going": null,
    "minage": "18+",
    "status": null,
@@ -5777,7 +5757,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -6039,7 +6020,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "hip-hop"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -6340,7 +6322,8 @@
     "indie",
     "electronic",
     "disco"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -6548,7 +6531,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -6579,7 +6563,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rnb"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -6814,7 +6799,8 @@
     "emo-alt",
     "punk",
     "dance"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -7452,7 +7438,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -7573,7 +7560,8 @@
    "genres": [
     "metal",
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -7716,7 +7704,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -8055,7 +8044,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -8286,7 +8276,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -8437,7 +8428,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -8722,7 +8714,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -8893,7 +8886,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -9169,7 +9163,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -9343,7 +9338,8 @@
     "trance",
     "emo-alt",
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -9695,7 +9691,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -9752,7 +9749,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -9872,7 +9870,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -10305,7 +10304,8 @@
    "genres": [
     "emo-alt",
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -10443,7 +10443,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -10474,7 +10475,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -10657,7 +10659,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -10716,7 +10719,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -10861,7 +10865,8 @@
    "genres": [
     "rnb",
     "dance"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -10891,7 +10896,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -11436,7 +11442,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -11698,7 +11705,8 @@
     "punk",
     "ska",
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -12258,7 +12266,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -12663,7 +12672,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -12863,7 +12873,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "hip-hop"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -13137,7 +13148,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -13341,7 +13353,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "house"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -13371,7 +13384,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -13487,7 +13501,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -13770,7 +13785,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -13857,38 +13873,6 @@
    ]
   },
   {
-   "type": "club",
-   "tags": [
-    "tribute"
-   ],
-   "hot": false,
-   "id": "fat-b44b3d1a-6a6",
-   "artist": "Glam Thursdays | 🏎️ F1 PARTY! 🏎️ Southampton's Best Student Night! 😻 99p Shots All Night! 🥃",
-   "venueId": "trilogy",
-   "venueName": "Trilogy",
-   "postcode": "SO15 2AD",
-   "date": "2027-03-11",
-   "time": "22:00",
-   "price": 3.8,
-   "priceMax": 4.8,
-   "priceText": "£3.80–£4.80",
-   "genre": "electronic",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/7mf2fyuy/glam-thursdays-f1-party-southampton-s-best-student-night-99p-shots-all-night",
-   "infoUrl": "https://www.fatsoma.com/e/7mf2fyuy/glam-thursdays-f1-party-southampton-s-best-student-night-99p-shots-all-night",
-   "going": null,
-   "minage": "18+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genreGuess": true,
-   "genres": [
-    "electronic"
-   ]
-  },
-  {
    "type": "gig",
    "tags": [],
    "hot": false,
@@ -13946,7 +13930,8 @@
    "genres": [
     "theatre",
     "disco"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -14912,7 +14897,8 @@
     "metal",
     "emo-alt",
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -14969,7 +14955,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "jungle"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -15354,7 +15341,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -15531,7 +15519,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -16177,7 +16166,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -16377,7 +16367,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -16748,7 +16739,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -17850,7 +17842,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -18249,7 +18242,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -18363,7 +18357,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -18600,7 +18595,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "country"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -18834,7 +18830,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "folk-acoustic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -19261,7 +19258,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -19415,7 +19413,8 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -19501,7 +19500,8 @@
    "genres": [
     "electronic",
     "dance"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -20047,7 +20047,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -20259,7 +20260,8 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -20317,36 +20319,6 @@
    "sourceRun": "fatsoma",
    "genres": [
     "electronic"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "fat-244e3aa4-4f2",
-   "artist": "OVER 30's CLUB - Daytime Open Air Festival - Southampton • Sobar [DISCOUNTED TICKETS ON SALE NOW!]",
-   "venueId": "sobar",
-   "venueName": "The Sobar",
-   "postcode": "SO14 0JZ",
-   "date": "2027-05-01",
-   "time": "17:00",
-   "price": 15.4,
-   "priceMax": 132,
-   "priceText": "£15.40–£132",
-   "genre": "indie",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/3hfkgtsg/over-30-s-club-daytime-open-air-festival-southampton-sobar-discounted-tickets-on-sale-now",
-   "infoUrl": "https://www.fatsoma.com/e/3hfkgtsg/over-30-s-club-daytime-open-air-festival-southampton-sobar-discounted-tickets-on-sale-now",
-   "going": null,
-   "minage": "25+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genreGuess": true,
-   "genres": [
-    "indie"
    ]
   },
   {
@@ -20719,7 +20691,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "theatre"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -21044,7 +21017,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -21557,7 +21531,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -21771,7 +21746,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "reggae"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -22290,7 +22266,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "hip-hop"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -23100,7 +23077,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -23299,7 +23277,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "soul"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -23774,7 +23753,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -24192,7 +24172,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "theatre"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "theatre",
@@ -24251,7 +24232,8 @@
    "sourceRun": "skiddle:The-Joiners",
    "genres": [
     "metal"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -25269,7 +25251,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -28741,7 +28724,8 @@
    "genres": [
     "indie",
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -30422,7 +30406,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -30451,7 +30436,8 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -32592,7 +32578,8 @@
    "sourceRun": "skiddle:The-1865",
    "genres": [
     "punk"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -32823,7 +32810,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -33135,7 +33123,8 @@
    "genres": [
     "punk",
     "reggae"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -34147,7 +34136,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -35730,7 +35720,8 @@
     "disco",
     "emo-alt",
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",
@@ -35766,7 +35757,8 @@
     "disco",
     "emo-alt",
     "rock"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "club",
@@ -35916,7 +35908,8 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ]
+   ],
+   "_carriedSince": "2026-12-25T10:36:54.558Z"
   },
   {
    "type": "gig",

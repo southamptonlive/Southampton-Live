@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-138370ee-2c3@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:NEW YEARS EVE: REVERENCE SOUND meets CGC SOUND SYSTEM
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£5–£8\nListed via Fatsoma\nTickets: https://www.fats
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43123095@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270108T200000
 SUMMARY:Stand Up Comedy with Michael Fabbri\, Jeff Innocent & Paul Sinha
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -25,7 +25,7 @@ DESCRIPTION:Comedy\n£24.50\nListed via Skiddle\nTickets: https://www.skiddle.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43290585@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270123T190000
 SUMMARY:Chuck Ragan
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -34,7 +34,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43521882@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270129T190000
 SUMMARY:Heartworms
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -43,7 +43,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43531628@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270131T193000
 SUMMARY:The Bug Club
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -52,7 +52,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43490433@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ingested
@@ -62,7 +62,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43368803@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270212T200000
 SUMMARY:Stand Up Comedy with Lloyd Griffith\, Finlay Christie & Blank Pen
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -71,7 +71,7 @@ DESCRIPTION:Comedy\n£24.50\nListed via Skiddle\nTickets: https://www.skiddle.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-f41a93cf-c9c@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270212T200000
 SUMMARY:Stand Up Comedy with Lloyd Griffith\, Finlay Christie & Blank Peng
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -80,7 +80,7 @@ DESCRIPTION:Comedy\n£26.95\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43455254@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Beans on Toast
@@ -90,7 +90,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43476998@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270305T200000
 SUMMARY:Black Water County
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -99,7 +99,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43436569@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Anna Erhard
@@ -109,7 +109,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43433023@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Utah Saints
@@ -119,7 +119,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43433278@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Ibibio Sound Machine
@@ -129,7 +129,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43509211@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270416T190000
 SUMMARY:Naima Bock
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -138,7 +138,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43543398@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270417T193000
 SUMMARY:Dan Byrne
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -147,7 +147,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43535714@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270515T193000
 SUMMARY:Martin McAloon
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -156,7 +156,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43537694@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270521T193000
 SUMMARY:Buzzcocks
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -165,7 +165,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43552078@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20270604T193000
 SUMMARY:FEET
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
@@ -174,7 +174,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2a7e1b62-2ae@southampton.live
-DTSTAMP:20261225T103654Z
+DTSTAMP:20261225T184653Z
 DTSTART;TZID=Europe/London:20271016T193000
 SUMMARY:China Crisis | Southampton\, Papillon
 LOCATION:Papillon\, West Quay Road\, Southampton\, SO15 1GG
