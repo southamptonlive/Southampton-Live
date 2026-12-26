@@ -6,17 +6,8 @@ X-WR-CALNAME:The Edge — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-48975f99-865@southampton.live
-DTSTAMP:20261226T011514Z
-DTSTART;TZID=Europe/London:20261227T220000
-SUMMARY:🎤 Karaoke Sundays - Free Entry Before Midnight 🎤
-LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
-URL:https://southampton.live/e/karaoke-sundays-free-entry-before-midnight-fat-48975f99-865.html
-DESCRIPTION:Club night\n£0–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/nqabwqg1/karaoke-sundays-free-entry-before-midnight\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:fat-2f2a30e6-b3b@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20261229T220000
 SUMMARY:💥Pounded Tuesdays - £1 Drinks 💥
 LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
@@ -25,7 +16,7 @@ DESCRIPTION:Club night\n£1.50–£3.50\nListed via Fatsoma\nTickets: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7794d541-0f3@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20261230T210000
 SUMMARY:BAR150 - Win a £100 Bar Tab! Every Wednesday
 LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
@@ -34,7 +25,7 @@ DESCRIPTION:Club night\n£1.50–£6\nListed via Fatsoma\nTickets: https://www.f
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-6493c220-685@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:✨ The 2027 New Years Eve Party - Drag Show ✨
 LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH

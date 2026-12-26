@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-563103b4-82d@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20261231T190000
 SUMMARY:Tempo & Sobar present: NYE W. WODDA
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£6–£22\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c628b7cb-2ac@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:Apocalypse Southampton - NEW YEARS EVE!
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -25,7 +25,7 @@ DESCRIPTION:Club night\n£6–£11\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-244e3aa4-4f2@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20270501T170000
 SUMMARY:OVER 30's CLUB - Daytime Open Air Festival - Southampton • Sobar [DISCOUNTED TICKETS ON SALE NOW!]
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -34,7 +34,7 @@ DESCRIPTION:Gig\n£15.40–£132\nListed via Fatsoma\nTickets: https://www.fatso
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-ec63696c-188@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20270502T030000
 SUMMARY:R.U.M IN THE SUN : 10 YEARS OF R.U.M IN THE SUN
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -43,7 +43,7 @@ DESCRIPTION:Gig\n£6.95–£15.35\nListed via Fatsoma\nTickets: https://www.fats
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-99cf1f7b-150@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20270605T150000
 SUMMARY:R&B Lovers - Saturday 5th June - SOBAR Southampton [DISCOUNTED TICKETS ON SALE NOW!]
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -52,7 +52,7 @@ DESCRIPTION:Gig\n£16.50–£33\nListed via Fatsoma\nTickets: https://www.fatsom
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0badd251-fd4@southampton.live
-DTSTAMP:20261226T011514Z
+DTSTAMP:20261226T100302Z
 DTSTART;TZID=Europe/London:20270930T230000
 SUMMARY:Southampton Freshers 2027 Welcome Party
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
