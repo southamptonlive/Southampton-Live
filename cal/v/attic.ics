@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:sg-43457980@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270219T190000
 SUMMARY:Abi Clarke
 LOCATION:The Attic\, Totton\, Southampton\, SO40 9HQ
@@ -16,7 +16,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43312745@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Patrick Monahan
@@ -26,7 +26,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-7feb0496-28c@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270522T190000
 SUMMARY:The Attic - Southampton
 LOCATION:The Attic\, Totton\, Southampton\, SO40 9HQ
@@ -35,7 +35,7 @@ DESCRIPTION:Gig\n£11–£20\nListed via Fatsoma\nTickets: https://www.fatsoma.c
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43499651@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270917T194500
 SUMMARY:Tom Houghton
 LOCATION:The Attic\, Totton\, Southampton\, SO40 9HQ
@@ -44,7 +44,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43408569@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20271007T190000
 SUMMARY:Micky Overman
 LOCATION:The Attic\, Totton\, Southampton\, SO40 9HQ
@@ -53,7 +53,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43563892@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20271127T194500
 SUMMARY:Emmanuel Sonubi
 LOCATION:The Attic\, Totton\, Southampton\, SO40 9HQ

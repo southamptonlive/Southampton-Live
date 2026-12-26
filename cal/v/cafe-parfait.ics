@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-67693f37-e99@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20261226T230000
 SUMMARY:Saturdays: Boxing Day Special
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0058c7b5-fb7@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20261227T230000
 SUMMARY:Sunday Funday! Half price drinks with a Sunday Funday Card!
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -25,7 +25,7 @@ DESCRIPTION:Club night\n£0–£5\nListed via Fatsoma\nTickets: https://www.fats
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43540819@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:Dale Howard
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -34,7 +34,7 @@ DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-25002c63-bc7@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270108T230000
 SUMMARY:Feel . Good . Friday @ Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -43,7 +43,7 @@ DESCRIPTION:Club night\n£0–£7\nListed via Fatsoma\nTickets: https://www.fats
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-950225c0-9f4@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270109T230000
 SUMMARY:Saturdays at Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -52,7 +52,7 @@ DESCRIPTION:Club night\n£0–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-3ab688a1-d5c@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270115T110000
 SUMMARY:BOLLYWOOD x DESI END OF EXAMS PARTY | Bollywood Night Southampton
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -61,7 +61,7 @@ DESCRIPTION:Club night\n£4.99–£26.40\nListed via Fatsoma\nTickets: https://w
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-730ebc06-885@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270115T230000
 SUMMARY:BOLLYWOOD x DESI END OF EXAMS PARTY | Bollywood Night Southampton
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -69,17 +69,8 @@ URL:https://southampton.live/e/bollywood-x-desi-end-of-exams-party-bollywood-nig
 DESCRIPTION:Club night\n£6.99–£15.39\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sbpn4hho/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-9df90db0-e08@southampton.live
-DTSTAMP:20261226T100302Z
-DTSTART;TZID=Europe/London:20270117T230000
-SUMMARY:Sunday Funday! Half price drinks with a Sunday Funday Card!
-LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
-URL:https://southampton.live/e/sunday-funday-half-price-drinks-with-a-sunday-funday-card-fat-9df90db0-e08.html
-DESCRIPTION:Club night\n£0–£5\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/2dp4czz3/sunday-funday-half-price-drinks-with-a-sunday-funday-card\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:fat-536d490c-8c4@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270131T230000
 SUMMARY:Sunday Funday! Half price drinks with a Sunday Funday Card!
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -88,7 +79,7 @@ DESCRIPTION:Club night\n£0–£5\nListed via Fatsoma\nTickets: https://www.fats
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2869b3f4-3e7@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270206T160000
 SUMMARY:RnB Throwbacks: Over 30's Day Party with 90's & 00's RnB
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -97,7 +88,7 @@ DESCRIPTION:Club night\n£17.60–£82.50\nListed via Fatsoma\nTickets: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-38897091-f30@southampton.live
-DTSTAMP:20261226T100302Z
+DTSTAMP:20261226T174353Z
 DTSTART;TZID=Europe/London:20270212T230000
 SUMMARY:BE MY VALENTINE | SOUTHAMPTON'S BOLLYWOOD VALENTINE PARTY 💘♥️
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
