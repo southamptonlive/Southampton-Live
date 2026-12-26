@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-2611718e-055@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20261231T200000
 SUMMARY:New Year's Eve Party!
 LOCATION:Medbar\, 50 Oxford St\, Southampton SO14 3DP\, SO14 3DP
@@ -16,7 +16,7 @@ DESCRIPTION:Club night\n£6–£66\nListed via Fatsoma\nTickets: https://www.fat
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c628b7cb-2ac@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20261231T220000
 SUMMARY:Apocalypse Southampton - NEW YEARS EVE!
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -24,17 +24,17 @@ URL:https://southampton.live/e/apocalypse-southampton-new-years-eve-fat-c628b7cb
 DESCRIPTION:Club night\n£6–£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tnqx5aou/apocalypse-southampton-new-years-eve\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-25002c63-bc7@southampton.live
-DTSTAMP:20261226T174353Z
-DTSTART;TZID=Europe/London:20270108T230000
+UID:fat-b8895b84-127@southampton.live
+DTSTAMP:20261226T215338Z
+DTSTART;TZID=Europe/London:20270129T230000
 SUMMARY:Feel . Good . Friday @ Cafe Parfait
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
-URL:https://southampton.live/e/feel-good-friday-cafe-parfait-fat-25002c63-bc7.html
-DESCRIPTION:Club night\n£0–£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/qp91x7od/feel-good-friday-cafe-parfait\nDetails can change — check with the venue.
+URL:https://southampton.live/e/feel-good-friday-cafe-parfait-fat-b8895b84-127.html
+DESCRIPTION:Club night\n£0–£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/a98zc8i8/feel-good-friday-cafe-parfait\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0a2f634e-ed7@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270130T150000
 SUMMARY:Northern Soul Day Party: Southampton ✊
 LOCATION:Trilogy\, Waterloo Buildings\, 55 London Rd\, Southampton SO15 2AD\, SO15 2AD
@@ -43,7 +43,7 @@ DESCRIPTION:Club night\n£12.50–£22.50\nListed via Fatsoma\nTickets: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43355572@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270131T180000
 SUMMARY:Heavy Jams: Pop Punk Anthems
 LOCATION:Suburbia\, 55 London Road\, Southampton\, SO14 0JD
@@ -51,17 +51,8 @@ URL:https://southampton.live/e/heavy-jams-pop-punk-anthems-sk-43355572.html
 DESCRIPTION:Gig\nFree\nListed via Skiddle\nTickets: https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Heavy-Jams-Pop-Punk-Anthems/43355572/\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-45f71b5b-b66@southampton.live
-DTSTAMP:20261226T174353Z
-DTSTART;TZID=Europe/London:20270201T223000
-SUMMARY:$OME $EXY $ONGS 4 $OUTHAMPTON
-LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
-URL:https://southampton.live/e/ome-exy-ongs-4-outhampton-fat-45f71b5b-b66.html
-DESCRIPTION:Club night\n£9\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/6dqiisgi/ome-exy-ongs-4-outhampton\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:fat-c460112e-447@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270205T190000
 SUMMARY:The Friday Vinyl Sessions
 LOCATION:The Social\, 21 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -70,7 +61,7 @@ DESCRIPTION:Club night\n£7\nListed via Fatsoma\nTickets: https://www.fatsoma.co
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2869b3f4-3e7@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270206T160000
 SUMMARY:RnB Throwbacks: Over 30's Day Party with 90's & 00's RnB
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
@@ -78,8 +69,17 @@ URL:https://southampton.live/e/rnb-throwbacks-over-30s-day-party-with-90s-00s-rn
 DESCRIPTION:Club night\n£17.60–£82.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/vcrrh15n/rnb-throwbacks-over-30-s-day-party-with-90-s-00-s-rnb\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
+UID:fat-45f71b5b-b66@southampton.live
+DTSTAMP:20261226T215338Z
+DTSTART;TZID=Europe/London:20270208T223000
+SUMMARY:$OME $EXY $ONGS 4 $OUTHAMPTON
+LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
+URL:https://southampton.live/e/ome-exy-ongs-4-outhampton-fat-45f71b5b-b66.html
+DESCRIPTION:Club night\n£9\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/6dqiisgi/ome-exy-ongs-4-outhampton\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:sk-43167845@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270220T183000
 SUMMARY:RNB MANIA | Southampton's Galentines R&B Fest
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -88,7 +88,7 @@ DESCRIPTION:Club night\n£14–£25\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:sg-43513582@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Rhythm Of The 90s
@@ -98,7 +98,7 @@ DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: htt
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-be8b71ee-1b3@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270306T150000
 SUMMARY:90s Day Party: Southampton 💿
 LOCATION:Trilogy\, Waterloo Buildings\, 55 London Rd\, Southampton SO15 2AD\, SO15 2AD
@@ -107,7 +107,7 @@ DESCRIPTION:Club night\n£12.50–£22.50\nListed via Fatsoma\nTickets: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-38ff5599-bbe@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270327T160000
 SUMMARY:90s & 00s Dance Anthems Day Party: Southampton
 LOCATION:Popworld\, 17 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -116,7 +116,7 @@ DESCRIPTION:Club night\n£12–£22\nListed via Fatsoma\nTickets: https://www.fa
 END:VEVENT
 BEGIN:VEVENT
 UID:sk-43019216@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270424T150000
 SUMMARY:Old Skool Day Rave: Southampton
 LOCATION:Engine Rooms\, West Quay Road\, Southampton\, SO15 1GZ
@@ -125,7 +125,7 @@ DESCRIPTION:Club night\n£15–£20\nListed via Skiddle\nTickets: https://www.sk
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-dce5fd66-bdb@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270424T160000
 SUMMARY:80s Funk & Soul Club Classics Over 30s Day Party: Southampton
 LOCATION:Popworld\, 17 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -134,7 +134,7 @@ DESCRIPTION:Club night\n£12–£22\nListed via Fatsoma\nTickets: https://www.fa
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-52111014-d01@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270529T150000
 SUMMARY:Rock Day Party: Southampton 🤘
 LOCATION:Trilogy\, Waterloo Buildings\, 55 London Rd\, Southampton SO15 2AD\, SO15 2AD
@@ -143,7 +143,7 @@ DESCRIPTION:Club night\n£12.50–£22.50\nListed via Fatsoma\nTickets: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-0aabecc1-716@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270529T160000
 SUMMARY:UK Garage Classics Day Party: Southampton
 LOCATION:Popworld\, 17 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -152,7 +152,7 @@ DESCRIPTION:Club night\n£12–£22\nListed via Fatsoma\nTickets: https://www.fa
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-99cf1f7b-150@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270605T150000
 SUMMARY:R&B Lovers - Saturday 5th June - SOBAR Southampton [DISCOUNTED TICKETS ON SALE NOW!]
 LOCATION:The Sobar\, Southampton\, SO14 0JZ
@@ -161,7 +161,7 @@ DESCRIPTION:Gig\n£16.50–£33\nListed via Fatsoma\nTickets: https://www.fatsom
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-cce85e1d-fd2@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270626T150000
 SUMMARY:80s Day Disco: Southampton 🪩
 LOCATION:Trilogy\, Waterloo Buildings\, 55 London Rd\, Southampton SO15 2AD\, SO15 2AD
@@ -170,7 +170,7 @@ DESCRIPTION:Club night\n£12.50–£22.50\nListed via Fatsoma\nTickets: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-fe3f586b-bcd@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270703T160000
 SUMMARY:Back To The 80s Day Party: Southampton
 LOCATION:Popworld\, 17 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -179,7 +179,7 @@ DESCRIPTION:Club night\n£12–£22\nListed via Fatsoma\nTickets: https://www.fa
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-d8b64b1c-8fd@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20270807T160000
 SUMMARY:90s & 00s R&B\, Hip-Hop Classics Day Party: Southampton
 LOCATION:Popworld\, 17 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -188,7 +188,7 @@ DESCRIPTION:Club night\n£12–£22\nListed via Fatsoma\nTickets: https://www.fa
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c8686139-ab4@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20271016T160000
 SUMMARY:Trance Anthems Day Party: Southampton
 LOCATION:Popworld\, 17 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
@@ -197,7 +197,7 @@ DESCRIPTION:Club night\n£12–£22\nListed via Fatsoma\nTickets: https://www.fa
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-c15cacca-897@southampton.live
-DTSTAMP:20261226T174353Z
+DTSTAMP:20261226T215338Z
 DTSTART;TZID=Europe/London:20271218T160000
 SUMMARY:The Ultimate Pre-Christmas Day Party: Southampton
 LOCATION:Popworld\, 17 Lower Banister St\, Southampton SO15 2EH\, SO15 2EH
