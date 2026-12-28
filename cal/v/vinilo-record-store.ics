@@ -6,13 +6,13 @@ X-WR-CALNAME:Vinilo Record Store — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:sg-43513631@southampton.live
-DTSTAMP:20261112T195855Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:Jamie Webster
+UID:sg-43594312@southampton.live
+DTSTAMP:20261228T223204Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Patrick Wolf
 LOCATION:Vinilo Record Store\, 43-47 Queensway\, SO14 3BL
-URL:https://southampton.live/e/jamie-webster-sg-43513631.html
-DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43513631-jamie-webster-at-vinilo-record-store\nDetails can change — check with the venue.
+URL:https://southampton.live/e/patrick-wolf-sg-43594312.html
+DESCRIPTION:Gig\nStart time not yet published\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43594312-patrick-wolf-at-vinilo-record-store\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR

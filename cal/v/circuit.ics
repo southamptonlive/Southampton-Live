@@ -6,8 +6,17 @@ X-WR-CALNAME:Circuit — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
+UID:fat-591dacb5-469@southampton.live
+DTSTAMP:20261228T223204Z
+DTSTART;TZID=Europe/London:20270126T230000
+SUMMARY:DND x OASIS : Pretty Bad Tour ft Ayako
+LOCATION:Circuit\, Southampton\, SO14 7FN
+URL:https://southampton.live/e/dnd-x-oasis-pretty-bad-tour-ft-ayako-fat-591dacb5-469.html
+DESCRIPTION:Club night\n£8.50–£11.55\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/3ktcsd42/dnd-x-oasis-pretty-bad-tour-ft-ayako\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
 UID:fat-40882c3f-24c@southampton.live
-DTSTAMP:20261228T113418Z
+DTSTAMP:20261228T223204Z
 DTSTART;TZID=Europe/London:20270201T220000
 SUMMARY:Southampton ASOC : REFRESHERS RAVE! | 01.02.27 | CIRCUIT SOUTHAMPTON
 LOCATION:Circuit\, Southampton\, SO14 7FN
@@ -16,7 +25,7 @@ DESCRIPTION:Club night\n£5–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-16f4730b-dfe@southampton.live
-DTSTAMP:20261228T113418Z
+DTSTAMP:20261228T223204Z
 DTSTART;TZID=Europe/London:20270201T220000
 SUMMARY:Desi Beatz Southampton : REFRESHERS RAVE! | 01.02.27 | CIRCUIT SOUTHAMPTON
 LOCATION:Circuit\, Southampton\, SO14 7FN
@@ -25,7 +34,7 @@ DESCRIPTION:Club night\n£5–£13.20\nListed via Fatsoma\nTickets: https://www.
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-acf448f5-ceb@southampton.live
-DTSTAMP:20261228T113418Z
+DTSTAMP:20261228T223204Z
 DTSTART;TZID=Europe/London:20270204T223000
 SUMMARY:SOUTHAMPTON THIS IS R.U.M: WINTER FESTIVAL: TION WAYNE / B YOUNG / JAY SILVA / TERMINAL 4 / MIDAS THE JAGABAN
 LOCATION:Circuit\, Southampton\, SO14 7FN
@@ -34,7 +43,7 @@ DESCRIPTION:Club night\n£6.95–£15.35\nListed via Fatsoma\nTickets: https://w
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-2fa26beb-052@southampton.live
-DTSTAMP:20261228T113418Z
+DTSTAMP:20261228T223204Z
 DTSTART;TZID=Europe/London:20270605T140000
 SUMMARY:KEY4050 / Bryan Kearney / JOC / Giuseppe Ottaviani / Factor B / Maria Healy - Southampton
 LOCATION:Circuit\, Southampton\, SO14 7FN
