@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
 UID:fat-2f2a30e6-b3b@southampton.live
-DTSTAMP:20261227T195115Z
+DTSTAMP:20261228T010929Z
 DTSTART;TZID=Europe/London:20261229T220000
 SUMMARY:💥Pounded Tuesdays - £1 Drinks 💥
 LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
@@ -15,21 +15,210 @@ URL:https://southampton.live/e/pounded-tuesdays-1-drinks-fat-2f2a30e6-b3b.html
 DESCRIPTION:Club night\n£1.50–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/muf2hgde/pounded-tuesdays-1-drinks\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-7794d541-0f3@southampton.live
-DTSTAMP:20261227T195115Z
-DTSTART;TZID=Europe/London:20261230T210000
-SUMMARY:BAR150 - Win a £100 Bar Tab! Every Wednesday
+UID:fat-78fa8cb2-49b@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270102T200000
+SUMMARY:🍆 The Big One - Cocktails 2-4-1 🍹
 LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
-URL:https://southampton.live/e/bar150-win-a-100-bar-tab-every-wednesday-fat-7794d541-0f3.html
-DESCRIPTION:Club night\n£1.50–£6\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/27j899ga/bar150-win-a-100-bar-tab-every-wednesday\nDetails can change — check with the venue.
+URL:https://southampton.live/e/the-big-one-cocktails-2-4-1-fat-78fa8cb2-49b.html
+DESCRIPTION:Club night\n£4–£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ilk766pr/the-big-one-cocktails-2-4-1\nDetails can change — check with the venue.
 END:VEVENT
 BEGIN:VEVENT
-UID:fat-6493c220-685@southampton.live
-DTSTAMP:20261227T195115Z
-DTSTART;TZID=Europe/London:20261231T200000
-SUMMARY:✨ The 2027 New Years Eve Party - Drag Show ✨
+UID:fat-a268e978-1ad@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270103T220000
+SUMMARY:🎤 Karaoke Sundays - Free Entry Before Midnight 🎤
 LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
-URL:https://southampton.live/e/the-2027-new-years-eve-party-drag-show-fat-6493c220-685.html
-DESCRIPTION:Club night\n£11\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/dd0rderb/the-2027-new-years-eve-party-drag-show\nDetails can change — check with the venue.
+URL:https://southampton.live/e/karaoke-sundays-free-entry-before-midnight-fat-a268e978-1ad.html
+DESCRIPTION:Club night\n£0–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/kkm2os4b/karaoke-sundays-free-entry-before-midnight\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-cec2685c-2e3@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270105T220000
+SUMMARY:💥Pounded Tuesdays - £1 Drinks 💥
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/pounded-tuesdays-1-drinks-fat-cec2685c-2e3.html
+DESCRIPTION:Club night\n£1.50–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/cvm1jbi6/pounded-tuesdays-1-drinks\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-6e12ccc0-e30@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270106T210000
+SUMMARY:BAR150 - Win a £100 Bar Tab! Every Wednesday
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/bar150-win-a-100-bar-tab-every-wednesday-fat-6e12ccc0-e30.html
+DESCRIPTION:Club night\n£1.50–£6\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wc02r3gi/bar150-win-a-100-bar-tab-every-wednesday\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-5583884f-76f@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270107T220000
+SUMMARY:Pop Off Thursdays - Free Entry & Shot!
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/pop-off-thursdays-free-entry-shot-fat-5583884f-76f.html
+DESCRIPTION:Club night\n£0–£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/338mpdxx/pop-off-thursdays-free-entry-shot\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-af7c03db-e6f@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270108T200000
+SUMMARY:🎤Bingo\, Cabaret & Cocktails - Prizes to be won!🎁
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/bingo-cabaret-cocktails-prizes-to-be-won-fat-af7c03db-e6f.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/a18555ti/bingo-cabaret-cocktails-prizes-to-be-won\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-cabe823c-2ec@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270109T200000
+SUMMARY:🍆 The Big One - Cocktails 2-4-1 🍹
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/the-big-one-cocktails-2-4-1-fat-cabe823c-2ec.html
+DESCRIPTION:Club night\n£4–£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ish3w9jz/the-big-one-cocktails-2-4-1\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-995a4a88-ad8@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270110T220000
+SUMMARY:🎤 Karaoke Sundays - Free Entry Before Midnight 🎤
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/karaoke-sundays-free-entry-before-midnight-fat-995a4a88-ad8.html
+DESCRIPTION:Club night\n£0–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/4h1dubee/karaoke-sundays-free-entry-before-midnight\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-59badcc0-360@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270112T220000
+SUMMARY:💥Pounded Tuesdays - £1 Drinks 💥
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/pounded-tuesdays-1-drinks-fat-59badcc0-360.html
+DESCRIPTION:Club night\n£1.50–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/tdi25o3p/pounded-tuesdays-1-drinks\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-68044de4-ba1@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270115T200000
+SUMMARY:🎤Bingo\, Cabaret & Cocktails - Prizes to be won!🎁
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/bingo-cabaret-cocktails-prizes-to-be-won-fat-68044de4-ba1.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ugj06zuy/bingo-cabaret-cocktails-prizes-to-be-won\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-fa6a24fe-cc1@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270116T200000
+SUMMARY:🍆 The Big One - Cocktails 2-4-1 🍹
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/the-big-one-cocktails-2-4-1-fat-fa6a24fe-cc1.html
+DESCRIPTION:Club night\n£4–£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/n0j2osud/the-big-one-cocktails-2-4-1\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-12725ad7-7bd@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270117T220000
+SUMMARY:🎤 Karaoke Sundays - Free Entry Before Midnight 🎤
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/karaoke-sundays-free-entry-before-midnight-fat-12725ad7-7bd.html
+DESCRIPTION:Club night\n£0–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/qj52p789/karaoke-sundays-free-entry-before-midnight\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-bb556e1c-4c5@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270119T220000
+SUMMARY:💥Pounded Tuesdays - £1 Drinks 💥
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/pounded-tuesdays-1-drinks-fat-bb556e1c-4c5.html
+DESCRIPTION:Club night\n£1.50–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/yb9eigv4/pounded-tuesdays-1-drinks\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-983b4bef-5c1@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270120T210000
+SUMMARY:BAR150 - Win a £100 Bar Tab! Every Wednesday
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/bar150-win-a-100-bar-tab-every-wednesday-fat-983b4bef-5c1.html
+DESCRIPTION:Club night\n£1.50–£6\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/ue59710j/bar150-win-a-100-bar-tab-every-wednesday\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-fb4f7de9-35e@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270122T200000
+SUMMARY:🎤Bingo\, Cabaret & Cocktails - Prizes to be won!🎁
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/bingo-cabaret-cocktails-prizes-to-be-won-fat-fb4f7de9-35e.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/6emfr21s/bingo-cabaret-cocktails-prizes-to-be-won\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-a5b721cc-625@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270123T200000
+SUMMARY:🍆 The Big One - Cocktails 2-4-1 🍹
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/the-big-one-cocktails-2-4-1-fat-a5b721cc-625.html
+DESCRIPTION:Club night\n£4–£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/5z7vtce0/the-big-one-cocktails-2-4-1\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-da10a3c8-e35@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270126T220000
+SUMMARY:💥Pounded Tuesdays - £1 Drinks 💥
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/pounded-tuesdays-1-drinks-fat-da10a3c8-e35.html
+DESCRIPTION:Club night\n£1.50–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/flo0xsil/pounded-tuesdays-1-drinks\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-3e6a7a48-df1@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270128T220000
+SUMMARY:Pop Off Thursdays - Free Entry & Shot!
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/pop-off-thursdays-free-entry-shot-fat-3e6a7a48-df1.html
+DESCRIPTION:Club night\n£0–£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/rs828ano/pop-off-thursdays-free-entry-shot\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-b3bfb305-d2e@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270129T200000
+SUMMARY:🎤Bingo\, Cabaret & Cocktails - Prizes to be won!🎁
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/bingo-cabaret-cocktails-prizes-to-be-won-fat-b3bfb305-d2e.html
+DESCRIPTION:Club night\n£4\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/wyvc2i03/bingo-cabaret-cocktails-prizes-to-be-won\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-7fad3fad-9b1@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270130T200000
+SUMMARY:🍆 The Big One - Cocktails 2-4-1 🍹
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/the-big-one-cocktails-2-4-1-fat-7fad3fad-9b1.html
+DESCRIPTION:Club night\n£4–£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/yumsgx07/the-big-one-cocktails-2-4-1\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-15af2350-c63@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270209T220000
+SUMMARY:🥞 Pounded Free Pancakes - £1 Drinks🥞
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/pounded-free-pancakes-1-drinks-fat-15af2350-c63.html
+DESCRIPTION:Club night\n£1.50–£3.50\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/br4491xo/pounded-free-pancakes-1-drinks\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-204f66da-44c@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270213T200000
+SUMMARY:💚 Valentines Traffic Light Party 🔴
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/valentines-traffic-light-party-fat-204f66da-44c.html
+DESCRIPTION:Club night\n£4–£7\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/fcbuge0w/valentines-traffic-light-party\nDetails can change — check with the venue.
+END:VEVENT
+BEGIN:VEVENT
+UID:fat-68440269-358@southampton.live
+DTSTAMP:20261228T010929Z
+DTSTART;TZID=Europe/London:20270317T210000
+SUMMARY:🍀 BAR150 - Win a £100 Bar Tab! 🍀
+LOCATION:The Edge\, Compton Walk\, Southampton SO14 0BH\, SO14 0BH
+URL:https://southampton.live/e/bar150-win-a-100-bar-tab-fat-68440269-358.html
+DESCRIPTION:Club night\n£1.50–£6\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/c5d2v81i/bar150-win-a-100-bar-tab\nDetails can change — check with the venue.
 END:VEVENT
 END:VCALENDAR
