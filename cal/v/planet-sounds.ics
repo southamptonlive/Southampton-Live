@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Southampton.Live//listings//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Planet Sounds — Southampton.Live
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+BEGIN:VEVENT
+UID:sg-43595339@southampton.live
+DTSTAMP:20261229T234221Z
+DTSTART;TZID=Europe/London:20270213T160000
+SUMMARY:My Black Poison
+LOCATION:Planet Sounds\, 40 Terminus Terrace\, SO14 3FE
+URL:https://southampton.live/e/my-black-poison-sg-43595339.html
+DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43595339-my-black-poison-at-planet-sounds\nDetails can change — check with the venue.
+END:VEVENT
+END:VCALENDAR
