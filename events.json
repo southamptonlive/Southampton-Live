@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-31T17:15:47.657Z",
+ "generated": "2026-12-31T23:41:03.327Z",
  "region": "Greater Southampton",
  "note": "Listings aggregated from public venue pages and ticket outlets. Always confirm with the venue.",
  "sources": [
@@ -86,7 +86,7 @@
    "label": "Songkick · Southampton metro",
    "url": "https://www.songkick.com/metro-areas/24584-uk-southampton",
    "ok": true,
-   "events": 390
+   "events": 389
   },
   {
    "id": "mitc",
@@ -114,7 +114,7 @@
    "label": "Fatsoma (api.fatsoma.com)",
    "url": "https://www.fatsoma.com/search?query=southampton",
    "ok": true,
-   "events": 479
+   "events": 480
   },
   {
    "id": "ticketmaster",
@@ -276,22 +276,16 @@
    "address": "Waterloo Buildings, 55 London Rd, Southampton SO15 2AD"
   },
   {
-   "id": "popworld",
-   "name": "Popworld",
-   "postcode": "SO15 2EH",
-   "address": "17 Lower Banister St, Southampton SO15 2EH"
-  },
-  {
    "id": "sobar",
    "name": "The Sobar",
    "postcode": "SO14 0JZ",
    "address": "Southampton"
   },
   {
-   "id": "funky-flamingo",
-   "name": "Funky Flamingo",
-   "postcode": "SO15 2EL",
-   "address": "3 Winchester St, Bedford Pl, Southampton SO15 2EL"
+   "id": "popworld",
+   "name": "Popworld",
+   "postcode": "SO15 2EH",
+   "address": "17 Lower Banister St, Southampton SO15 2EH"
   },
   {
    "id": "rubys",
@@ -322,6 +316,12 @@
    "name": "Deluxe One",
    "postcode": "SO14 3DJ",
    "address": "1 Oxford St, Southampton SO14 3DJ"
+  },
+  {
+   "id": "funky-flamingo",
+   "name": "Funky Flamingo",
+   "postcode": "SO15 2EL",
+   "address": "3 Winchester St, Bedford Pl, Southampton SO15 2EL"
   },
   {
    "id": "crib",
@@ -382,8 +382,8 @@
    "doors": "18:00",
    "doorsText": "openingtimes.doorsopen (Skiddle)",
    "price": 10,
-   "priceMax": 30.5,
-   "priceText": "£10–£30.50",
+   "priceMax": 34,
+   "priceText": "£10–£34",
    "genre": "dnb",
    "img": "https://d31fr2pwly4c4s.cloudfront.net/4/e/d/2204456_77bb60ec_on-a-mission-new-years-eve-2026_1024.jpg",
    "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/ON-A-MISSION---New-Years-Eve-2026/42081960/",
@@ -496,38 +496,6 @@
   {
    "type": "club",
    "tags": [
-    "xmas"
-   ],
-   "hot": false,
-   "id": "sk-42603940",
-   "artist": "Future Focus New Years Eve",
-   "venueId": "suburbia",
-   "venueName": "Suburbia Southampton",
-   "postcode": "SO14 0JD",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "doors": "20:00",
-   "doorsText": "openingtimes.doorsopen (Skiddle)",
-   "price": 7.5,
-   "priceMax": 12.5,
-   "priceText": "£7.50–£12.50",
-   "genre": "electronic",
-   "img": "https://d31fr2pwly4c4s.cloudfront.net/5/8/1/2307673_2f3fd5aa_future-focus-new-years-eve_1024.jpg",
-   "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Future-Focus-New-Years-Eve/42603940/",
-   "infoUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Future-Focus-New-Years-Eve/42603940/",
-   "going": 0,
-   "minage": "18",
-   "desc": "Celebrate New Year's Eve with Future Focus at Suburbia. Countdown to 2027 with an unforgettable night of music, energy and surprises.",
-   "source": "skiddle",
-   "sourceRun": "skiddle:Suburbia-Southampton",
-   "genreGuess": true,
-   "genres": [
-    "electronic"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
     "drum & bass",
     "hardcore",
     "xmas"
@@ -557,6 +525,38 @@
    "genres": [
     "dnb",
     "punk",
+    "electronic"
+   ]
+  },
+  {
+   "type": "club",
+   "tags": [
+    "xmas"
+   ],
+   "hot": false,
+   "id": "sk-42603940",
+   "artist": "Future Focus New Years Eve",
+   "venueId": "suburbia",
+   "venueName": "Suburbia Southampton",
+   "postcode": "SO14 0JD",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "doors": "20:00",
+   "doorsText": "openingtimes.doorsopen (Skiddle)",
+   "price": 7.5,
+   "priceMax": 12.5,
+   "priceText": "£7.50–£12.50",
+   "genre": "electronic",
+   "img": "https://d31fr2pwly4c4s.cloudfront.net/5/8/1/2307673_2f3fd5aa_future-focus-new-years-eve_1024.jpg",
+   "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Future-Focus-New-Years-Eve/42603940/",
+   "infoUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Future-Focus-New-Years-Eve/42603940/",
+   "going": 0,
+   "minage": "18",
+   "desc": "Celebrate New Year's Eve with Future Focus at Suburbia. Countdown to 2027 with an unforgettable night of music, energy and surprises.",
+   "source": "skiddle",
+   "sourceRun": "skiddle:Suburbia-Southampton",
+   "genreGuess": true,
+   "genres": [
     "electronic"
    ]
   },
@@ -717,41 +717,6 @@
     "metal",
     "emo-alt",
     "dance"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
-    "hip hop",
-    "r&b",
-    "xmas"
-   ],
-   "hot": false,
-   "id": "fat-cf5e5971-f50",
-   "artist": "SOUTHAMPTON: New Years Eve party. HEELS & HENNESEY",
-   "venueId": "funky-flamingo",
-   "venueName": "Funky Flamingo",
-   "postcode": "SO15 2EL",
-   "date": "2026-12-31",
-   "time": "22:00",
-   "price": 6.95,
-   "priceMax": 8.95,
-   "priceText": "£6.95–£8.95",
-   "genre": "hip-hop",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/mvgcbq0l/southampton-new-years-eve-party-heels-hennesey",
-   "infoUrl": "https://www.fatsoma.com/e/mvgcbq0l/southampton-new-years-eve-party-heels-hennesey",
-   "going": null,
-   "minage": null,
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genres": [
-    "hip-hop",
-    "rnb",
-    "afrobeat"
    ]
   },
   {
@@ -8019,20 +7984,20 @@
    "type": "club",
    "tags": [],
    "hot": false,
-   "id": "fat-f32d9bb1-811",
+   "id": "fat-38897091-f30",
    "artist": "BE MY VALENTINE | SOUTHAMPTON'S BOLLYWOOD VALENTINE PARTY 💘♥️",
    "venueId": "cafe-parfait",
    "venueName": "Café Parfait",
    "postcode": "SO14 7DW",
    "date": "2027-02-12",
    "time": "23:00",
-   "price": 7.99,
+   "price": 5.99,
    "priceMax": 15.39,
-   "priceText": "£7.99–£15.39",
+   "priceText": "£5.99–£15.39",
    "genre": "latin",
    "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/sc5e655l/be-my-valentine-southampton-s-bollywood-valentine-party",
-   "infoUrl": "https://www.fatsoma.com/e/sc5e655l/be-my-valentine-southampton-s-bollywood-valentine-party",
+   "ticketUrl": "https://www.fatsoma.com/e/gkb8lz4o/be-my-valentine-southampton-s-bollywood-valentine-party",
+   "infoUrl": "https://www.fatsoma.com/e/gkb8lz4o/be-my-valentine-southampton-s-bollywood-valentine-party",
    "going": null,
    "minage": "18+",
    "status": null,
@@ -9800,23 +9765,23 @@
    "postcode": "SO14 3AR",
    "date": "2027-02-20",
    "time": "19:00",
-   "price": null,
-   "priceMax": null,
+   "price": 11,
+   "priceMax": 11,
    "priceText": null,
-   "genre": "indie",
+   "genre": "electronic",
    "img": "https://images.universe.com/f3c75eb8-b21c-44ad-9e6b-8596927142ad/-/format/jpeg/-/scale_crop/1024x683/center/-/progressive/yes/-/inline/yes/",
    "ticketUrl": "https://www.universe.com/events/a-night-for-jason-tickets-3V9TDX?ref=ticketmaster",
    "infoUrl": "https://www.universe.com/events/a-night-for-jason-tickets-3V9TDX?ref=ticketmaster",
    "going": null,
-   "minage": null,
+   "minage": "18+",
    "desc": null,
    "status": null,
    "source": "ticketmaster",
    "sourceRun": "ticketmaster",
-   "genreGuess": true,
    "genres": [
-    "indie"
-   ]
+    "electronic"
+   ],
+   "feeIncluded": true
   },
   {
    "type": "theatre",
@@ -12815,13 +12780,13 @@
    ]
   },
   {
-   "type": "other",
+   "type": "gig",
    "tags": [
     "disco"
    ],
    "hot": false,
-   "id": "sk-42793601",
-   "artist": "The Greatest MUSICALS Disco - Southampton",
+   "id": "sk-43127734",
+   "artist": "The Greatest Musicals Disco",
    "venueId": "suburbia",
    "venueName": "Suburbia Southampton",
    "postcode": "SO14 0JD",
@@ -12829,21 +12794,21 @@
    "time": "18:00",
    "doors": "18:00",
    "doorsText": "openingtimes.doorsopen (Skiddle)",
-   "price": 10,
+   "price": 14,
    "priceMax": 17,
-   "priceText": "£10–£17",
-   "genre": "theatre",
-   "img": "https://d31fr2pwly4c4s.cloudfront.net/8/0/2/2348595_27782453_The-Greatest-MUSICALS-Disco---Southampton_1024.jpg",
-   "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/The-Greatest-MUSICALS-Disco---Southampton/42793601/",
-   "infoUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/The-Greatest-MUSICALS-Disco---Southampton/42793601/",
+   "priceText": "£14–£17",
+   "genre": "disco",
+   "img": "https://d31fr2pwly4c4s.cloudfront.net/d/9/d/2458703_43139711_The-Greatest-Musicals-Disco_1024.jpg",
+   "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/The-Greatest-Musicals-Disco/43127734/",
+   "infoUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/The-Greatest-Musicals-Disco/43127734/",
    "going": 0,
    "minage": "18",
-   "desc": "Expect music from Hamilton, Grease, Dirty Dancing, High School Musical, Wicked & Mamma Mia to The Greatest Showman, Frozen & Six.",
+   "desc": "This isn't just any Disco, this is THE GREATEST MUSICALS DISCO! Prepare yourselves for a full blown theatrical explosion",
    "source": "skiddle",
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
-    "theatre",
-    "disco"
+    "disco",
+    "theatre"
    ]
   },
   {
@@ -14950,37 +14915,6 @@
    "sourceRun": "mayflower",
    "genres": [
     "theatre"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [
-    "tribute"
-   ],
-   "hot": false,
-   "id": "fat-38ff5599-bbe",
-   "artist": "90s & 00s Dance Anthems Day Party: Southampton",
-   "venueId": "popworld",
-   "venueName": "Popworld",
-   "postcode": "SO15 2EH",
-   "date": "2027-03-27",
-   "time": "16:00",
-   "price": 12,
-   "priceMax": 22,
-   "priceText": "£12–£22",
-   "genre": "dance",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/942dpe89/90s-00s-dance-anthems-day-party-southampton",
-   "infoUrl": "https://www.fatsoma.com/e/942dpe89/90s-00s-dance-anthems-day-party-southampton",
-   "going": null,
-   "minage": "25+",
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genres": [
-    "dance"
    ]
   },
   {
@@ -28911,34 +28845,6 @@
    ]
   },
   {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
-   "id": "sg-43570835",
-   "artist": "Doris Brendel",
-   "venueId": "the-1865",
-   "venueName": "The 1865",
-   "postcode": "SO14 3AR",
-   "date": "2027-09-12",
-   "time": "19:00",
-   "price": null,
-   "priceMax": null,
-   "priceText": null,
-   "genre": "indie",
-   "img": null,
-   "ticketUrl": "https://www.songkick.com/concerts/43570835-doris-brendel-at-1865",
-   "infoUrl": "https://www.songkick.com/concerts/43570835-doris-brendel-at-1865",
-   "going": 0,
-   "minage": null,
-   "desc": null,
-   "source": "songkick",
-   "sourceRun": "songkick:metro",
-   "genreGuess": true,
-   "genres": [
-    "indie"
-   ]
-  },
-  {
    "type": "theatre",
    "tags": [],
    "hot": false,
@@ -29035,9 +28941,9 @@
    "postcode": "SO15 1GE",
    "date": "2027-09-16",
    "time": "19:30",
-   "price": 25,
+   "price": 30,
    "priceMax": 50,
-   "priceText": "£25–£50",
+   "priceText": "£30–£50",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2026/04/SE_Tour_Generic_960x600_InclSafeArea.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/53908/53935",

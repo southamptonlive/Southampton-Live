@@ -6,17 +6,8 @@ X-WR-CALNAME:Funky Flamingo — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:fat-cf5e5971-f50@southampton.live
-DTSTAMP:20261231T171547Z
-DTSTART;TZID=Europe/London:20261231T220000
-SUMMARY:SOUTHAMPTON: New Years Eve party. HEELS & HENNESEY
-LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
-URL:https://southampton.live/e/southampton-new-years-eve-party-heels-hennesey-fat-cf5e5971-f50.html
-DESCRIPTION:Club night\n£6.95–£8.95\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/mvgcbq0l/southampton-new-years-eve-party-heels-hennesey\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:fat-45f71b5b-b66@southampton.live
-DTSTAMP:20261231T171547Z
+DTSTAMP:20261231T234103Z
 DTSTART;TZID=Europe/London:20270208T223000
 SUMMARY:$OME $EXY $ONGS 4 $OUTHAMPTON
 LOCATION:Funky Flamingo\, 3 Winchester St\, Bedford Pl\, Southampton SO15 2EL\, SO15 2EL
