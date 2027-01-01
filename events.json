@@ -1,50 +1,50 @@
 {
  "version": 1,
- "generated": "2027-01-01T06:58:50.825Z",
+ "generated": "2027-01-01T17:28:36.648Z",
  "region": "Greater Southampton",
  "note": "Listings aggregated from public venue pages and ticket outlets. Always confirm with the venue.",
  "sources": [
   {
    "id": "skiddle:The-Hobbit",
    "label": "Skiddle · The Hobbit",
-   "ok": false,
-   "carried": 2,
-   "error": "no SSR eventsData (soft-blocked?)"
+   "url": "https://www.skiddle.com/whats-on/Southampton/The-Hobbit/",
+   "ok": true,
+   "events": 2
   },
   {
    "id": "skiddle:EngineRooms",
    "label": "Skiddle · EngineRooms",
-   "ok": false,
-   "carried": 52,
-   "error": "no SSR eventsData (soft-blocked?)"
+   "url": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/",
+   "ok": true,
+   "events": 53
   },
   {
    "id": "skiddle:Suburbia-Southampton",
    "label": "Skiddle · Suburbia Southampton",
-   "ok": false,
-   "carried": 20,
-   "error": "no SSR eventsData (soft-blocked?)"
+   "url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/",
+   "ok": true,
+   "events": 22
   },
   {
    "id": "skiddle:The-Joiners",
    "label": "Skiddle · The Joiners",
-   "ok": false,
-   "carried": 3,
-   "error": "no SSR eventsData (soft-blocked?)"
+   "url": "https://www.skiddle.com/whats-on/Southampton/The-Joiners/",
+   "ok": true,
+   "events": 3
   },
   {
    "id": "skiddle:The-1865",
    "label": "Skiddle · The 1865",
-   "ok": false,
-   "carried": 7,
-   "error": "no SSR eventsData (soft-blocked?)"
+   "url": "https://www.skiddle.com/whats-on/Southampton/The-1865/",
+   "ok": true,
+   "events": 7
   },
   {
    "id": "skiddle:Papillon",
    "label": "Skiddle · Papillon",
-   "ok": false,
-   "carried": 2,
-   "error": "no SSR eventsData (soft-blocked?)"
+   "url": "https://www.skiddle.com/whats-on/Southampton/Papillon/",
+   "ok": true,
+   "events": 2
   },
   {
    "id": "skiddle:The-Attic-Southampton",
@@ -86,7 +86,7 @@
    "label": "Songkick · Southampton metro",
    "url": "https://www.songkick.com/metro-areas/24584-uk-southampton",
    "ok": true,
-   "events": 386
+   "events": 387
   },
   {
    "id": "mitc",
@@ -114,46 +114,22 @@
    "label": "Fatsoma (api.fatsoma.com)",
    "url": "https://www.fatsoma.com/search?query=southampton",
    "ok": true,
-   "events": 473
+   "events": 478
   },
   {
    "id": "ticketmaster",
    "label": "Ticketmaster Discovery (optional key)",
    "url": "https://www.ticketmaster.co.uk/",
    "ok": true,
-   "events": 191
+   "events": 192
   }
  ],
  "venues": [
-  {
-   "id": "brook",
-   "name": "The Brook",
-   "postcode": "SO17 3QF",
-   "address": "466 Portswood Road, Southampton"
-  },
-  {
-   "id": "the-1865",
-   "name": "The 1865",
-   "postcode": "SO14 3AR",
-   "address": "Brunswick Square, Southampton"
-  },
-  {
-   "id": "heartbreakers",
-   "name": "Heartbreakers",
-   "postcode": "SO14 1JX",
-   "address": "20 Hanover Buildings, Southampton"
-  },
   {
    "id": "hobbit",
    "name": "The Hobbit",
    "postcode": "SO14 0JZ",
    "address": "134 Bevois Valley Road, Southampton"
-  },
-  {
-   "id": "joiners",
-   "name": "The Joiners",
-   "postcode": "SO14 1NS",
-   "address": "141 St Mary Street, Southampton"
   },
   {
    "id": "engine",
@@ -162,22 +138,46 @@
    "address": "West Quay Road, Southampton"
   },
   {
-   "id": "vinilo",
-   "name": "Vinilo",
-   "postcode": "SO14 3BL",
-   "address": "43 - 47 Queensway"
-  },
-  {
    "id": "suburbia",
    "name": "Suburbia",
    "postcode": "SO14 0JD",
    "address": "55 London Road, Southampton"
   },
   {
+   "id": "joiners",
+   "name": "The Joiners",
+   "postcode": "SO14 1NS",
+   "address": "141 St Mary Street, Southampton"
+  },
+  {
+   "id": "the-1865",
+   "name": "The 1865",
+   "postcode": "SO14 3AR",
+   "address": "Brunswick Square"
+  },
+  {
    "id": "papillon",
    "name": "Papillon",
    "postcode": "SO15 1GG",
-   "address": "West Quay Road, Southampton"
+   "address": "Commercial Road"
+  },
+  {
+   "id": "brook",
+   "name": "The Brook",
+   "postcode": "SO17 3QF",
+   "address": "466 Portswood Road, Southampton"
+  },
+  {
+   "id": "heartbreakers",
+   "name": "Heartbreakers",
+   "postcode": "SO14 1JX",
+   "address": "20 Hanover Buildings, Southampton"
+  },
+  {
+   "id": "vinilo",
+   "name": "Vinilo",
+   "postcode": "SO14 3BL",
+   "address": "43 - 47 Queensway"
   },
   {
    "id": "guildhall",
@@ -270,16 +270,16 @@
    "address": "Waterloo Buildings, 55 London Rd, Southampton SO15 2AD"
   },
   {
-   "id": "sobar",
-   "name": "The Sobar",
-   "postcode": "SO14 0JZ",
-   "address": "Southampton"
-  },
-  {
    "id": "popworld",
    "name": "Popworld",
    "postcode": "SO15 2EH",
    "address": "17 Lower Banister St, Southampton SO15 2EH"
+  },
+  {
+   "id": "sobar",
+   "name": "The Sobar",
+   "postcode": "SO14 0JZ",
+   "address": "Southampton"
   },
   {
    "id": "cafe-parfait",
@@ -412,7 +412,7 @@
    "tags": [
     "rave"
    ],
-   "hot": false,
+   "hot": true,
    "id": "sk-43148116",
    "artist": "Switch x Minimal",
    "venueId": "the-1865",
@@ -436,8 +436,7 @@
    "sourceRun": "skiddle:The-1865",
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -626,8 +625,8 @@
    "date": "2027-01-03",
    "time": "17:00",
    "price": 19.5,
-   "priceMax": 49.5,
-   "priceText": "£19.50–£49.50",
+   "priceMax": 44.5,
+   "priceText": "£19.50–£44.50",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2025/12/MTSX171-Event-Card-960x600-FINAL.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/53220/53267",
@@ -639,6 +638,39 @@
    "sourceRun": "mayflower",
    "genres": [
     "theatre"
+   ]
+  },
+  {
+   "type": "club",
+   "tags": [
+    "free entry",
+    "karaoke"
+   ],
+   "hot": false,
+   "id": "fat-a268e978-1ad",
+   "artist": "🎤 Karaoke Sundays - Free Entry Before Midnight 🎤",
+   "venueId": "the-edge",
+   "venueName": "The Edge",
+   "postcode": "SO14 0BH",
+   "date": "2027-01-03",
+   "time": "22:00",
+   "price": 0,
+   "priceMax": 3.5,
+   "priceText": "£0–£3.50",
+   "genre": "electronic",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/kkm2os4b/karaoke-sundays-free-entry-before-midnight",
+   "infoUrl": "https://www.fatsoma.com/e/kkm2os4b/karaoke-sundays-free-entry-before-midnight",
+   "going": null,
+   "minage": "18+",
+   "status": null,
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genreGuess": true,
+   "genres": [
+    "electronic"
    ]
   },
   {
@@ -1133,8 +1165,7 @@
    "sourceRun": "skiddle:Papillon",
    "genres": [
     "comedy"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -1590,8 +1621,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -1947,6 +1977,35 @@
    ]
   },
   {
+   "type": "club",
+   "tags": [],
+   "hot": false,
+   "id": "fat-3ab688a1-d5c",
+   "artist": "BOLLYWOOD x DESI END OF EXAMS PARTY | Bollywood Night Southampton",
+   "venueId": "cafe-parfait",
+   "venueName": "Café Parfait",
+   "postcode": "SO14 7DW",
+   "date": "2027-01-15",
+   "time": "11:00",
+   "price": 4.99,
+   "priceMax": 26.4,
+   "priceText": "£4.99–£26.40",
+   "genre": "latin",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/gwarfbzu/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton",
+   "infoUrl": "https://www.fatsoma.com/e/gwarfbzu/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton",
+   "going": null,
+   "minage": null,
+   "status": "postponed",
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
    "type": "gig",
    "tags": [],
    "hot": false,
@@ -2279,8 +2338,7 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -2300,6 +2358,35 @@
    "img": null,
    "ticketUrl": "https://www.fatsoma.com/e/87m1llzi/bollynights-southampton-blackout-bollywood-refreshers",
    "infoUrl": "https://www.fatsoma.com/e/87m1llzi/bollynights-southampton-blackout-bollywood-refreshers",
+   "going": null,
+   "minage": "18+",
+   "status": null,
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "type": "club",
+   "tags": [],
+   "hot": false,
+   "id": "fat-730ebc06-885",
+   "artist": "BOLLYWOOD x DESI END OF EXAMS PARTY | Bollywood Night Southampton",
+   "venueId": "cafe-parfait",
+   "venueName": "Café Parfait",
+   "postcode": "SO14 7DW",
+   "date": "2027-01-15",
+   "time": "23:00",
+   "price": 6.99,
+   "priceMax": 15.39,
+   "priceText": "£6.99–£15.39",
+   "genre": "latin",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/sbpn4hho/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton",
+   "infoUrl": "https://www.fatsoma.com/e/sbpn4hho/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton",
    "going": null,
    "minage": "18+",
    "status": null,
@@ -2608,8 +2695,7 @@
    "genres": [
     "dnb",
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -3079,8 +3165,7 @@
     "disco",
     "emo-alt",
     "punk"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -3112,8 +3197,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -3392,8 +3476,7 @@
     "dnb",
     "jungle",
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -3509,8 +3592,7 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "hip-hop"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -3836,8 +3918,40 @@
     "trance",
     "rock",
     "electronic"
+   ]
+  },
+  {
+   "type": "club",
+   "tags": [
+    "free entry",
+    "karaoke"
    ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   "hot": false,
+   "id": "fat-bb2cb8e1-b20",
+   "artist": "🎤 Karaoke Sundays - Free Entry Before Midnight 🎤",
+   "venueId": "the-edge",
+   "venueName": "The Edge",
+   "postcode": "SO14 0BH",
+   "date": "2027-01-24",
+   "time": "22:00",
+   "price": 0,
+   "priceMax": 3.5,
+   "priceText": "£0–£3.50",
+   "genre": "electronic",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/5enxiz0x/karaoke-sundays-free-entry-before-midnight",
+   "infoUrl": "https://www.fatsoma.com/e/5enxiz0x/karaoke-sundays-free-entry-before-midnight",
+   "going": null,
+   "minage": "18+",
+   "status": null,
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genreGuess": true,
+   "genres": [
+    "electronic"
+   ]
   },
   {
    "type": "gig",
@@ -4361,8 +4475,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -4623,8 +4736,7 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "hip-hop"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -4832,6 +4944,38 @@
   },
   {
    "type": "club",
+   "tags": [
+    "drag"
+   ],
+   "hot": false,
+   "id": "fat-b3bfb305-d2e",
+   "artist": "🎤Bingo, Cabaret & Cocktails - Prizes to be won!🎁",
+   "venueId": "the-edge",
+   "venueName": "The Edge",
+   "postcode": "SO14 0BH",
+   "date": "2027-01-29",
+   "time": "20:00",
+   "price": 4,
+   "priceMax": 4,
+   "priceText": null,
+   "genre": "electronic",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/wyvc2i03/bingo-cabaret-cocktails-prizes-to-be-won",
+   "infoUrl": "https://www.fatsoma.com/e/wyvc2i03/bingo-cabaret-cocktails-prizes-to-be-won",
+   "going": null,
+   "minage": "18+",
+   "status": null,
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genreGuess": true,
+   "genres": [
+    "electronic"
+   ]
+  },
+  {
+   "type": "club",
    "tags": [],
    "hot": false,
    "id": "fat-8cd3545e-c97",
@@ -4925,8 +5069,7 @@
     "indie",
     "electronic",
     "disco"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -5101,8 +5244,7 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "punk"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -5133,8 +5275,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rnb"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -5398,8 +5539,7 @@
     "emo-alt",
     "punk",
     "dance"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -5539,6 +5679,39 @@
    "genreGuess": true,
    "genres": [
     "indie"
+   ]
+  },
+  {
+   "type": "club",
+   "tags": [
+    "free entry",
+    "karaoke"
+   ],
+   "hot": false,
+   "id": "fat-1e57a8d1-902",
+   "artist": "🎤 Karaoke Sundays - Free Entry Before Midnight 🎤",
+   "venueId": "the-edge",
+   "venueName": "The Edge",
+   "postcode": "SO14 0BH",
+   "date": "2027-01-31",
+   "time": "22:00",
+   "price": 0,
+   "priceMax": 3.5,
+   "priceText": "£0–£3.50",
+   "genre": "electronic",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/44s3t27j/karaoke-sundays-free-entry-before-midnight",
+   "infoUrl": "https://www.fatsoma.com/e/44s3t27j/karaoke-sundays-free-entry-before-midnight",
+   "going": null,
+   "minage": "18+",
+   "status": null,
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genreGuess": true,
+   "genres": [
+    "electronic"
    ]
   },
   {
@@ -5973,8 +6146,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -6095,8 +6267,7 @@
    "genres": [
     "metal",
     "punk"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -6239,8 +6410,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -6514,8 +6684,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -6746,8 +6915,7 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -6834,8 +7002,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -7182,8 +7349,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -7354,8 +7520,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -7500,8 +7665,7 @@
    "sourceRun": "skiddle:Papillon",
    "genres": [
     "comedy"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -7631,8 +7795,7 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -7806,8 +7969,7 @@
     "trance",
     "emo-alt",
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -8216,8 +8378,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -8274,8 +8435,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "metal"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -8361,8 +8521,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "metal"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -8795,8 +8954,7 @@
    "genres": [
     "emo-alt",
     "punk"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -8934,8 +9092,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -8966,8 +9123,7 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "metal"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -9150,8 +9306,7 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -9210,8 +9365,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -9341,9 +9495,9 @@
    "time": "18:30",
    "doors": "18:30",
    "doorsText": "openingtimes.doorsopen (Skiddle)",
-   "price": 14,
+   "price": 15,
    "priceMax": 25,
-   "priceText": "£14–£25",
+   "priceText": "£15–£25",
    "genre": "rnb",
    "img": "https://d31fr2pwly4c4s.cloudfront.net/8/5/6/2468971_ae1f5e64_rnb-mania-southampton-s-galentines-r-b-fest_1024.jpg",
    "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/RNB-MANIA--Southamptons-Galentines-RB-Fest/43167845/",
@@ -9356,8 +9510,7 @@
    "genres": [
     "rnb",
     "dance"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -9387,8 +9540,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -9933,8 +10085,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -10227,8 +10378,7 @@
     "punk",
     "ska",
     "rock"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -10788,8 +10938,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -11194,8 +11343,7 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "metal"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -11395,8 +11543,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "hip-hop"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -11670,8 +11817,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -11851,7 +11997,7 @@
    "tags": [
     "house"
    ],
-   "hot": false,
+   "hot": true,
    "id": "sk-43249648",
    "artist": "KITTY HALL + SUPPORT | EngineRooms, Southampton",
    "venueId": "engine",
@@ -11875,8 +12021,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "house"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -11906,8 +12051,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -12023,8 +12167,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -12307,8 +12450,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -12482,9 +12624,9 @@
    "source": "skiddle",
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
-    "disco"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+    "disco",
+    "theatre"
+   ]
   },
   {
    "type": "gig",
@@ -13482,8 +13624,7 @@
     "metal",
     "emo-alt",
     "punk"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -13540,8 +13681,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "jungle"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -13926,8 +14066,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -14104,8 +14243,7 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -14751,8 +14889,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -14952,8 +15089,7 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -15324,8 +15460,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -16427,8 +16562,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -16827,8 +16961,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -16942,8 +17075,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -17180,8 +17312,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "country"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -17415,8 +17546,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "folk-acoustic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -17843,8 +17973,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -17998,8 +18127,7 @@
    "sourceRun": "skiddle:Suburbia-Southampton",
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -18085,8 +18213,7 @@
    "genres": [
     "electronic",
     "dance"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -18207,6 +18334,35 @@
    "sourceRun": "songkick:metro",
    "genres": [
     "jazz"
+   ]
+  },
+  {
+   "type": "gig",
+   "tags": [],
+   "hot": false,
+   "id": "tm-LvZ18QsAnXT8BT7zyQo4b",
+   "artist": "Vigilantes - Southampton - 24/04/27",
+   "venueId": "heartbreakers",
+   "venueName": "Heartbreakers",
+   "postcode": "SO14 1JX",
+   "date": "2027-04-24",
+   "time": "19:00",
+   "price": null,
+   "priceMax": null,
+   "priceText": null,
+   "genre": "indie",
+   "img": "https://s1.ticketm.net/dam/a/d15/1a734f23-9d8a-4284-bb67-9e982c2c1d15_SOURCE",
+   "ticketUrl": "https://www.universe.com/events/vigilantes-southampton-24-04-27-tickets-KB5JSV?ref=ticketmaster",
+   "infoUrl": "https://www.universe.com/events/vigilantes-southampton-24-04-27-tickets-KB5JSV?ref=ticketmaster",
+   "going": null,
+   "minage": null,
+   "desc": null,
+   "status": null,
+   "source": "ticketmaster",
+   "sourceRun": "ticketmaster",
+   "genreGuess": true,
+   "genres": [
+    "indie"
    ]
   },
   {
@@ -18632,8 +18788,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -18845,8 +19000,7 @@
    "genreGuess": true,
    "genres": [
     "electronic"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -19306,8 +19460,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "theatre"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -19632,8 +19785,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -20146,8 +20298,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -20361,8 +20512,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "reggae"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -20881,8 +21031,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "hip-hop"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -21692,8 +21841,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -21892,8 +22040,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "soul"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -22368,8 +22515,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -22787,8 +22933,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "theatre"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "theatre",
@@ -22847,8 +22992,7 @@
    "sourceRun": "skiddle:The-Joiners",
    "genres": [
     "metal"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -23866,8 +24010,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -26869,6 +27012,38 @@
   {
    "type": "club",
    "tags": [
+    "r&b"
+   ],
+   "hot": false,
+   "id": "fat-d8b64b1c-8fd",
+   "artist": "90s & 00s R&B, Hip-Hop Classics Day Party: Southampton",
+   "venueId": "popworld",
+   "venueName": "Popworld",
+   "postcode": "SO15 2EH",
+   "date": "2027-08-07",
+   "time": "16:00",
+   "price": 12,
+   "priceMax": 22,
+   "priceText": "£12–£22",
+   "genre": "rnb",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/vlkq7y34/90s-00s-r-b-hip-hop-classics-day-party-southampton",
+   "infoUrl": "https://www.fatsoma.com/e/vlkq7y34/90s-00s-r-b-hip-hop-classics-day-party-southampton",
+   "going": null,
+   "minage": "18+",
+   "status": null,
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genres": [
+    "rnb",
+    "dance"
+   ]
+  },
+  {
+   "type": "club",
+   "tags": [
     "free entry"
    ],
    "hot": false,
@@ -27307,8 +27482,7 @@
    "genres": [
     "indie",
     "rock"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -27749,8 +27923,8 @@
    "date": "2027-09-02",
    "time": "14:00",
    "price": 45,
-   "priceMax": 87.5,
-   "priceText": "£45–£87.50",
+   "priceMax": 68,
+   "priceText": "£45–£68",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2026/05/8721_01_JCS_Southampton_960x600px.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/54081/54102",
@@ -28961,8 +29135,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -28991,8 +29164,7 @@
    "sourceRun": "skiddle:EngineRooms",
    "genres": [
     "rock"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -31187,8 +31359,7 @@
    "sourceRun": "skiddle:The-1865",
    "genres": [
     "punk"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -31419,8 +31590,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -31732,8 +31902,7 @@
    "genres": [
     "punk",
     "reggae"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -32774,8 +32943,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -33214,6 +33382,34 @@
    "sourceRun": "fatsoma",
    "genres": [
     "electronic"
+   ]
+  },
+  {
+   "type": "gig",
+   "tags": [],
+   "hot": false,
+   "id": "sg-43597744",
+   "artist": "Brutalligators",
+   "venueId": "heartbreakers",
+   "venueName": "Heartbreakers",
+   "postcode": "SO14 1JX",
+   "date": "2027-11-13",
+   "time": "19:00",
+   "price": null,
+   "priceMax": null,
+   "priceText": null,
+   "genre": "indie",
+   "img": null,
+   "ticketUrl": "https://www.songkick.com/concerts/43597744-brutalligators-at-heartbreakers",
+   "infoUrl": "https://www.songkick.com/concerts/43597744-brutalligators-at-heartbreakers",
+   "going": 0,
+   "minage": null,
+   "desc": null,
+   "source": "songkick",
+   "sourceRun": "songkick:metro",
+   "genreGuess": true,
+   "genres": [
+    "indie"
    ]
   },
   {
@@ -34358,8 +34554,7 @@
     "disco",
     "emo-alt",
     "rock"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
@@ -34395,8 +34590,7 @@
     "disco",
     "emo-alt",
     "rock"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "club",
@@ -34546,8 +34740,7 @@
    "genreGuess": true,
    "genres": [
     "indie"
-   ],
-   "_carriedSince": "2026-12-31T23:41:03.327Z"
+   ]
   },
   {
    "type": "gig",
