@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2027-01-01T17:28:36.648Z",
+ "generated": "2027-01-01T23:41:17.417Z",
  "region": "Greater Southampton",
  "note": "Listings aggregated from public venue pages and ticket outlets. Always confirm with the venue.",
  "sources": [
@@ -23,7 +23,7 @@
    "label": "Skiddle · Suburbia Southampton",
    "url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/",
    "ok": true,
-   "events": 22
+   "events": 23
   },
   {
    "id": "skiddle:The-Joiners",
@@ -328,12 +328,6 @@
    "name": "Good Things",
    "postcode": "SO14 3FH",
    "address": "5 Canute Rd, Southampton SO14 3FH"
-  },
-  {
-   "id": "deluxe-one",
-   "name": "Deluxe One",
-   "postcode": "SO14 3DJ",
-   "address": "1 Oxford St, Southampton SO14 3DJ"
   },
   {
    "id": "tokyo-bar",
@@ -3129,6 +3123,37 @@
    "genreGuess": true,
    "genres": [
     "electronic"
+   ]
+  },
+  {
+   "type": "club",
+   "tags": [
+    "free entry"
+   ],
+   "hot": false,
+   "id": "fat-c72e0fd2-627",
+   "artist": "Pop Off Thursdays - Free Entry & Shot!",
+   "venueId": "the-edge",
+   "venueName": "The Edge",
+   "postcode": "SO14 0BH",
+   "date": "2027-01-21",
+   "time": "22:00",
+   "price": 0,
+   "priceMax": 4,
+   "priceText": "£0–£4",
+   "genre": "dance",
+   "img": null,
+   "ticketUrl": "https://www.fatsoma.com/e/t9gmngcm/pop-off-thursdays-free-entry-shot",
+   "infoUrl": "https://www.fatsoma.com/e/t9gmngcm/pop-off-thursdays-free-entry-shot",
+   "going": null,
+   "minage": "18+",
+   "status": null,
+   "desc": null,
+   "feeIncluded": true,
+   "source": "fatsoma",
+   "sourceRun": "fatsoma",
+   "genres": [
+    "dance"
    ]
   },
   {
@@ -6598,6 +6623,36 @@
    ]
   },
   {
+   "type": "club",
+   "tags": [],
+   "hot": false,
+   "id": "sk-43427425",
+   "artist": "Address, Dial+44 & The Deck Session Present Origin8a & Propa",
+   "venueId": "suburbia",
+   "venueName": "Suburbia Southampton",
+   "postcode": "SO14 0JD",
+   "date": "2027-02-05",
+   "time": "22:30",
+   "doors": "22:30",
+   "doorsText": "openingtimes.doorsopen (Skiddle)",
+   "price": 3,
+   "priceMax": 10,
+   "priceText": "£3–£10",
+   "genre": "electronic",
+   "img": "https://d31fr2pwly4c4s.cloudfront.net/6/9/4/2504645_a28820e1_address-dial-44-the-deck-session-present-origin8a-propa_1024.jpg",
+   "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Address-Dial44--The-Deck-Session-Present-Origin8a--Propa/43427425/",
+   "infoUrl": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Address-Dial44--The-Deck-Session-Present-Origin8a--Propa/43427425/",
+   "going": 1,
+   "minage": "18",
+   "desc": "Let Loose... An invitation to express yourself without limitation.",
+   "source": "skiddle",
+   "sourceRun": "skiddle:Suburbia-Southampton",
+   "genreGuess": true,
+   "genres": [
+    "electronic"
+   ]
+  },
+  {
    "type": "theatre",
    "tags": [],
    "hot": false,
@@ -8256,36 +8311,6 @@
    "feeIncluded": true,
    "source": "fatsoma",
    "sourceRun": "fatsoma",
-   "genres": [
-    "electronic"
-   ]
-  },
-  {
-   "type": "club",
-   "tags": [],
-   "hot": false,
-   "id": "fat-bbd82d15-20b",
-   "artist": "LICK N' LUV",
-   "venueId": "deluxe-one",
-   "venueName": "Deluxe One",
-   "postcode": "SO14 3DJ",
-   "date": "2027-02-13",
-   "time": "20:00",
-   "price": 6,
-   "priceMax": 71.5,
-   "priceText": "£6–£71.50",
-   "genre": "electronic",
-   "img": null,
-   "ticketUrl": "https://www.fatsoma.com/e/gaqbhrap/lick-n-luv",
-   "infoUrl": "https://www.fatsoma.com/e/gaqbhrap/lick-n-luv",
-   "going": null,
-   "minage": null,
-   "status": null,
-   "desc": null,
-   "feeIncluded": true,
-   "source": "fatsoma",
-   "sourceRun": "fatsoma",
-   "genreGuess": true,
    "genres": [
     "electronic"
    ]
@@ -18657,9 +18682,9 @@
    "postcode": "SO15 1GE",
    "date": "2027-04-28",
    "time": "19:30",
-   "price": 32.5,
+   "price": 63,
    "priceMax": 66,
-   "priceText": "£32.50–£66",
+   "priceText": "£63–£66",
    "genre": "theatre",
    "img": "https://images.mayflower.org.uk/uploads/2026/05/Hadestown-Southampton-960x600-1.jpg?resize=640%2C400",
    "ticketUrl": "https://ticketing.mayflower.org.uk/54181/54185",
@@ -29112,35 +29137,6 @@
    "type": "gig",
    "tags": [],
    "hot": false,
-   "id": "sk-43118014",
-   "artist": "Generation Grunge UK tour - Nirvanah - Pearl Scam - Angry Hair",
-   "venueId": "engine",
-   "venueName": "EngineRooms",
-   "postcode": "SO15 1GZ",
-   "date": "2027-09-18",
-   "time": "18:00",
-   "doors": "18:00",
-   "doorsText": "openingtimes.doorsopen (Skiddle)",
-   "price": 22.5,
-   "priceMax": 22.5,
-   "priceText": null,
-   "genre": "rock",
-   "img": "https://d31fr2pwly4c4s.cloudfront.net/4/6/4/2455476_698f827f_generation-grunge-uk-tour_1024.jpg",
-   "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Generation-Grunge-UK-tour---Nirvanah---Pearl-Scam---Angry-Hair/43118014/",
-   "infoUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Generation-Grunge-UK-tour---Nirvanah---Pearl-Scam---Angry-Hair/43118014/",
-   "going": 0,
-   "minage": "16",
-   "desc": "Generation Grunge brings it's electric live show to Southampton with special guests, Nirvanah, Pearl Scam and Angry Hair",
-   "source": "skiddle",
-   "sourceRun": "skiddle:EngineRooms",
-   "genres": [
-    "rock"
-   ]
-  },
-  {
-   "type": "gig",
-   "tags": [],
-   "hot": false,
    "id": "sk-43049613",
    "artist": "Generation Grunge",
    "venueId": "engine",
@@ -29160,6 +29156,35 @@
    "going": 0,
    "minage": "14",
    "desc": "Generation Grunge hits EngineRooms Southampton!",
+   "source": "skiddle",
+   "sourceRun": "skiddle:EngineRooms",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "type": "gig",
+   "tags": [],
+   "hot": false,
+   "id": "sk-43118014",
+   "artist": "Generation Grunge UK tour - Nirvanah - Pearl Scam - Angry Hair",
+   "venueId": "engine",
+   "venueName": "EngineRooms",
+   "postcode": "SO15 1GZ",
+   "date": "2027-09-18",
+   "time": "18:00",
+   "doors": "18:00",
+   "doorsText": "openingtimes.doorsopen (Skiddle)",
+   "price": 22.5,
+   "priceMax": 22.5,
+   "priceText": null,
+   "genre": "rock",
+   "img": "https://d31fr2pwly4c4s.cloudfront.net/4/6/4/2455476_698f827f_generation-grunge-uk-tour_1024.jpg",
+   "ticketUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Generation-Grunge-UK-tour---Nirvanah---Pearl-Scam---Angry-Hair/43118014/",
+   "infoUrl": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Generation-Grunge-UK-tour---Nirvanah---Pearl-Scam---Angry-Hair/43118014/",
+   "going": 0,
+   "minage": "16",
+   "desc": "Generation Grunge brings it's electric live show to Southampton with special guests, Nirvanah, Pearl Scam and Angry Hair",
    "source": "skiddle",
    "sourceRun": "skiddle:EngineRooms",
    "genres": [

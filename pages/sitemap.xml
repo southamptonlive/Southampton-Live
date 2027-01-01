@@ -42,7 +42,6 @@
   <url><loc>https://southampton.live/v/funky-flamingo.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/crib.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/good-things.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://southampton.live/v/deluxe-one.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/tokyo-bar.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/v/bugle-house.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://southampton.live/d/2027-01-02.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -464,6 +463,7 @@
   <url><loc>https://southampton.live/e/blood-brothers-mayf-blood-brothers-2027-01-21-1930.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/the-witches-of-eastwick-mayf-the-witches-of-eastwick-2027-01-21-1930.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/glam-thursdays-rep-your-football-team-southamptons-best-stud-fat-47df34f3-202.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://southampton.live/e/pop-off-thursdays-free-entry-shot-fat-c72e0fd2-627.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/taking-back-thursdays-tumblr-trio-sk-43260127.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/thunderstruck-sk-42793599.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/stipe-tm-LvZ18Q-lSbzukSOvOHM86.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -581,6 +581,7 @@
   <url><loc>https://southampton.live/e/mrs-doubtfire-mayf-mrs-doubtfire-2027-02-05-1930.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/nothing-but-hits-downstairs-fat-2b56d1f2-50f.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/urban-room-fridays-upstairs-fat-faf97eaf-2c5.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://southampton.live/e/address-dial44-the-deck-session-present-origin8a-propa-sk-43427425.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/mrs-doubtfire-mayf-mrs-doubtfire-2027-02-06-1400.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-022f89d0-188.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/fat-dog-sk-42720559.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -638,7 +639,6 @@
   <url><loc>https://southampton.live/e/mrs-doubtfire-mayf-mrs-doubtfire-2027-02-13-1930.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/oh-zeus-mayf-oh-zeus-2027-02-13-1945.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/valentines-traffic-light-party-fat-204f66da-44c.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://southampton.live/e/lick-n-luv-fat-bbd82d15-20b.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/destination-medbar-fat-044d03e0-0e8.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/afro-kulture-urban-room-fat-678a6ba7-fc1.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/roaming-raven-witch-market-sk-43169483.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -1351,8 +1351,8 @@
   <url><loc>https://southampton.live/e/urban-room-fridays-upstairs-fat-5bf956ec-2f4.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/starlight-express-mayf-starlight-express-2027-09-18-1400.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/daytime-clubbing-4pm-10pm-fat-fc301c10-ea1.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://southampton.live/e/generation-grunge-uk-tour-nirvanah-pearl-scam-angry-hair-sk-43118014.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/generation-grunge-sk-43049613.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://southampton.live/e/generation-grunge-uk-tour-nirvanah-pearl-scam-angry-hair-sk-43118014.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/speaking-in-tongues-talking-heads-tribute-tm-LvZ18QNnlCoZbo8v1deKM.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/starlight-express-mayf-starlight-express-2027-09-18-1930.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://southampton.live/e/jeff-innocent-mayf-jeff-innocent-2027-09-18-1945.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
