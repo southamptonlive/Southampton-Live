@@ -6,35 +6,8 @@ X-WR-CALNAME:Café Parfait — Southampton.Live
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 BEGIN:VEVENT
-UID:sg-43540819@southampton.live
-DTSTAMP:20261231T234103Z
-DTSTART;TZID=Europe/London:20261231T220000
-SUMMARY:Dale Howard
-LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
-URL:https://southampton.live/e/dale-howard-sg-43540819.html
-DESCRIPTION:Gig\nListed via Songkick\nTickets: https://www.songkick.com/concerts/43540819-dale-howard-at-cafe-parfait\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-3ab688a1-d5c@southampton.live
-DTSTAMP:20261231T234103Z
-DTSTART;TZID=Europe/London:20270115T110000
-SUMMARY:BOLLYWOOD x DESI END OF EXAMS PARTY | Bollywood Night Southampton
-LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
-URL:https://southampton.live/e/bollywood-x-desi-end-of-exams-party-bollywood-night-southamp-fat-3ab688a1-d5c.html
-DESCRIPTION:Club night\n£4.99–£26.40\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/gwarfbzu/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
-UID:fat-730ebc06-885@southampton.live
-DTSTAMP:20261231T234103Z
-DTSTART;TZID=Europe/London:20270115T230000
-SUMMARY:BOLLYWOOD x DESI END OF EXAMS PARTY | Bollywood Night Southampton
-LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
-URL:https://southampton.live/e/bollywood-x-desi-end-of-exams-party-bollywood-night-southamp-fat-730ebc06-885.html
-DESCRIPTION:Club night\n£6.99–£15.39\nListed via Fatsoma\nTickets: https://www.fatsoma.com/e/sbpn4hho/bollywood-x-desi-end-of-exams-party-bollywood-night-southampton\nDetails can change — check with the venue.
-END:VEVENT
-BEGIN:VEVENT
 UID:fat-38897091-f30@southampton.live
-DTSTAMP:20261231T234103Z
+DTSTAMP:20270101T065850Z
 DTSTART;TZID=Europe/London:20270212T230000
 SUMMARY:BE MY VALENTINE | SOUTHAMPTON'S BOLLYWOOD VALENTINE PARTY 💘♥️
 LOCATION:Café Parfait\, 194 Above Bar Street\, Southampton\, SO14 7DW
